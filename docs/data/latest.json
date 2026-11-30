@@ -1,20 +1,452 @@
 {
   "mode": "raw",
-  "generated_at": "2026-11-30T01:47:48.748455+00:00",
+  "generated_at": "2026-11-30T23:59:07.721442+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Trial set to begin Monday for man charged in crash that killed Garner family of 3",
-      "link": "https://www.wral.com/news/local/trial-for-man-charged-in-crash-that-killed-garner-family-november-2026/",
-      "published_at": "2026-11-30T01:46:40+00:00",
-      "summary_raw": "Jordan Porter faces three counts of second-degree murder. A judge has ruled on several pretrial motions, including what evidence and media access will be allowed as the case heads to trial.",
-      "id": "d68b1fa3dc7b"
+      "title": "Tractor-trailer catches fire in apparent Johnston County crash along I-95",
+      "link": "https://www.wral.com/news/local/tractor-trailer-catches-fire-johnston-county-crash-along-i-95-november-2026/",
+      "published_at": "2026-11-30T23:07:11+00:00",
+      "summary_raw": "WRAL News spotted a fire involving a tractor-trailer around 5:45 p.m. along I-95 South near NC Highway 50 in Johnston County.",
+      "id": "fd3f015f9fa4"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+      "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+      "published_at": "2026-11-30T22:36:23+00:00",
+      "summary_raw": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
+      "id": "107e15db11a3"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "The future of abortion policy in Texas",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
+      "published_at": "2026-11-30T23:05:14+00:00",
+      "summary_raw": "Democrats in Texas won races for governor, attorney general and a U.S. Senator. But without control of the state Senate, lifting the abortion ban is unlikely. But there could be some other changes.",
+      "id": "abf5a9df9f99"
+    },
+    {
+      "source": "NPR National",
+      "title": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
+      "published_at": "2026-11-30T23:47:20+00:00",
+      "summary_raw": "The man convicted of the 2009 Fort Hood shooting has gone to court in a last-minute bid to stop his execution by U.S. military firing squad later this week.",
+      "id": "391e3216fbed"
+    },
+    {
+      "source": "BBC World",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T22:11:04+00:00",
+      "summary_raw": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "id": "30f6874a0639"
+    },
+    {
+      "source": "Science Daily",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "published_at": "2026-11-30T12:45:40+00:00",
+      "summary_raw": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+      "id": "74660c33b3c2"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Deputies: Wake County teacher charged after encouraging child to fight another",
+      "link": "https://www.wral.com/news/local/wake-county-schools-teacher-charged-misdemeanor-child-abuse-encourged-fighting-november-2026/",
+      "published_at": "2026-11-30T22:46:32+00:00",
+      "summary_raw": "According to the Wake County Sheriff's Office, deputies arrested and charged 25-year-old Yicel Lagunas-Urieta with one count of misdemeanor contributing to the delinquency of a juvenile and one count of misdemeanor child abuse.",
+      "id": "0740687cb8d9"
+    },
+    {
+      "source": "Wired",
+      "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
+      "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
+      "published_at": "2026-11-30T22:04:09+00:00",
+      "summary_raw": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Cyber Monday.",
+      "id": "e54f3ddffe42"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "These identical twins are making history, with one replacing the other in Congress",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+      "published_at": "2026-11-30T20:45:23+00:00",
+      "summary_raw": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+      "id": "1ab4a2271c57"
+    },
+    {
+      "source": "NPR National",
+      "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "published_at": "2026-11-30T22:12:15+00:00",
+      "summary_raw": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+      "id": "c72ba6467726"
+    },
+    {
+      "source": "BBC World",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T22:03:24+00:00",
+      "summary_raw": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "id": "df9770684ba6"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+      "published_at": "2026-11-30T12:34:53+00:00",
+      "summary_raw": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
+      "id": "ebf7c38b1984"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Man arrested in early November shooting at 'Bison Bar' in Raleigh",
+      "link": "https://www.wral.com/news/local/man-arrested-in-bison-bar-shooting-raleigh-november-2026/",
+      "published_at": "2026-11-30T22:28:54+00:00",
+      "summary_raw": "Jaylen Cummings, 24, was arrested on Monday in connection to the shooting.",
+      "id": "dc33d23ed798"
+    },
+    {
+      "source": "Wired",
+      "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
+      "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
+      "published_at": "2026-11-30T21:38:56+00:00",
+      "summary_raw": "From Kindles and Echo speakers to smart-home gadgets and Fire TV devices, these are the Amazon deals worth grabbing before Cyber Monday ends.",
+      "id": "bf675b23bf64"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "published_at": "2026-11-30T20:10:35+00:00",
+      "summary_raw": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "id": "b7f685edd14b"
+    },
+    {
+      "source": "NPR National",
+      "title": "The Supreme Court case that could change America's gun laws",
+      "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+      "published_at": "2026-11-30T13:38:52+00:00",
+      "summary_raw": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+      "id": "0463cac4db06"
+    },
+    {
+      "source": "BBC World",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T20:25:07+00:00",
+      "summary_raw": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "id": "4e7fe5053f97"
+    },
+    {
+      "source": "Science Daily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "published_at": "2026-11-30T12:25:06+00:00",
+      "summary_raw": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+      "id": "b59f535d2996"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Shipping facilities take on Cyber Monday shipping demands with some robotic help",
+      "link": "https://www.wral.com/news/local/shipping-facilities-take-on-cyber-monday-november-2026/",
+      "published_at": "2026-11-30T21:55:59+00:00",
+      "summary_raw": "Getting tens of thousands of packages to North Carolina doorsteps in the middle of the holiday season takes hundreds of workers -- and hundreds of robots.",
+      "id": "d419f7a2029b"
+    },
+    {
+      "source": "Wired",
+      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
+      "link": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
+      "published_at": "2026-11-30T21:27:32+00:00",
+      "summary_raw": "I know you said you were done shopping, but hear me out.",
+      "id": "573ba0445393"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "What does a Senate majority leader actually do anyway?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+      "published_at": "2026-11-30T17:00:38+00:00",
+      "summary_raw": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
+      "id": "f3a431a9001b"
+    },
+    {
+      "source": "NPR National",
+      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+      "published_at": "2026-11-30T12:29:59+00:00",
+      "summary_raw": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+      "id": "8c274b46d37b"
+    },
+    {
+      "source": "BBC World",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:37:09+00:00",
+      "summary_raw": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "id": "19eb39125a18"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+      "published_at": "2026-11-30T11:56:34+00:00",
+      "summary_raw": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
+      "id": "cc1d2284c945"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Duke proposes new hospital in fast-growing RTP area of Durham",
+      "link": "https://www.wral.com/news/local/duke-proposes-new-rtp-hospital-november-2026/",
+      "published_at": "2026-11-30T21:48:02+00:00",
+      "summary_raw": "Duke is proposing to build a new hospital in the RTP area, moving 50 beds from Duke University Hospital. The inpatient beds at RTP would cover a broad range of services, including a full-service 24/7 emergency department with 12 treatment rooms.",
+      "id": "a004a65e3c48"
+    },
+    {
+      "source": "Wired",
+      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
+      "link": "https://www.wired.com/gallery/best-standing-desks/",
+      "published_at": "2026-11-30T21:15:50+00:00",
+      "summary_raw": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office.",
+      "id": "da9c16506f5e"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "The Supreme Court case that could change America's gun laws",
+      "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+      "published_at": "2026-11-30T13:38:52+00:00",
+      "summary_raw": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+      "id": "0463cac4db06"
+    },
+    {
+      "source": "NPR National",
+      "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+      "published_at": "2026-11-30T11:52:42+00:00",
+      "summary_raw": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+      "id": "58445f5d0dc9"
+    },
+    {
+      "source": "BBC World",
+      "title": "What Spain's election means for Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:23:04+00:00",
+      "summary_raw": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "id": "67445ca91891"
+    },
+    {
+      "source": "Science Daily",
+      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+      "published_at": "2026-11-30T10:59:10+00:00",
+      "summary_raw": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormone that contributes to high blood pressure and kidney scarring.",
+      "id": "36a9d8af016a"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Man shot dead in Fayetteville parking lot",
+      "link": "https://www.wral.com/news/local/man-shot-dead-fayetteville-parking-lot-november-2026/",
+      "published_at": "2026-11-30T21:02:27+00:00",
+      "summary_raw": "A homicide investigation is underway after officers responded to a shooting on South Reilly Road on Monday afternoon.",
+      "id": "dd82c3b8e230"
+    },
+    {
+      "source": "Wired",
+      "title": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
+      "link": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
+      "published_at": "2026-11-30T21:02:11+00:00",
+      "summary_raw": "Don’t snooze on these savings—Cyber Monday mattress deals are winding down.",
+      "id": "cc5302e41b4d"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+      "published_at": "2026-11-30T12:29:59+00:00",
+      "summary_raw": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+      "id": "8c274b46d37b"
+    },
+    {
+      "source": "NPR National",
+      "title": "Who will clean up when AI data centers become obsolete?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "summary_raw": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+      "id": "ffaf6f4ec492"
+    },
+    {
+      "source": "BBC World",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T18:41:40+00:00",
+      "summary_raw": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "id": "98347e091c55"
+    },
+    {
+      "source": "Science Daily",
+      "title": "A single injection could help stop osteoarthritis in its tracks",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+      "published_at": "2026-11-30T10:26:24+00:00",
+      "summary_raw": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene therapy injection produced long-lasting cartilage protection and pain relief.",
+      "id": "790c3c4bde5d"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Year of probation for North Carolina teen accused of making sexually explicit AI images of students",
+      "link": "https://www.wral.com/news/local/teen-sentenced-12-months-ai-explicit-images-minors-wake-county-november-2026/",
+      "published_at": "2026-11-30T20:51:47+00:00",
+      "summary_raw": "The unidentified teenager faced ten Class E felonies of sexual exploitation of a minor, and will now serve 12 months of probation after a judge's ruling.",
+      "id": "fc30ca7e8499"
+    },
+    {
+      "source": "Wired",
+      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
+      "published_at": "2026-11-30T19:51:31+00:00",
+      "summary_raw": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "id": "fb6a4d48857b"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "published_at": "2026-11-30T12:20:11+00:00",
+      "summary_raw": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+      "id": "ccee2678bc06"
+    },
+    {
+      "source": "NPR National",
+      "title": "San Francisco officials want to make life more affordable for residents amid AI boom",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+      "published_at": "2026-11-30T09:38:29+00:00",
+      "summary_raw": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families.",
+      "id": "28599df52792"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T17:12:42+00:00",
+      "summary_raw": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "id": "a004512435f0"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+      "published_at": "2026-11-30T02:54:32+00:00",
+      "summary_raw": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive a disability pension than morning people. Researchers suspect that disruptions to the body's internal clock, sleep problems, and unhealthy lifestyle habits may contribute to this increased risk.",
+      "id": "09cea78ee5bc"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "First day of Jordan Porter murder trial ends with jury selection underway",
+      "link": "https://www.wral.com/news/local/jordan-porter-offers-to-plead-guilty-to-lesser-charges-as-deadly-garner-crash-trial-begins-november-2026/",
+      "published_at": "2026-11-30T18:05:57+00:00",
+      "summary_raw": "Jordan Porter is willing to plead guilty to lesser charges in the deaths of a Garner family of three. Jury selection resumes Tuesday, with opening statements possible.",
+      "id": "2a5865ebaabb"
+    },
+    {
+      "source": "Wired",
+      "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+      "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
+      "published_at": "2026-11-30T19:30:00+00:00",
+      "summary_raw": "Cyber Monday is winding down, but the Air, Neo, and Pro are all still on sale.",
+      "id": "6f027a22f55e"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+      "published_at": "2026-11-30T11:52:42+00:00",
+      "summary_raw": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+      "id": "58445f5d0dc9"
+    },
+    {
+      "source": "NPR National",
+      "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+      "published_at": "2026-11-30T06:11:20+00:00",
+      "summary_raw": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
+      "id": "e156f88fc52f"
+    },
+    {
+      "source": "BBC World",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T15:46:43+00:00",
+      "summary_raw": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "id": "212596882d9e"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "published_at": "2026-11-30T02:03:01+00:00",
+      "summary_raw": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+      "id": "66740861c05c"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "North Carolina’s lithium-ion battery ban starts Dec. 1. Keep these out of the trash",
+      "link": "https://www.wral.com/news/local/nc-lithium-ion-battery-ban-december-2026/",
+      "published_at": "2026-11-30T17:52:36+00:00",
+      "summary_raw": "From disposable vapes to cordless power tools, many everyday products contain batteries that will be banned from North Carolina landfills starting Tuesday. Improper disposal has sparked costly fires at waste facilities across the state.",
+      "id": "94a2b7330131"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
+      "published_at": "2026-11-30T18:56:34+00:00",
+      "summary_raw": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games.",
+      "id": "1bf3ce44f5ac"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Trial over Alabama prison conditions begins Monday",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051550/trial-over-alabama-prison-conditions-begins-monday",
+      "published_at": "2026-11-30T09:37:39+00:00",
+      "summary_raw": "A trial over conditions at prisons in Alabama starts Monday in Huntsville. The federal government says the state system is violating prisoners' rights.",
+      "id": "1bc35712e1fc"
+    },
+    {
+      "source": "NPR National",
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "published_at": "2026-11-29T18:18:29+00:00",
+      "summary_raw": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "id": "c66761512433"
+    },
+    {
+      "source": "BBC World",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T15:42:06+00:00",
+      "summary_raw": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "id": "bce6ec0e4abc"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "published_at": "2026-11-30T01:02:24+00:00",
+      "summary_raw": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+      "id": "e96a2bd9c406"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Would Senate bill OK more AI data centers and fossil fuel infrastructure, as Hollywood actor says?",
+      "link": "https://www.wral.com/news/state/fact-check-senate-bill-ai-data-center-fossil-fuel-november-30/",
+      "published_at": "2026-11-30T17:17:06+00:00",
+      "summary_raw": "Actor and progressive activist Mark Ruffalo warned his social media followers about the Bipartisan American Affordability and Jobs Act being considered in Congress, saying the bill to loosen the permitting process for major energy projects, including data centers, would harm the environment.",
+      "id": "a4883553a654"
     },
     {
       "source": "Wired",
       "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
-      "published_at": "2026-11-30T00:58:10+00:00",
+      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
+      "published_at": "2026-11-30T18:30:00+00:00",
       "summary_raw": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
       "id": "d1932cf6338e"
     },
@@ -28,19 +460,51 @@
     },
     {
       "source": "NPR National",
-      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-      "published_at": "2026-11-29T18:18:29+00:00",
-      "summary_raw": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-      "id": "c66761512433"
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "published_at": "2026-11-29T16:32:50+00:00",
+      "summary_raw": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "id": "6cfa071b78ce"
     },
     {
       "source": "BBC World",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T23:19:35+00:00",
-      "summary_raw": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "id": "b786719984e6"
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T15:36:37+00:00",
+      "summary_raw": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "id": "85c5e28cfb11"
+    },
+    {
+      "source": "Science Daily",
+      "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+      "published_at": "2026-11-30T00:19:07+00:00",
+      "summary_raw": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.",
+      "id": "497c196dbe9a"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "NC gas tax to return Tuesday. Lawmakers aren’t expected to vote on an extension this week",
+      "link": "https://www.wral.com/news/local/nc-gas-tax-to-return-tuesday-state-house-lawmakers-arent-expected-to-vote-on-an-extension-this-week-nov-2026/",
+      "published_at": "2026-11-30T15:28:08+00:00",
+      "summary_raw": "North Carolina’s temporary gas tax suspension expires at the end of Monday, potentially driving up fuel prices just weeks before Christmas.",
+      "id": "2ca0fe517f3c"
+    },
+    {
+      "source": "Wired",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "published_at": "2026-11-30T18:02:03+00:00",
+      "summary_raw": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "id": "7466f9019165"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T14:28:39+00:00",
+      "summary_raw": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "id": "4a0c7e2a52c2"
     },
     {
       "source": "Science Daily",
@@ -51,44 +515,20 @@
       "id": "a929230c38f2"
     },
     {
-      "source": "WRAL Local",
-      "title": "House fire in Knightdale under control",
-      "link": "https://www.wral.com/news/local/house-fire-knightdale-under-control-november-2026/",
-      "published_at": "2026-11-29T23:44:55+00:00",
-      "summary_raw": "Officials are investigating the cause of a house fire that started on a home's deck on Pebble Drive on Sunday.",
-      "id": "9ddf0eaf5cf6"
-    },
-    {
       "source": "Wired",
-      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "published_at": "2026-11-30T00:17:24+00:00",
-      "summary_raw": "It's not too late to shop the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-      "id": "fb6a4d48857b"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "5 ways states could expand voting access after Democrats' election gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-      "published_at": "2026-11-29T10:00:00+00:00",
-      "summary_raw": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
-      "id": "ab000e083f45"
-    },
-    {
-      "source": "NPR National",
-      "title": "College Board says hackers likely used AI to access student accounts",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-      "published_at": "2026-11-29T16:32:50+00:00",
-      "summary_raw": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-      "id": "6cfa071b78ce"
+      "title": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
+      "link": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
+      "published_at": "2026-11-30T16:41:11+00:00",
+      "summary_raw": "Always wanted a Sonos speaker but scared off by the price? Cyber Monday is one of the best times to shop the brand.",
+      "id": "72d9b78e8781"
     },
     {
       "source": "BBC World",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T21:25:49+00:00",
-      "summary_raw": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "id": "1bca66aa75ba"
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T12:45:13+00:00",
+      "summary_raw": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "id": "70df10786d37"
     },
     {
       "source": "Science Daily",
@@ -99,44 +539,20 @@
       "id": "596c928c4856"
     },
     {
-      "source": "WRAL Local",
-      "title": "Person suffers life-threatening injuries in Durham crash",
-      "link": "https://www.wral.com/news/local/durham-crash-holloway-street-life-threatening-injuries-november-2026/",
-      "published_at": "2026-11-29T23:13:33+00:00",
-      "summary_raw": "One person was hospitalized with life-threatening injuries after a two-vehicle crash Sunday on Holloway Street, according to Durham police.",
-      "id": "13ebf69d80bc"
-    },
-    {
       "source": "Wired",
-      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
-      "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
-      "published_at": "2026-11-29T21:44:34+00:00",
-      "summary_raw": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
-      "id": "a8e992e096d6"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-      "published_at": "2026-11-29T09:38:16+00:00",
-      "summary_raw": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-      "id": "d9303cb88aa8"
-    },
-    {
-      "source": "NPR National",
-      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "published_at": "2026-11-29T02:03:19+00:00",
-      "summary_raw": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
-      "id": "f34f73fe00f5"
+      "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
+      "link": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
+      "published_at": "2026-11-30T16:28:41+00:00",
+      "summary_raw": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
+      "id": "1604b901b2c4"
     },
     {
       "source": "BBC World",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T21:00:57+00:00",
-      "summary_raw": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "id": "682291f4801c"
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T12:15:33+00:00",
+      "summary_raw": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "id": "7012c1ae6d69"
     },
     {
       "source": "Science Daily",
@@ -147,44 +563,20 @@
       "id": "b642ccb0d12b"
     },
     {
-      "source": "WRAL Local",
-      "title": "Post Thanksgiving travel keeps RDU busy",
-      "link": "https://www.wral.com/news/local/post-thanksgiving-travel-rdu-november-2026/",
-      "published_at": "2026-11-29T22:50:30+00:00",
-      "summary_raw": "Travelers continue making their way through Raleigh-Durham International Airport Sunday as Thanksgiving weekend comes to a close.",
-      "id": "b31002e16a0d"
-    },
-    {
       "source": "Wired",
-      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
-      "link": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
-      "published_at": "2026-11-29T19:58:15+00:00",
-      "summary_raw": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
-      "id": "e54f3ddffe42"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
-      "published_at": "2026-11-28T12:39:24+00:00",
-      "summary_raw": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
-      "id": "509276d54536"
-    },
-    {
-      "source": "NPR National",
-      "title": "These musicians are making life for seniors richer one note at a time",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time",
-      "published_at": "2026-11-28T22:31:16+00:00",
-      "summary_raw": "Marisa Peñaloza met with a volunteer musician who is part of a group that performs for seniors in hospitals across the country.",
-      "id": "b14a6b84bfdb"
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
+      "link": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/",
+      "published_at": "2026-11-30T16:14:53+00:00",
+      "summary_raw": "Get these discounts on Apple’s best iPads before Cyber Monday sales end, including $150 off the latest iPad Air.",
+      "id": "a8e992e096d6"
     },
     {
       "source": "BBC World",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T17:36:28+00:00",
-      "summary_raw": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "id": "54f69649c699"
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T12:09:09+00:00",
+      "summary_raw": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+      "id": "62e58044dc1a"
     },
     {
       "source": "Science Daily",
@@ -195,44 +587,20 @@
       "id": "32d807cee0f1"
     },
     {
-      "source": "WRAL Local",
-      "title": "End of gas tax suspension could fuel price increase at the pump",
-      "link": "https://www.wral.com/news/local/end-of-gas-tax-suspension-fuel-price-increase-november-2026/",
-      "published_at": "2026-11-29T21:40:41+00:00",
-      "summary_raw": "North Carolinians should expect to pay more at the pump as soon as Tuesday. The state's 41-cent-per-gallon gas tax was suspended Oct. 10, but it is scheduled to return Dec. 1.",
-      "id": "4385e5972e1f"
-    },
-    {
       "source": "Wired",
-      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-      "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
-      "published_at": "2026-11-29T18:40:00+00:00",
-      "summary_raw": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-      "id": "163af4e61fc3"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "New wave of Democratic attorneys general may reshape the justice system",
-      "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-      "published_at": "2026-11-28T10:00:00+00:00",
-      "summary_raw": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
-      "id": "4218c2a9f720"
-    },
-    {
-      "source": "NPR National",
-      "title": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66",
-      "published_at": "2026-11-28T22:31:09+00:00",
-      "summary_raw": "As the real Route 66th marks its centennial, NPR visits Seligman, Ariz., the inspiration for Radiator Springs - the fictional Route 66 town in the 2006 animated film \"Cars.\"",
-      "id": "0bcd13f421ad"
+      "title": "The Best Cyber Monday Streaming Deals (2026): Up to 62% Off Disney, HBO, and More",
+      "link": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026/",
+      "published_at": "2026-11-30T15:57:18+00:00",
+      "summary_raw": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+      "id": "19fe49a0f403"
     },
     {
       "source": "BBC World",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T14:47:03+00:00",
-      "summary_raw": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "id": "2a7c6b1e6aa1"
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T11:35:34+00:00",
+      "summary_raw": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "id": "0e44b9bb7a66"
     },
     {
       "source": "Science Daily",
@@ -243,44 +611,20 @@
       "id": "ddebd787d8d7"
     },
     {
-      "source": "WRAL Local",
-      "title": "App State professor receives grant to make sweet potato milk",
-      "link": "https://www.wral.com/news/state/app-state-professor-grant-sweet-potato-milk-november-2026/",
-      "published_at": "2026-11-29T13:21:20+00:00",
-      "summary_raw": "The project, called Rootsii, began about three years ago when students in the university’s Fermentation Science Lab were looking for ways to make non-dairy, plant-based milk.",
-      "id": "a606ad8607df"
-    },
-    {
       "source": "Wired",
-      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-      "link": "https://www.wired.com/live/cyber-monday-live-2026/",
-      "published_at": "2026-11-29T16:41:29+00:00",
-      "summary_raw": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
-      "id": "07520e1d1df0"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "With Abbott out, what does the future look like for data centers in Texas?",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-      "published_at": "2026-11-27T22:20:33+00:00",
-      "summary_raw": "Texas has been one of the most welcoming states for data centers, but that might change with a new governor coming in.",
-      "id": "50c9b5aa045d"
-    },
-    {
-      "source": "NPR National",
-      "title": "Williamsburg interpreters embody revolutionary America in full, even the ugly parts",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts",
-      "published_at": "2026-11-28T22:31:07+00:00",
-      "summary_raw": "For 100 years, Colonial Williamsburg in Virginia has functioned like a living museum, telling the story of America's founding, including the parts that are hard to hear.",
-      "id": "a9826c26eb74"
+      "title": "The Best Cyber Monday Gaming Deals I’ve Found (2026)",
+      "link": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/",
+      "published_at": "2026-11-30T15:30:15+00:00",
+      "summary_raw": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far.",
+      "id": "d64f1974848c"
     },
     {
       "source": "BBC World",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T14:09:46+00:00",
-      "summary_raw": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "id": "769a4b9a9420"
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T10:37:42+00:00",
+      "summary_raw": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "id": "b0c2c5cebf35"
     },
     {
       "source": "Science Daily",
@@ -291,356 +635,12 @@
       "id": "2dd694a98212"
     },
     {
-      "source": "WRAL Local",
-      "title": "CSX train hit car on Fayetteville tracks, no injuries",
-      "link": "https://www.wral.com/news/local/csx-train-hit-car-fayetteville-november-2026/",
-      "published_at": "2026-11-29T12:47:59+00:00",
-      "summary_raw": "A CSX train hit an unoccupied car on Sunday morning in Fayetteville.",
-      "id": "d06c09094ce9"
-    },
-    {
       "source": "Wired",
-      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
-      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/",
-      "published_at": "2026-11-29T16:12:57+00:00",
-      "summary_raw": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
-      "id": "1026a1bec81f"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Postmortem of AI ads",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6045833/postmortem-of-ai-ads",
-      "published_at": "2026-11-27T21:58:19+00:00",
-      "summary_raw": "The data AI companies have been accumulating in this cycle will help serve future ads to hyper-specific audiences.",
-      "id": "3391c2658b57"
-    },
-    {
-      "source": "NPR National",
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "published_at": "2026-11-28T22:30:32+00:00",
-      "summary_raw": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-      "id": "3cb150afaa06"
-    },
-    {
-      "source": "BBC World",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T10:50:34+00:00",
-      "summary_raw": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "id": "acaa50781ad0"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "published_at": "2026-11-29T11:03:12+00:00",
-      "summary_raw": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-      "id": "696306cad3c8"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Law enforcement ask public's help in identifying driver of pedestrian hit-and-run in Johnston County",
-      "link": "https://www.wral.com/news/local/pedestrian-killed-in-white-box-truck-hit-and-run-november-2026/",
-      "published_at": "2026-11-29T02:57:36+00:00",
-      "summary_raw": "State Highway Patrol is asking for the public's help in identifying the driver of a white box truck involved in the fatal hit-and-run of a pedestrian in Johnston County.",
-      "id": "1d6d28880920"
-    },
-    {
-      "source": "Wired",
-      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
-      "link": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
-      "published_at": "2026-11-29T14:47:40+00:00",
-      "summary_raw": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
-      "id": "19fe49a0f403"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-      "published_at": "2026-11-27T10:00:00+00:00",
-      "summary_raw": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
-      "id": "8852bb397a39"
-    },
-    {
-      "source": "NPR National",
-      "title": "Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on",
-      "published_at": "2026-11-28T22:21:45+00:00",
-      "summary_raw": "Thousands of people gathered in New York City to celebrate the 100th edition of the annual Macy's Thanksgiving Day Parade.",
-      "id": "451eaa464237"
-    },
-    {
-      "source": "BBC World",
-      "title": "Why Spain's election is so important",
-      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T08:41:47+00:00",
-      "summary_raw": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "id": "759088619ca5"
-    },
-    {
-      "source": "Science Daily",
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-      "published_at": "2026-11-29T09:13:43+00:00",
-      "summary_raw": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
-      "id": "ee86de2a480b"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "'Come back blazing:' House of Art rises from ashes, reopening two years after being closed by fire",
-      "link": "https://www.wral.com/news/local/house-of-art-reopens-two-years-after-fire-closes-raleigh-bar-november-2026/",
-      "published_at": "2026-11-29T02:39:51+00:00",
-      "summary_raw": "The House of Art bar in downtown Raleigh welcomed its first guests Saturday night since burning down in a January 2025 fire that investigators said was intentionally set.",
-      "id": "c7c818c19006"
-    },
-    {
-      "source": "Wired",
-      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
-      "published_at": "2026-11-29T13:15:04+00:00",
-      "summary_raw": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "id": "1f424614133a"
-    },
-    {
-      "source": "NPR National",
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-      "published_at": "2026-11-28T17:32:26+00:00",
-      "summary_raw": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-      "id": "21cc5e750b4b"
-    },
-    {
-      "source": "BBC World",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T05:44:25+00:00",
-      "summary_raw": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "id": "73dccb43ebd5"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "published_at": "2026-11-29T04:15:58+00:00",
-      "summary_raw": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
-      "id": "d90eb4ed5db5"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Bill Belichick didn't forget NC State QB CJ Bailey's colorful comments: 'He had a lot to say'",
-      "link": "https://www.wral.com/news/local/bill-belichick-cj-bailey-nc-state-north-carolina-comments-november-2026/",
-      "published_at": "2026-11-29T00:37:12+00:00",
-      "summary_raw": "The UNC coach took a subtle jab when asked about Bailey, who threw three second-half interceptions in the Tar Heels’ 35-6 win in Chapel Hill.",
-      "id": "1754249ff007"
-    },
-    {
-      "source": "Wired",
-      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
-      "published_at": "2026-11-29T13:10:28+00:00",
-      "summary_raw": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-      "id": "1bf3ce44f5ac"
-    },
-    {
-      "source": "NPR National",
-      "title": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6054072/iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left-safety-in-question",
-      "published_at": "2026-11-28T12:39:30+00:00",
-      "summary_raw": "An explosion of degraded chemicals has left people in Iowa wondering how safe their air, land, and water is now. NPR's Scott Simon talks with farmer Sue Dyer.",
-      "id": "f25e578d661c"
-    },
-    {
-      "source": "BBC World",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:28:05+00:00",
-      "summary_raw": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "id": "1062d15389e8"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-      "published_at": "2026-11-29T03:18:11+00:00",
-      "summary_raw": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.",
-      "id": "e7ac777eafab"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Driver charged after swerving into oncoming traffic, killing motorcyclist near Garland",
-      "link": "https://www.wral.com/news/local/driver-charged-swerving-oncoming-traffic-killing-motorcyclist-garland-november-2026/",
-      "published_at": "2026-11-28T21:41:27+00:00",
-      "summary_raw": "Delbert Ray Stewart, 71, died at the scene along US 701 Saturday morning.",
-      "id": "91b7ede79b10"
-    },
-    {
-      "source": "Wired",
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
-      "published_at": "2026-11-29T12:57:08+00:00",
-      "summary_raw": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "id": "d7379a0c833e"
-    },
-    {
-      "source": "BBC World",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:17:31+00:00",
-      "summary_raw": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "id": "8757c30a02e3"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Why damaged nerves struggle to heal may come down to a single protein",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-      "published_at": "2026-11-29T00:58:19+00:00",
-      "summary_raw": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
-      "id": "464fd8f43bda"
-    },
-    {
-      "source": "Wired",
-      "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-      "link": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
-      "published_at": "2026-11-29T12:00:00+00:00",
-      "summary_raw": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
-      "id": "29168a93fefc"
-    },
-    {
-      "source": "BBC World",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:00:28+00:00",
-      "summary_raw": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-      "id": "39235ef5de1b"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-      "published_at": "2026-11-28T23:51:04+00:00",
-      "summary_raw": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
-      "id": "0dff212b46ac"
-    },
-    {
-      "source": "Wired",
-      "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-      "link": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-      "published_at": "2026-11-29T11:30:00+00:00",
-      "summary_raw": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
-      "id": "131c49605566"
-    },
-    {
-      "source": "BBC World",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:58:01+00:00",
-      "summary_raw": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "id": "cbdbe7e860c1"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists may have discovered the hidden root cause of allergies",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-      "published_at": "2026-11-28T13:58:25+00:00",
-      "summary_raw": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
-      "id": "0e3483613beb"
-    },
-    {
-      "source": "Wired",
-      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-      "link": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-      "published_at": "2026-11-29T11:00:00+00:00",
-      "summary_raw": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
-      "id": "9dd36bb5b335"
-    },
-    {
-      "source": "BBC World",
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:15:37+00:00",
-      "summary_raw": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "id": "7964ee11b864"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "published_at": "2026-11-28T13:44:12+00:00",
-      "summary_raw": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-      "id": "9e20a2be2f9d"
-    },
-    {
-      "source": "Wired",
-      "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-      "link": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
-      "published_at": "2026-11-29T10:30:00+00:00",
-      "summary_raw": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
-      "id": "e7fff2434c2a"
-    },
-    {
-      "source": "BBC World",
-      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:01:11+00:00",
-      "summary_raw": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
-      "id": "b3ea1b367e2c"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists create stunning, non-fading paint without a single pigment",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-      "published_at": "2026-11-28T13:34:17+00:00",
-      "summary_raw": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles. The coating is so lightweight that the color layer for an entire passenger airliner could theoretically weigh less than a carton of milk.",
-      "id": "80bec0f4ef64"
-    },
-    {
-      "source": "Wired",
-      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-      "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-      "published_at": "2026-11-29T10:25:05+00:00",
-      "summary_raw": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-      "id": "6f027a22f55e"
-    },
-    {
-      "source": "BBC World",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T23:14:55+00:00",
-      "summary_raw": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "id": "87540b881342"
-    },
-    {
-      "source": "Science Daily",
-      "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
-      "published_at": "2026-11-28T13:20:15+00:00",
-      "summary_raw": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful new strategy for preventing potentially deadly metastasis.",
-      "id": "356fb02882fb"
-    },
-    {
-      "source": "Wired",
-      "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
-      "link": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
-      "published_at": "2026-11-29T10:00:00+00:00",
-      "summary_raw": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
-      "id": "1af47fb5b7a6"
-    },
-    {
-      "source": "BBC World",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T20:57:51+00:00",
-      "summary_raw": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "id": "6d141614a1a1"
-    },
-    {
-      "source": "Science Daily",
-      "title": "New cancer drug tears down tumors’ walls and unleashes the immune system",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
-      "published_at": "2026-11-28T12:54:23+00:00",
-      "summary_raw": "A promising experimental drug breaks down the protective barriers that many deadly cancers use to hide from the immune system. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and made otherwise resistant tumors vulnerable to immunotherapy. The treatment also created lasting immune memory that protected animals against future tumors.",
-      "id": "eb86f7fecac5"
+      "title": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)",
+      "link": "https://www.wired.com/story/currentbody-cyber-monday-deals-11-30-2026/",
+      "published_at": "2026-11-30T15:20:19+00:00",
+      "summary_raw": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
+      "id": "e4f85d2054c7"
     }
   ]
 }

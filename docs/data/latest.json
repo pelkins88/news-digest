@@ -1,14 +1,14 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-06T01:29:35.580912+00:00",
+  "generated_at": "2026-12-06T19:08:25.408731+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Burlington police investigate shooting at TJ Maxx on University Drive",
-      "link": "https://www.wral.com/news/state/burlington-police-investigate-shooting-tj-maxx-dec-2026/",
-      "published_at": "2026-12-06T01:04:20+00:00",
-      "summary_raw": "Police say an altercation occurred between individuals who know each other. During the incident police said one individual displayed a firearm and discharged it in front of the TJ Maxx.",
-      "id": "1db81e056b1e"
+      "title": "Wake County deputies investigating reported home invasion that resulted in multiple injuries",
+      "link": "https://www.wral.com/news/local/home-invasion-wake-county-deputies-multiple-injuries-december-2026/",
+      "published_at": "2026-12-06T17:04:18+00:00",
+      "summary_raw": "Wake County Sheriff's deputies responded to a report of a home invasion on Old Maple Drive that left the residents and suspect injured.",
+      "id": "bfe379480c6b"
     },
     {
       "source": "WRAL Weather",
@@ -20,11 +20,155 @@
     },
     {
       "source": "Wired",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "summary_raw": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "id": "65246a2075a5"
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "summary_raw": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "id": "aefb87bb2e4d"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "published_at": "2026-12-06T13:12:31+00:00",
+      "summary_raw": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
+      "id": "6c2cdfdb83ae"
+    },
+    {
+      "source": "NPR National",
+      "title": "Trump administration releases hundreds of unredacted USAID documents",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
+      "published_at": "2026-12-06T13:35:53+00:00",
+      "summary_raw": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
+      "id": "44c483819b53"
+    },
+    {
+      "source": "BBC World",
+      "title": "Gambian president wins third term in tight election",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T18:53:33+00:00",
+      "summary_raw": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "id": "e3b9a57a4017"
+    },
+    {
+      "source": "Science Daily",
+      "title": "One in five cancers may share the same hidden weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+      "published_at": "2026-12-06T12:31:54+00:00",
+      "summary_raw": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
+      "id": "6c8d8f380d5e"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Seasonal visitor restriction at Triangle hospitals amid rise in respiratory illness",
+      "link": "https://www.wral.com/news/local/seasonal-visitor-restriction-triangle-hospitals-december-2026/",
+      "published_at": "2026-12-06T15:32:18+00:00",
+      "summary_raw": "Hospitals around the Triangle and greater North Carolina are temporarily restricting visitors due to an increase of respiratory illnesses, including COVID.",
+      "id": "4cc9f86baf20"
+    },
+    {
+      "source": "Wired",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "published_at": "2026-12-06T11:30:00+00:00",
+      "summary_raw": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "id": "9853a8aabe95"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "published_at": "2026-12-06T12:25:35+00:00",
+      "summary_raw": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
+      "id": "4280d6574a9a"
+    },
+    {
+      "source": "NPR National",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "published_at": "2026-12-06T12:38:44+00:00",
+      "summary_raw": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+      "id": "204f6254a083"
+    },
+    {
+      "source": "BBC World",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T18:02:44+00:00",
+      "summary_raw": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "id": "bed52d2c1896"
+    },
+    {
+      "source": "Science Daily",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "published_at": "2026-12-06T07:34:35+00:00",
+      "summary_raw": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "id": "bfa68004a1bf"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Four hospitalized after impaired driver hit them in wrong way crash in Chatham County",
+      "link": "https://www.wral.com/news/local/wrong-way-impaired-crash-chatham-county-december-2026/",
+      "published_at": "2026-12-06T13:28:53+00:00",
+      "summary_raw": "A driver was impaired and driving the wrong way on US-64 and hit a car head-on around 1:40 a.m., according to the North Carolina State Highway Patrol.",
+      "id": "ced9bfd4e7ec"
+    },
+    {
+      "source": "Wired",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "link": "https://www.wired.com/review/akai-mpc-sample/",
+      "published_at": "2026-12-06T11:05:00+00:00",
+      "summary_raw": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "id": "bb0165a95ff6"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "published_at": "2026-12-06T10:00:00+00:00",
+      "summary_raw": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+      "id": "df38ac007322"
+    },
+    {
+      "source": "NPR National",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "published_at": "2026-12-06T10:00:00+00:00",
+      "summary_raw": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+      "id": "df38ac007322"
+    },
+    {
+      "source": "BBC World",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T17:18:09+00:00",
+      "summary_raw": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "id": "aa51dd398f0f"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "published_at": "2026-12-06T06:39:56+00:00",
+      "summary_raw": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+      "id": "f5bc81d09083"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Raleigh police: Officer shot a man barricaded in an apartment on Six Forks Road",
+      "link": "https://www.wral.com/news/local/raleigh-police-investigation-six-forks-road-dec-2026/",
+      "published_at": "2026-12-06T05:11:39+00:00",
+      "summary_raw": "Raleigh police say a man is in the hospital with serious injuries after he was shot by an officer during a standoff at an apartment on Six Forks Road. The police response began after a report of domestic violence at the home.",
+      "id": "a14f5978af3b"
+    },
+    {
+      "source": "Wired",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "published_at": "2026-12-06T10:30:00+00:00",
+      "summary_raw": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "id": "b7cd8d7f6d10"
     },
     {
       "source": "NPR Politics",
@@ -44,35 +188,35 @@
     },
     {
       "source": "BBC World",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T23:09:51+00:00",
-      "summary_raw": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "id": "133c948a1f44"
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T17:18:08+00:00",
+      "summary_raw": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "id": "05f821764aac"
     },
     {
       "source": "Science Daily",
-      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-      "published_at": "2026-12-05T17:50:11+00:00",
-      "summary_raw": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
-      "id": "37f4fb655184"
+      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+      "published_at": "2026-12-06T04:19:35+00:00",
+      "summary_raw": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
+      "id": "eff467f01cb9"
     },
     {
       "source": "WRAL Local",
-      "title": "Lenoir County man charged with multiple counts of indecent liberties with a child",
-      "link": "https://www.wral.com/news/state/lenoir-county-man-charged-indecent-liberties-child-dec-2026/",
-      "published_at": "2026-12-05T23:25:17+00:00",
-      "summary_raw": "The Lenoir County Sheriff's Office arrested John Michael Boykin, 62, on Friday. He is charged with eight counts of indecent liberties with a child.",
-      "id": "0f473936504b"
+      "title": "Man charged after shots fired at Burlington TJ Maxx",
+      "link": "https://www.wral.com/news/state/burlington-police-investigate-shooting-tj-maxx-dec-2026/",
+      "published_at": "2026-12-06T01:04:20+00:00",
+      "summary_raw": "Information about Man charged after shots fired at Burlington TJ Maxx",
+      "id": "1db81e056b1e"
     },
     {
       "source": "Wired",
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "published_at": "2026-12-05T12:00:00+00:00",
-      "summary_raw": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-      "id": "3af1076c7b08"
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "published_at": "2026-12-06T10:00:00+00:00",
+      "summary_raw": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "id": "17c6425140ec"
     },
     {
       "source": "NPR Politics",
@@ -92,19 +236,67 @@
     },
     {
       "source": "BBC World",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T22:59:01+00:00",
-      "summary_raw": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "id": "565c2c241324"
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T16:45:42+00:00",
+      "summary_raw": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "id": "2c1f49e632d1"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
-      "published_at": "2026-12-05T17:21:00+00:00",
-      "summary_raw": "New research is bringing scientists closer to understanding how multiple sclerosis damages the protective coating surrounding nerve fibers and how that damage might be repaired. The findings could guide the development of future therapies that restore lost myelin rather than simply suppress the immune system.",
-      "id": "0c0795c038a9"
+      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+      "published_at": "2026-12-05T23:50:41+00:00",
+      "summary_raw": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+      "id": "ed2d73e737cc"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Lenoir County man charged with multiple counts of indecent liberties with a child",
+      "link": "https://www.wral.com/news/state/lenoir-county-man-charged-indecent-liberties-child-dec-2026/",
+      "published_at": "2026-12-05T23:25:17+00:00",
+      "summary_raw": "The Lenoir County Sheriff's Office arrested John Michael Boykin, 62, on Friday. He is charged with eight counts of indecent liberties with a child.",
+      "id": "0f473936504b"
+    },
+    {
+      "source": "Wired",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "summary_raw": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "id": "65246a2075a5"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "published_at": "2026-12-05T19:27:13+00:00",
+      "summary_raw": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "id": "c84b0c1a6953"
+    },
+    {
+      "source": "NPR National",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "published_at": "2026-12-05T19:27:13+00:00",
+      "summary_raw": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "id": "c84b0c1a6953"
+    },
+    {
+      "source": "BBC World",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T16:45:33+00:00",
+      "summary_raw": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "id": "d6ad84ff4559"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover a hidden world of microbial activity on your skin",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+      "published_at": "2026-12-05T23:42:20+00:00",
+      "summary_raw": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for acne, eczema, and psoriasis.",
+      "id": "db6630f1deb5"
     },
     {
       "source": "WRAL Local",
@@ -116,43 +308,43 @@
     },
     {
       "source": "Wired",
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "published_at": "2026-12-05T11:30:00+00:00",
-      "summary_raw": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-      "id": "a656d882af2a"
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "summary_raw": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+      "id": "3af1076c7b08"
     },
     {
       "source": "NPR Politics",
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-      "published_at": "2026-12-05T19:27:13+00:00",
-      "summary_raw": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-      "id": "c84b0c1a6953"
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "published_at": "2026-12-05T18:25:34+00:00",
+      "summary_raw": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "id": "3dde4e600bdc"
     },
     {
       "source": "NPR National",
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-      "published_at": "2026-12-05T19:27:13+00:00",
-      "summary_raw": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-      "id": "c84b0c1a6953"
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "published_at": "2026-12-05T18:25:34+00:00",
+      "summary_raw": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "id": "3dde4e600bdc"
     },
     {
       "source": "BBC World",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T21:48:29+00:00",
-      "summary_raw": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "id": "916ac0d45e7f"
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T14:08:35+00:00",
+      "summary_raw": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "id": "e34fa9ebaf49"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "published_at": "2026-12-05T16:49:51+00:00",
-      "summary_raw": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
-      "id": "c9360c9b0305"
+      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+      "published_at": "2026-12-05T22:58:13+00:00",
+      "summary_raw": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake of four essential nutrients: iodine, calcium, riboflavin, and vitamin B12.",
+      "id": "399f91478c6b"
     },
     {
       "source": "WRAL Local",
@@ -164,59 +356,11 @@
     },
     {
       "source": "Wired",
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "published_at": "2026-12-05T11:00:00+00:00",
-      "summary_raw": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-      "id": "89c63fbe9336"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "published_at": "2026-12-05T18:25:34+00:00",
-      "summary_raw": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-      "id": "3dde4e600bdc"
-    },
-    {
-      "source": "NPR National",
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "published_at": "2026-12-05T18:25:34+00:00",
-      "summary_raw": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-      "id": "3dde4e600bdc"
-    },
-    {
-      "source": "BBC World",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T20:46:13+00:00",
-      "summary_raw": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "id": "fa28f22469d3"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover a hidden backup power system inside the heart",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
-      "published_at": "2026-12-05T06:02:48+00:00",
-      "summary_raw": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
-      "id": "db7615077324"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Hurricanes host Maple Leafs for 'Saturday Night Hockey on WRAL'",
-      "link": "https://www.wral.com/news/local/hurricanes-maple-leafs-december-5-2026/",
-      "published_at": "2026-12-05T15:47:35+00:00",
-      "summary_raw": "Fans can catch all the action on WRAL, which will carry the Hurricanes' broadcast as part of the team's newly launched Hurricanes Hockey Network.",
-      "id": "e0eaa6577f1f"
-    },
-    {
-      "source": "Wired",
-      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-      "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-      "published_at": "2026-12-05T10:30:00+00:00",
-      "summary_raw": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-      "id": "9bb5c68e37df"
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+      "published_at": "2026-12-05T11:30:00+00:00",
+      "summary_raw": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "id": "a656d882af2a"
     },
     {
       "source": "NPR Politics",
@@ -236,35 +380,35 @@
     },
     {
       "source": "BBC World",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T20:16:36+00:00",
-      "summary_raw": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "id": "a5f586ca1b9e"
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T13:24:41+00:00",
+      "summary_raw": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+      "id": "499afa9e16b2"
     },
     {
       "source": "Science Daily",
-      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-      "published_at": "2026-12-05T05:21:30+00:00",
-      "summary_raw": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
-      "id": "de161bbb1771"
+      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "published_at": "2026-12-05T22:38:35+00:00",
+      "summary_raw": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+      "id": "6f9334b87306"
     },
     {
       "source": "WRAL Local",
-      "title": "Violent struggle between Spring Lake man and Florida state troopers",
-      "link": "https://www.wral.com/news/local/violent-struggle-between-spring-lake-man-florida-state-troopers-december-2026/",
-      "published_at": "2026-12-05T14:56:40+00:00",
-      "summary_raw": "Investigators say a man was walking down the middle of I-4 on Thursday near U.S. 27 in Polk County and punching vehicles as they passed. When a trooper arrived and tried to handcuff him, authorities say Gore fought back.",
-      "id": "e50780c5531d"
+      "title": "Hurricanes host Maple Leafs for 'Saturday Night Hockey on WRAL'",
+      "link": "https://www.wral.com/news/local/hurricanes-maple-leafs-december-5-2026/",
+      "published_at": "2026-12-05T15:47:35+00:00",
+      "summary_raw": "Fans can catch all the action on WRAL, which will carry the Hurricanes' broadcast as part of the team's newly launched Hurricanes Hockey Network.",
+      "id": "e0eaa6577f1f"
     },
     {
       "source": "Wired",
-      "title": "Somebody Made a Better Desktop App for Spotify",
-      "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-      "published_at": "2026-12-05T10:00:00+00:00",
-      "summary_raw": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-      "id": "7e30a9f9aa90"
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "published_at": "2026-12-05T11:00:00+00:00",
+      "summary_raw": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+      "id": "89c63fbe9336"
     },
     {
       "source": "NPR Politics",
@@ -284,35 +428,35 @@
     },
     {
       "source": "BBC World",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T19:04:15+00:00",
-      "summary_raw": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "id": "475e85664a51"
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T13:04:25+00:00",
+      "summary_raw": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "id": "eeecd3ffb85f"
     },
     {
       "source": "Science Daily",
-      "title": "An extinct human species survived where scientists thought it couldn’t",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "published_at": "2026-12-04T23:23:46+00:00",
-      "summary_raw": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
-      "id": "fd07df3c77a1"
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "published_at": "2026-12-05T21:29:51+00:00",
+      "summary_raw": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+      "id": "eccf8e875292"
     },
     {
       "source": "WRAL Local",
-      "title": "Large emergency response to late-night house fire in Garner",
-      "link": "https://www.wral.com/news/local/house-fire-old-scarborough-lane-garner-december-2026/",
-      "published_at": "2026-12-05T12:34:00+00:00",
-      "summary_raw": "The Garner Fire Department responded to a house fire around midnight on Saturday.",
-      "id": "57af18da34a1"
+      "title": "Violent struggle between Spring Lake man and Florida state troopers",
+      "link": "https://www.wral.com/news/local/violent-struggle-between-spring-lake-man-florida-state-troopers-december-2026/",
+      "published_at": "2026-12-05T14:56:40+00:00",
+      "summary_raw": "Investigators say a man was walking down the middle of I-4 on Thursday near U.S. 27 in Polk County and punching vehicles as they passed. When a trooper arrived and tried to handcuff him, authorities say Gore fought back.",
+      "id": "e50780c5531d"
     },
     {
       "source": "Wired",
-      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-      "link": "https://www.wired.com/story/hungryroot-promo-code/",
-      "published_at": "2026-12-05T06:00:00+00:00",
-      "summary_raw": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
-      "id": "cf287ace425f"
+      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+      "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+      "published_at": "2026-12-05T10:30:00+00:00",
+      "summary_raw": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+      "id": "9bb5c68e37df"
     },
     {
       "source": "NPR Politics",
@@ -332,27 +476,75 @@
     },
     {
       "source": "BBC World",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T18:55:01+00:00",
-      "summary_raw": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "id": "edfbfb6df408"
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T12:17:02+00:00",
+      "summary_raw": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "id": "326786347690"
     },
     {
       "source": "Science Daily",
-      "title": "Light reveals the invisible flaws in next-generation semiconductors",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
-      "published_at": "2026-12-04T23:20:33+00:00",
-      "summary_raw": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
-      "id": "f73a0c4dca2d"
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "published_at": "2026-12-05T20:51:29+00:00",
+      "summary_raw": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+      "id": "a915a1fd4f0e"
     },
     {
       "source": "WRAL Local",
-      "title": "Two seriously injured in I-95 crash in Johnston County",
-      "link": "https://www.wral.com/news/local/two-seriously-injured-i-95-johnston-county-december-2026/",
-      "published_at": "2026-12-05T11:38:20+00:00",
-      "summary_raw": "Two people were seriously hurt after a crash in Johnston County on Friday night.",
-      "id": "71eeffdad22d"
+      "title": "Large emergency response to late-night house fire in Garner",
+      "link": "https://www.wral.com/news/local/house-fire-old-scarborough-lane-garner-december-2026/",
+      "published_at": "2026-12-05T12:34:00+00:00",
+      "summary_raw": "The Garner Fire Department responded to a house fire around midnight on Saturday.",
+      "id": "57af18da34a1"
+    },
+    {
+      "source": "Wired",
+      "title": "Somebody Made a Better Desktop App for Spotify",
+      "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "summary_raw": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+      "id": "7e30a9f9aa90"
+    },
+    {
+      "source": "BBC World",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T12:09:52+00:00",
+      "summary_raw": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "id": "095d56e5a1f3"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "published_at": "2026-12-05T17:50:11+00:00",
+      "summary_raw": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "id": "37f4fb655184"
+    },
+    {
+      "source": "Wired",
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "link": "https://www.wired.com/story/hungryroot-promo-code/",
+      "published_at": "2026-12-05T06:00:00+00:00",
+      "summary_raw": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+      "id": "cf287ace425f"
+    },
+    {
+      "source": "BBC World",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T10:51:18+00:00",
+      "summary_raw": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "id": "b9091bb07d68"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
+      "published_at": "2026-12-05T17:21:00+00:00",
+      "summary_raw": "New research is bringing scientists closer to understanding how multiple sclerosis damages the protective coating surrounding nerve fibers and how that damage might be repaired. The findings could guide the development of future therapies that restore lost myelin rather than simply suppress the immune system.",
+      "id": "0c0795c038a9"
     },
     {
       "source": "Wired",
@@ -363,44 +555,20 @@
       "id": "8d7d1246c44f"
     },
     {
-      "source": "NPR Politics",
-      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-      "published_at": "2026-12-05T03:49:54+00:00",
-      "summary_raw": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-      "id": "63a5f53530d6"
-    },
-    {
-      "source": "NPR National",
-      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-      "published_at": "2026-12-05T12:39:58+00:00",
-      "summary_raw": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-      "id": "e5301f35c1ad"
-    },
-    {
       "source": "BBC World",
-      "title": "Trump renames California forest after film star John Wayne",
-      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T16:59:38+00:00",
-      "summary_raw": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "id": "a8767a97b686"
+      "title": "British runner 'stable' after Colombia crash",
+      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T10:48:06+00:00",
+      "summary_raw": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+      "id": "57a1c765eca7"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-      "published_at": "2026-12-04T23:09:11+00:00",
-      "summary_raw": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
-      "id": "059297f77e4e"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Beaufort police: Doctor killed, suspect dead in medical center shooting",
-      "link": "https://www.wral.com/news/local/doctor-killed-beaufort-medical-center-shooting-december-2026/",
-      "published_at": "2026-12-05T01:19:55+00:00",
-      "summary_raw": "According to the Beaufort Police Department, officers received a 911 call around 2:43 p.m. about a reported shooting at Open Water Medical on Live Oak Street. They arrived shortly after receiving the call.",
-      "id": "11eeb57f682a"
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "published_at": "2026-12-05T16:49:51+00:00",
+      "summary_raw": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
+      "id": "c9360c9b0305"
     },
     {
       "source": "Wired",
@@ -411,44 +579,20 @@
       "id": "76596b7a13fa"
     },
     {
-      "source": "NPR Politics",
-      "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
-      "published_at": "2026-12-04T23:28:59+00:00",
-      "summary_raw": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
-      "id": "ad1bacb833d2"
-    },
-    {
-      "source": "NPR National",
-      "title": "Parkland survivor Jaclyn Corin on the weapons ban case before the Supreme Court",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6063636/parkland-survivor-jaclyn-corin-on-the-weapons-ban-case-before-the-supreme-court",
-      "published_at": "2026-12-05T12:39:57+00:00",
-      "summary_raw": "NPR's Eyder Peralta speaks to Jaclyn Corin, survivor of the 2018 mass shooting at Marjory Stoneman Douglas High School in Parkland, Fla, about the weapons ban case currently before the Supreme Court.",
-      "id": "7c5b34eaa3e6"
-    },
-    {
       "source": "BBC World",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T15:55:50+00:00",
-      "summary_raw": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "id": "2f245280d317"
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T08:58:29+00:00",
+      "summary_raw": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "id": "881599e3710e"
     },
     {
       "source": "Science Daily",
-      "title": "One of the world’s largest insects is making an incredible comeback",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-      "published_at": "2026-12-04T22:35:33+00:00",
-      "summary_raw": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
-      "id": "baf74615294d"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Nash Co. sheriff: Perdue Farms employee killed in workplace accident",
-      "link": "https://www.wral.com/news/local/nash-co-perdue-farms-employee-killed-workplace-accident-nov-2026/",
-      "published_at": "2026-12-05T00:33:58+00:00",
-      "summary_raw": "According to the sheriff's office, deputies were called to the Perdue Farms Feed Mill around 11:32 a.m., which is on U.S. 64 Alternate in Nashville, about a report of a possible deceased person.",
-      "id": "5a3d2677cdd8"
+      "title": "Scientists discover a hidden backup power system inside the heart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+      "published_at": "2026-12-05T06:02:48+00:00",
+      "summary_raw": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
+      "id": "db7615077324"
     },
     {
       "source": "Wired",
@@ -459,44 +603,20 @@
       "id": "38284f6a054b"
     },
     {
-      "source": "NPR Politics",
-      "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-      "published_at": "2026-12-04T22:16:55+00:00",
-      "summary_raw": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests.",
-      "id": "e593f9bdf007"
-    },
-    {
-      "source": "NPR National",
-      "title": "Want to cut your own Christmas tree? Brothers Will and Jim Pattiz help you do it",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6062433/want-to-cut-your-own-christmas-tree-brothers-will-and-jim-pattiz-help-you-do-it",
-      "published_at": "2026-12-05T12:39:51+00:00",
-      "summary_raw": "Want to chop down your own Christmas tree? There's a public land permit for that. NPR's Eyder Peralta speaks with Will and Jim Pattiz, brothers who created a Christmas Tree Finder tool.",
-      "id": "658c9e073468"
-    },
-    {
       "source": "BBC World",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T10:04:08+00:00",
-      "summary_raw": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "id": "75a4ef0facd3"
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T03:21:21+00:00",
+      "summary_raw": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "id": "31f57a82c9c9"
     },
     {
       "source": "Science Daily",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "published_at": "2026-12-04T18:28:02+00:00",
-      "summary_raw": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
-      "id": "7ac549db0765"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Wake County deputy placed on leave after deadly chase; sheriff defends pursuit policy",
-      "link": "https://www.wral.com/news/local/wake-county-pursuit-crash-policy-questions-december-2026/",
-      "published_at": "2026-12-04T23:53:49+00:00",
-      "summary_raw": "Part of the Wake County Sheriff's Office policy says a pursuit can be activated if the deputy \"reasonably believes that the need for apprehension of the suspect or violator is greater than the danger of the pursuit to the public.\"",
-      "id": "e1a0e4da95bf"
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "published_at": "2026-12-05T05:21:30+00:00",
+      "summary_raw": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+      "id": "de161bbb1771"
     },
     {
       "source": "Wired",
@@ -508,139 +628,19 @@
     },
     {
       "source": "BBC World",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T08:54:40+00:00",
-      "summary_raw": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "id": "00455a34fb9d"
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T02:39:16+00:00",
+      "summary_raw": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "id": "2353b25131ad"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "published_at": "2026-12-04T17:53:21+00:00",
-      "summary_raw": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
-      "id": "6321bf4050c2"
-    },
-    {
-      "source": "Wired",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "published_at": "2026-12-04T11:00:00+00:00",
-      "summary_raw": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "id": "9ddd4e3f7be7"
-    },
-    {
-      "source": "BBC World",
-      "title": "Meet the face behind a viral AI chatbot",
-      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T06:56:25+00:00",
-      "summary_raw": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "id": "ac0efdb098e6"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-      "published_at": "2026-12-04T16:48:15+00:00",
-      "summary_raw": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
-      "id": "e186c4d9e05b"
-    },
-    {
-      "source": "Wired",
-      "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
-      "link": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
-      "published_at": "2026-12-04T11:00:00+00:00",
-      "summary_raw": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
-      "id": "9a8c029f97bf"
-    },
-    {
-      "source": "BBC World",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T06:05:38+00:00",
-      "summary_raw": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "id": "c0e0e66a3a98"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-      "published_at": "2026-12-04T07:36:17+00:00",
-      "summary_raw": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
-      "id": "81bc99e15c77"
-    },
-    {
-      "source": "Wired",
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "published_at": "2026-12-04T10:30:00+00:00",
-      "summary_raw": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "id": "f4f82bc8a46d"
-    },
-    {
-      "source": "BBC World",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T06:02:51+00:00",
-      "summary_raw": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "id": "383a345f8226"
-    },
-    {
-      "source": "Science Daily",
-      "title": "This ancient herbal remedy could make it easier to drink less alcohol",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
-      "published_at": "2026-12-04T07:33:12+00:00",
-      "summary_raw": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipated heavy drinking significantly reduced the frequency of binge drinking compared with a placebo.",
-      "id": "66bafd6bed76"
-    },
-    {
-      "source": "Wired",
-      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-      "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-      "published_at": "2026-12-04T10:00:00+00:00",
-      "summary_raw": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-      "id": "c869428cf2bc"
-    },
-    {
-      "source": "BBC World",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T03:48:08+00:00",
-      "summary_raw": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "id": "2b2881587060"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
-      "published_at": "2026-12-04T07:07:52+00:00",
-      "summary_raw": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal fluid of people with Alzheimer’s, with brain levels rising during the more advanced stages of the disease.",
-      "id": "2c79a99e5097"
-    },
-    {
-      "source": "Wired",
-      "title": "Surfshark Promo Codes: 87% Off | December 2026",
-      "link": "https://www.wired.com/story/surfshark-coupon/",
-      "published_at": "2026-12-04T06:00:00+00:00",
-      "summary_raw": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "id": "7137b7e584d5"
-    },
-    {
-      "source": "BBC World",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T03:44:06+00:00",
-      "summary_raw": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "id": "b0ac9abf1424"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-      "published_at": "2026-12-04T04:21:49+00:00",
-      "summary_raw": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
-      "id": "dd9ae9171b43"
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "published_at": "2026-12-04T23:23:46+00:00",
+      "summary_raw": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+      "id": "fd07df3c77a1"
     }
   ]
 }

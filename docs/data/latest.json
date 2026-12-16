@@ -1,14 +1,14 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-15T14:54:12.136802+00:00",
+  "generated_at": "2026-12-16T04:58:53.422886+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Air conditioning back at RDU; temperatures should return to normal soon",
-      "link": "https://www.wral.com/news/local/rdu-air-conditioning-issues-terminal-2-december-2026/",
-      "published_at": "2026-12-15T14:11:54+00:00",
-      "summary_raw": "Travelers at Raleigh-Durham International Airport are reporting multiple days of air-conditioning issues inside Terminal 2.",
-      "id": "be7db46859dc"
+      "title": "Lumbee Tribe approves gaming ordinance that could lead to casino, despite voters opposing it",
+      "link": "https://www.wral.com/news/local/lumbee-tribe-approves-gaming-ordinance-casino-voters-opposing-december-2026/",
+      "published_at": "2026-12-16T03:42:38+00:00",
+      "summary_raw": "The Lumbee Tribe on Tuesday is likely to pass a gaming ordinance that could pave the way for a casino on tribal land.",
+      "id": "0c763444ec16"
     },
     {
       "source": "WRAL Weather",
@@ -20,19 +20,163 @@
     },
     {
       "source": "Wired",
-      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "link": "https://www.wired.com/story/gifts-for-friends/",
-      "published_at": "2026-12-15T12:30:00+00:00",
-      "summary_raw": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "id": "1e23240ef7d9"
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "published_at": "2026-12-15T20:01:22+00:00",
+      "summary_raw": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
+      "id": "ccc92a0737ee"
     },
     {
       "source": "NPR Politics",
-      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-      "published_at": "2026-12-15T12:31:01+00:00",
-      "summary_raw": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-      "id": "7f14d9313177"
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+      "published_at": "2026-12-16T02:03:40+00:00",
+      "summary_raw": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+      "id": "87523e24da4f"
+    },
+    {
+      "source": "NPR National",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+      "published_at": "2026-12-15T22:06:56+00:00",
+      "summary_raw": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+      "id": "5a4da0704736"
+    },
+    {
+      "source": "BBC World",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T04:49:00+00:00",
+      "summary_raw": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "id": "f777044b04d2"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "published_at": "2026-12-16T04:25:00+00:00",
+      "summary_raw": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
+      "id": "2340d0592693"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Power restored after raccoon causes major outage in Zebulon",
+      "link": "https://www.wral.com/news/local/zebulon-massive-power-outage-december-2026/",
+      "published_at": "2026-12-16T03:18:36+00:00",
+      "summary_raw": "A Duke Energy spokesperson said around 8,000 customers were without power after a raccoon ran into a substation.",
+      "id": "7349fbfa79e6"
+    },
+    {
+      "source": "Wired",
+      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+      "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+      "published_at": "2026-12-15T19:03:50+00:00",
+      "summary_raw": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
+      "id": "4e5dab879364"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+      "published_at": "2026-12-15T22:37:17+00:00",
+      "summary_raw": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+      "id": "2b4d2ee5e287"
+    },
+    {
+      "source": "NPR National",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "published_at": "2026-12-15T17:01:00+00:00",
+      "summary_raw": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "id": "85e21b23d1fe"
+    },
+    {
+      "source": "BBC World",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T01:44:27+00:00",
+      "summary_raw": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "id": "30804d274505"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "published_at": "2026-12-16T03:15:28+00:00",
+      "summary_raw": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.",
+      "id": "aca6f42cda02"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "North Topsail Beach residents say pleas to governor for emergency erosion protection go unanswered",
+      "link": "https://www.wral.com/news/local/topsail-beach-erosion-concerns-december-2026/",
+      "published_at": "2026-12-15T23:16:31+00:00",
+      "summary_raw": "Residents of North Topsail Beach say immediate action is needed to protect hundreds of homes from erosion and storm damage, and they say Gov. Josh Stein has not answered their pleas for help.",
+      "id": "cb85ba8bcd17"
+    },
+    {
+      "source": "Wired",
+      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "published_at": "2026-12-15T17:24:20+00:00",
+      "summary_raw": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+      "id": "be7376e1d133"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+      "published_at": "2026-12-15T22:06:56+00:00",
+      "summary_raw": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+      "id": "5a4da0704736"
+    },
+    {
+      "source": "NPR National",
+      "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+      "published_at": "2026-12-15T16:53:24+00:00",
+      "summary_raw": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
+      "id": "e82760a89dd9"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T00:25:42+00:00",
+      "summary_raw": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "id": "52559740cd90"
+    },
+    {
+      "source": "Science Daily",
+      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+      "published_at": "2026-12-16T01:53:22+00:00",
+      "summary_raw": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
+      "id": "839693541fc5"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Man accused of series of car break-ins granted bond; more charges possible",
+      "link": "https://www.wral.com/news/local/man-accused-series-car-break-ins-bond-december-2026/",
+      "published_at": "2026-12-15T23:09:49+00:00",
+      "summary_raw": "A man charged with a string of vehicle break-ins in Cary was granted bond in Tuesday's court appearance. The case is considered active and more charges could be pending.",
+      "id": "8ea39593e763"
+    },
+    {
+      "source": "Wired",
+      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+      "published_at": "2026-12-15T16:42:22+00:00",
+      "summary_raw": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+      "id": "ee8759c1cbb9"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "published_at": "2026-12-15T17:01:00+00:00",
+      "summary_raw": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "id": "85e21b23d1fe"
     },
     {
       "source": "NPR National",
@@ -44,11 +188,59 @@
     },
     {
       "source": "BBC World",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T14:06:38+00:00",
-      "summary_raw": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "id": "d7b5958a0b96"
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T00:23:55+00:00",
+      "summary_raw": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "id": "6b659ac0fa8e"
+    },
+    {
+      "source": "Science Daily",
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "published_at": "2026-12-16T00:19:24+00:00",
+      "summary_raw": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+      "id": "5ce6b624df29"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Wake reviewing bullying, harassment and complaint policies after school board raises concerns",
+      "link": "https://www.wral.com/news/local/wake-reviewing-bullying-harassment-complaint-policies-after-school-board-concerns-december-2026/",
+      "published_at": "2026-12-15T23:08:24+00:00",
+      "summary_raw": "The Wake school board is conducting a comprehensive review of its policies for families appealing school-district decisions, in the wake of board members raising questions about whether the policies were clear or fair.",
+      "id": "43d2a6b6a59e"
+    },
+    {
+      "source": "Wired",
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "link": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "summary_raw": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+      "id": "64ad0cd9317a"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "published_at": "2026-12-15T12:31:01+00:00",
+      "summary_raw": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+      "id": "7f14d9313177"
+    },
+    {
+      "source": "NPR National",
+      "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
+      "published_at": "2026-12-15T09:15:26+00:00",
+      "summary_raw": "America is in a bit of a jam over Uncrustables. Journalist Emily Peck tells Morning Edition what's driving demand for the ready-made sandwiches and what snack lovers should know.",
+      "id": "d667efe9017d"
+    },
+    {
+      "source": "BBC World",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T21:32:38+00:00",
+      "summary_raw": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "id": "919e91c8369c"
     },
     {
       "source": "Science Daily",
@@ -60,19 +252,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Garner family murder trial: More witness testimony Tuesday, prosecution expected to rest",
-      "link": "https://www.wral.com/news/local/garner-family-murder-trial-prosecution-expected-rest-december-2026/",
-      "published_at": "2026-12-15T10:40:31+00:00",
-      "summary_raw": "Testimony resumes Tuesday morning in the murder trial for a man charged in a Memorial Day crash in 2024 that killed a Garner family of three.",
-      "id": "3520e2a89e4b"
+      "title": "Apex High School wrestling coach arrested, charged with multiple child sex crimes",
+      "link": "https://www.wral.com/news/local/apex-high-school-wrestling-coach-arrested-charged-multiple-child-sex-crimes-december-2026/",
+      "published_at": "2026-12-15T22:00:08+00:00",
+      "summary_raw": "A high school wrestling coach is in jail on Tuesday on charges that he sexually abused multiple children.",
+      "id": "facbfc37a748"
     },
     {
       "source": "Wired",
-      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "link": "https://www.wired.com/story/best-wireless-earbuds/",
-      "published_at": "2026-12-15T12:02:00+00:00",
-      "summary_raw": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "id": "afaa25bb4dd0"
+      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
+      "link": "https://www.wired.com/story/gifts-for-friends/",
+      "published_at": "2026-12-15T12:30:00+00:00",
+      "summary_raw": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
+      "id": "1e23240ef7d9"
     },
     {
       "source": "NPR Politics",
@@ -92,11 +284,11 @@
     },
     {
       "source": "BBC World",
-      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T13:18:32+00:00",
-      "summary_raw": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "id": "919e91c8369c"
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T19:32:53+00:00",
+      "summary_raw": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "id": "6515e863ad49"
     },
     {
       "source": "Science Daily",
@@ -108,19 +300,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "NC House returns Tuesday before power shifts. Here's what Republicans could do",
-      "link": "https://www.wral.com/news/local/nc-house-returns-before-power-shift-what-they-could-do-dec-2026/",
-      "published_at": "2026-12-15T09:00:00+00:00",
-      "summary_raw": "With weeks left in their 16-year run controlling both legislative chambers, North Carolina Republicans could pursue veto overrides and changes to laws governing criminal offenses and property taxes.",
-      "id": "8cf6c1a866f7"
+      "title": "Durham Rescue Mission launches Operation Rescue Warm Shelter",
+      "link": "https://www.wral.com/news/local/durham-rescue-mission-operation-rescue-warm-shelter-december-2026/",
+      "published_at": "2026-12-15T21:33:07+00:00",
+      "summary_raw": "The shelter will open at 5 p.m. for anyone who needs a place to stay warm. The operation will continue throughout the duration of very cold nights.",
+      "id": "5e8f9504ef7f"
     },
     {
       "source": "Wired",
-      "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-      "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
-      "published_at": "2026-12-15T11:30:00+00:00",
-      "summary_raw": "The oddball in your life will love you that much more.",
-      "id": "9d25485d73f8"
+      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
+      "link": "https://www.wired.com/story/best-wireless-earbuds/",
+      "published_at": "2026-12-15T12:02:00+00:00",
+      "summary_raw": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
+      "id": "afaa25bb4dd0"
     },
     {
       "source": "NPR Politics",
@@ -140,11 +332,11 @@
     },
     {
       "source": "BBC World",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T12:51:18+00:00",
-      "summary_raw": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "id": "24e5dd5bb5d4"
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T18:22:58+00:00",
+      "summary_raw": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "id": "a0c6343e3f97"
     },
     {
       "source": "Science Daily",
@@ -156,19 +348,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Cary police arrest 21-year-old in connection with vehicle break-ins",
-      "link": "https://www.wral.com/news/local/raleigh-police-arrest-man-in-connection-to-vehicle-break-ins-december-2026/",
-      "published_at": "2026-12-15T03:53:38+00:00",
-      "summary_raw": "Cary police arrested 21-year-old Treyveyon Cox in connection with a series of vehicle break-ins in August.",
-      "id": "bd996960a166"
+      "title": "Man arrested, charged with assault after firing shots at home near Wendell",
+      "link": "https://www.wral.com/news/local/wake-county-deputies-search-for-armed-man-near-wendell-residents-told-stay-inside-december-2026/",
+      "published_at": "2026-12-15T20:14:15+00:00",
+      "summary_raw": "A man is facing assault charges after shots fired near a Wendell home led Wake County deputies to issue a shelter-in-place order.",
+      "id": "cff180337e0e"
     },
     {
       "source": "Wired",
-      "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-      "link": "https://www.wired.com/story/gifts-for-parents-2026/",
-      "published_at": "2026-12-15T11:15:00+00:00",
-      "summary_raw": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-      "id": "c72f190a2583"
+      "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
+      "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
+      "published_at": "2026-12-15T11:30:00+00:00",
+      "summary_raw": "The oddball in your life will love you that much more.",
+      "id": "9d25485d73f8"
     },
     {
       "source": "NPR Politics",
@@ -188,11 +380,11 @@
     },
     {
       "source": "BBC World",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T12:06:41+00:00",
-      "summary_raw": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "id": "92e14a111b60"
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T18:02:43+00:00",
+      "summary_raw": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "id": "bdce8775a458"
     },
     {
       "source": "Science Daily",
@@ -204,19 +396,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Cary seeks bids for McCrimmon Pkwy improvements after series of crashes near Panther Creek HS",
-      "link": "https://www.wral.com/news/local/cary-construction-bids-mccrimmon-parkway-improvements-december-2026/",
-      "published_at": "2026-12-14T23:07:26+00:00",
-      "summary_raw": "Safety improvements near Panther Creek High School in Cary are one step closer to getting underway. This month, town staff began seeking construction bids for upgrades along McCrimmon Parkway, according to a public solicitation posting.",
-      "id": "487de8914504"
+      "title": "70-year-old man dies in Fayetteville house fire",
+      "link": "https://www.wral.com/news/local/man-dies-fayetteville-house-fire-december-2026/",
+      "published_at": "2026-12-15T18:19:25+00:00",
+      "summary_raw": "When firefighters arrived, they found Ronald Aaron Williams, 70, of Fayetteville dead inside the home, according to Fayetteville police.",
+      "id": "defc76408088"
     },
     {
       "source": "Wired",
-      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-      "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
-      "published_at": "2026-12-15T11:00:00+00:00",
-      "summary_raw": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-      "id": "ef26349f0fa1"
+      "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
+      "link": "https://www.wired.com/story/gifts-for-parents-2026/",
+      "published_at": "2026-12-15T11:15:00+00:00",
+      "summary_raw": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
+      "id": "c72f190a2583"
     },
     {
       "source": "NPR Politics",
@@ -236,11 +428,11 @@
     },
     {
       "source": "BBC World",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:32:52+00:00",
-      "summary_raw": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "id": "813db3d2ae89"
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:42:03+00:00",
+      "summary_raw": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "id": "50aeb9b069fa"
     },
     {
       "source": "Science Daily",
@@ -252,19 +444,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Wake schools estimating $50M in cuts could be needed next year, confirming county's concerns",
-      "link": "https://www.wral.com/news/local/wake-schools-50-million-dollars-estimated-budget-cuts-december-2026/",
-      "published_at": "2026-12-14T22:49:10+00:00",
-      "summary_raw": "The school board has already made tens of millions in budget cuts and adjustments for 2026, including moving money from savings to cover ongoing costs. That was the result of dropping enrollment, rising costs and the end of some one-time grants.",
-      "id": "c52a6905c3d1"
+      "title": "NC ranks last in new school funding report",
+      "link": "https://www.wral.com/news/local/nc-ranks-last-new-school-funding-report-december-2026/",
+      "published_at": "2026-12-15T17:06:03+00:00",
+      "summary_raw": "The Education Law Center says North Carolina spends less per student than every other state, when adjusted for regional cost differences, and when factoring in the state's ability to afford to fund schools.",
+      "id": "d6d80306bf80"
     },
     {
       "source": "Wired",
-      "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-      "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-      "published_at": "2026-12-15T10:45:00+00:00",
-      "summary_raw": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-      "id": "03a0192b6b11"
+      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+      "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "summary_raw": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
+      "id": "ef26349f0fa1"
     },
     {
       "source": "NPR Politics",
@@ -284,11 +476,11 @@
     },
     {
       "source": "BBC World",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:29:12+00:00",
-      "summary_raw": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "id": "baa6ea2a7f23"
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:32:27+00:00",
+      "summary_raw": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "id": "7a630aa82a2b"
     },
     {
       "source": "Science Daily",
@@ -300,43 +492,27 @@
     },
     {
       "source": "WRAL Local",
-      "title": "NC poultry waste raises drinking water concerns as state updates animal waste permits",
-      "link": "https://www.wral.com/news/state/north-carolina-poultry-waste-drinking-water-animal-december-2026/",
-      "published_at": "2026-12-14T22:35:51+00:00",
-      "summary_raw": "North Carolina's poultry farms generate an estimated 3.6 million tons of manure annually, which can contaminate drinking water. As the state considers updates to animal waste permits, researchers and volunteers are working to map farms and better understand pollution risks.",
-      "id": "281418b0ce67"
+      "title": "Tuesday's Pullen Park's Holiday Express event rescheduled due to rain",
+      "link": "https://www.wral.com/news/local/pullen-park-holiday-express-rescheduled-rain-december-2026/",
+      "published_at": "2026-12-15T17:05:21+00:00",
+      "summary_raw": "Ticket holders planning to attend Pullen Park's Holiday Express event Tuesday night will have to wait a few more days, the city of Raleigh says.",
+      "id": "d55d56e08a56"
     },
     {
       "source": "Wired",
-      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-      "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
+      "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
+      "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
       "published_at": "2026-12-15T10:45:00+00:00",
-      "summary_raw": "Three Anker chargers are all you need to power your gadgets.",
-      "id": "734404cd2eb5"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "How midterm losses are emboldening Republicans to push back against Trump",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-      "published_at": "2026-12-13T12:15:52+00:00",
-      "summary_raw": "China is a source of many of the challenges facing the Trump administration at the moment.",
-      "id": "9bbcdcbb1b73"
-    },
-    {
-      "source": "NPR National",
-      "title": "Father remembers son killed in Milwaukee mosque shooting",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
-      "published_at": "2026-12-14T09:16:45+00:00",
-      "summary_raw": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
-      "id": "cf20c54a27cb"
+      "summary_raw": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
+      "id": "03a0192b6b11"
     },
     {
       "source": "BBC World",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:21:45+00:00",
-      "summary_raw": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "id": "672c8cabeb4b"
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:02:38+00:00",
+      "summary_raw": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "id": "364fe4693d30"
     },
     {
       "source": "Science Daily",
@@ -347,44 +523,20 @@
       "id": "da996a3d37b5"
     },
     {
-      "source": "WRAL Local",
-      "title": "Nash County manager leaves role in supposed 'forced resignation'",
-      "link": "https://www.wral.com/news/local/nash-county-manager-resigns-forced-resignation-dec-2026/",
-      "published_at": "2026-12-14T22:26:39+00:00",
-      "summary_raw": "During the county's Board of Commissioners meeting on Friday, Dec. 11, Stacie Shatzer submitted her resignation to the rest of the board. While the reason for her resignation was not made public, discussion before the meeting suggested her resignation was forced.",
-      "id": "ca5cf1037fc5"
-    },
-    {
       "source": "Wired",
-      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-      "published_at": "2026-12-15T10:15:00+00:00",
-      "summary_raw": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-      "id": "fe975ea6eb5b"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-      "published_at": "2026-12-13T12:15:36+00:00",
-      "summary_raw": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
-      "id": "3dada397ef3a"
-    },
-    {
-      "source": "NPR National",
-      "title": "Milwaukee's Muslim community recount mosque shooting",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
-      "published_at": "2026-12-14T09:16:03+00:00",
-      "summary_raw": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "id": "4d30ee44a563"
+      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
+      "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
+      "published_at": "2026-12-15T10:45:00+00:00",
+      "summary_raw": "Three Anker chargers are all you need to power your gadgets.",
+      "id": "734404cd2eb5"
     },
     {
       "source": "BBC World",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:19:06+00:00",
-      "summary_raw": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "id": "bc56e6a7fd78"
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T16:49:17+00:00",
+      "summary_raw": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "id": "8f330371fa2d"
     },
     {
       "source": "Science Daily",
@@ -395,44 +547,20 @@
       "id": "1532c3452ffa"
     },
     {
-      "source": "WRAL Local",
-      "title": "State indicts Durham Co. deputy accused of rape, child abduction and sex offense",
-      "link": "https://www.wral.com/news/local/state-indicts-durham-county-deputy-accused-rape-child-abuduction-sex-offense-december-2026/",
-      "published_at": "2026-12-14T21:35:09+00:00",
-      "summary_raw": "The State of North Carolina on Monday has formally indicted a Durham County deputy they believe raped a woman and had abused her for more than two years.",
-      "id": "736bf1e11a98"
-    },
-    {
       "source": "Wired",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "published_at": "2026-12-15T10:00:00+00:00",
-      "summary_raw": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "id": "a0dfe50567c7"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-      "published_at": "2026-12-13T12:04:23+00:00",
-      "summary_raw": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
-      "id": "a45347a56437"
-    },
-    {
-      "source": "NPR National",
-      "title": "Judge blocks Trump's DC golf course redo",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
-      "published_at": "2026-12-14T09:14:41+00:00",
-      "summary_raw": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
-      "id": "95d0ff6e3a47"
+      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+      "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+      "published_at": "2026-12-15T10:15:00+00:00",
+      "summary_raw": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+      "id": "fe975ea6eb5b"
     },
     {
       "source": "BBC World",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:15:07+00:00",
-      "summary_raw": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "id": "227caaac31a6"
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T16:49:01+00:00",
+      "summary_raw": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "id": "539e4996e45d"
     },
     {
       "source": "Science Daily",
@@ -443,44 +571,20 @@
       "id": "9e857ab641c0"
     },
     {
-      "source": "WRAL Local",
-      "title": "A big surprise for 'Little Munchkin': Family of baby born in Dunkin' parking lot welcomed back",
-      "link": "https://www.wral.com/news/local/raleigh-couple-delivers-baby-little-munchkin-dunkin-donuts-parking-lot-surprise-free-coffee-december-2026/",
-      "published_at": "2026-12-14T21:28:40+00:00",
-      "summary_raw": "Baby Layla, who was born two weeks early in a Dunkin' Donuts parking lot in November, was celebrated Monday with her family, which received a host of goodies that included a surprise one-year supply of free coffee.",
-      "id": "733af2e09fd2"
-    },
-    {
       "source": "Wired",
-      "title": "Valvoline Coupons and Promo Codes for December 2026",
-      "link": "https://www.wired.com/story/valvoline-coupons/",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "summary_raw": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-      "id": "081249098956"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-      "published_at": "2026-12-13T10:00:00+00:00",
-      "summary_raw": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
-      "id": "25704263b877"
-    },
-    {
-      "source": "NPR National",
-      "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
-      "published_at": "2026-12-13T22:01:51+00:00",
-      "summary_raw": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
-      "id": "c6324c002947"
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "summary_raw": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+      "id": "a0dfe50567c7"
     },
     {
       "source": "BBC World",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:08:09+00:00",
-      "summary_raw": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "id": "42a056466f6e"
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T14:46:47+00:00",
+      "summary_raw": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "id": "6dbf6f3d7d91"
     },
     {
       "source": "Science Daily",
@@ -489,62 +593,6 @@
       "published_at": "2026-12-15T03:49:38+00:00",
       "summary_raw": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
       "id": "9fba0a342f7a"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "The chase debate: Pursuit protocols hinge on weighing benefits and threats to public safety",
-      "link": "https://www.wral.com/news/local/raleigh-durham-chases-wake-county-sheriff-police-department-state-higway-patrol-december-2026/",
-      "published_at": "2026-12-14T21:14:25+00:00",
-      "summary_raw": "During the first two weeks of December, there have been five vehicle chases across Raleigh and Durham, raising questions about the line between keeping the public safe and putting innocent bystanders in danger with law enforcement pursuits.",
-      "id": "b18b557bc188"
-    },
-    {
-      "source": "Wired",
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "summary_raw": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "id": "8167bdca299d"
-    },
-    {
-      "source": "BBC World",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:00:17+00:00",
-      "summary_raw": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "id": "104030cf6f09"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "published_at": "2026-12-15T02:53:57+00:00",
-      "summary_raw": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
-      "id": "4cd2acf01a12"
-    },
-    {
-      "source": "Wired",
-      "title": "Google Workspace Promo Codes: 14% Off for December 2026",
-      "link": "https://www.wired.com/story/google-workspace-promo-code/",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "summary_raw": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-      "id": "6c16c982ceaa"
-    },
-    {
-      "source": "BBC World",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T10:24:52+00:00",
-      "summary_raw": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "id": "2917e3da5ffd"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
-      "published_at": "2026-12-15T00:23:49+00:00",
-      "summary_raw": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future treatment that could simultaneously combat osteoporosis and menopause-related weight gain.",
-      "id": "828c2919936c"
     },
     {
       "source": "Wired",
@@ -556,67 +604,19 @@
     },
     {
       "source": "BBC World",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T08:47:52+00:00",
-      "summary_raw": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "id": "f12154aa6286"
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T12:51:18+00:00",
+      "summary_raw": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "id": "24e5dd5bb5d4"
     },
     {
       "source": "Science Daily",
-      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-      "published_at": "2026-12-14T13:19:35+00:00",
-      "summary_raw": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.",
-      "id": "345c6238cbdd"
-    },
-    {
-      "source": "Wired",
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "summary_raw": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "id": "cbc631806363"
-    },
-    {
-      "source": "BBC World",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T07:53:41+00:00",
-      "summary_raw": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "id": "e0324cc86929"
-    },
-    {
-      "source": "Science Daily",
-      "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-      "published_at": "2026-12-14T13:10:00+00:00",
-      "summary_raw": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light routines experienced deeper, more restorative sleep. The findings suggest that modern indoor lighting habits may be interfering with the body's natural rhythms.",
-      "id": "2162c7f767c6"
-    },
-    {
-      "source": "Wired",
-      "title": "B&H Photo Promo Codes and Deals This December 2026",
-      "link": "https://www.wired.com/story/bh-photo-coupon/",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "summary_raw": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "id": "3572a6ebf93e"
-    },
-    {
-      "source": "BBC World",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T07:53:08+00:00",
-      "summary_raw": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "id": "8e94549853db"
-    },
-    {
-      "source": "Science Daily",
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-      "published_at": "2026-12-14T13:02:35+00:00",
-      "summary_raw": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
-      "id": "de9356a0ebd6"
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "published_at": "2026-12-15T02:53:57+00:00",
+      "summary_raw": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "id": "4cd2acf01a12"
     },
     {
       "source": "Wired",
@@ -628,19 +628,19 @@
     },
     {
       "source": "BBC World",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T07:42:28+00:00",
-      "summary_raw": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "id": "be3b3624ac49"
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:32:52+00:00",
+      "summary_raw": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "id": "cf5b91237e9d"
     },
     {
       "source": "Science Daily",
-      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-      "published_at": "2026-12-14T12:54:38+00:00",
-      "summary_raw": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
-      "id": "31462bf01d5e"
+      "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+      "published_at": "2026-12-15T00:23:49+00:00",
+      "summary_raw": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future treatment that could simultaneously combat osteoporosis and menopause-related weight gain.",
+      "id": "828c2919936c"
     }
   ]
 }

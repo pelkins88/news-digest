@@ -1,14 +1,70 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-20T23:04:04.995539+00:00",
+  "generated_at": "2026-12-21T20:08:49.812917+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Raleigh police investigate after construction worker falls into 10-foot hole.",
-      "link": "https://www.wral.com/news/local/raleigh-police-investigate-construction-worker-falling-in-10-foot-hole-december-2026/",
-      "published_at": "2026-12-20T23:00:48+00:00",
-      "summary_raw": "Raleigh police are investigating after a construction worker fell into a 10-foot hole at an apartment complex in Raleigh sustaining severe injuries.",
-      "id": "bd517456f5f4"
+      "title": "Former UNC staffer says some players considered boycott over his firing",
+      "link": "https://www.wral.com/news/local/northcarolina-football-frantzy-jourdain-michael-lombardi-bill-belichick-ben-crump-december-2026/",
+      "published_at": "2026-12-21T17:54:21+00:00",
+      "summary_raw": "Frantzy Jourdain, who was fired in June, made his first public appearance Monday, detailing his treatment alongside civil rights lawyer Ben Crump.",
+      "id": "2bbf4ceb1f4f"
+    },
+    {
+      "source": "WRAL Weather",
+      "title": "Archaeologists find solstice alignment at Cherokee town site",
+      "link": "https://www.wral.com/weather/solstice-dec-2025/",
+      "published_at": "2026-12-21T13:10:00+00:00",
+      "summary_raw": "Noninvasive surveys of sites in Macon County revealed successive council houses built atop a mound, with entrances facing the winter solstice sunrise.",
+      "id": "4fbf60122c30"
+    },
+    {
+      "source": "Wired",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "published_at": "2026-12-21T18:11:26+00:00",
+      "summary_raw": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "id": "fea1fdf30755"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+      "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "published_at": "2026-12-21T12:10:21+00:00",
+      "summary_raw": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+      "id": "26d86da96323"
+    },
+    {
+      "source": "NPR National",
+      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "published_at": "2026-12-21T14:02:39+00:00",
+      "summary_raw": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+      "id": "9566b8252962"
+    },
+    {
+      "source": "BBC World",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T19:12:03+00:00",
+      "summary_raw": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "id": "9aa9a4aa7c75"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "published_at": "2026-12-21T13:00:53+00:00",
+      "summary_raw": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+      "id": "53219799b96b"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "North Carolina getting millions in $59M settlement from AT&T data breaches",
+      "link": "https://www.wral.com/news/state/att-data-breaches-north-carolina-settlement-december-2026/",
+      "published_at": "2026-12-21T17:29:21+00:00",
+      "summary_raw": "North Carolina will receive more than $2 million from a settlement over two major data breaches.",
+      "id": "6df4b80f6881"
     },
     {
       "source": "WRAL Weather",
@@ -20,11 +76,259 @@
     },
     {
       "source": "Wired",
-      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "published_at": "2026-12-20T12:30:00+00:00",
-      "summary_raw": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
-      "id": "7aa22f65fcf9"
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "published_at": "2026-12-21T16:23:31+00:00",
+      "summary_raw": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "id": "2ee4b6e25a32"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Trump faces pushback from his own party on major issues",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
+      "published_at": "2026-12-21T12:10:20+00:00",
+      "summary_raw": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
+      "id": "094c27908eb3"
+    },
+    {
+      "source": "NPR National",
+      "title": "Doomsday prepping is having a mainstream moment. Here's why",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
+      "id": "ad845d4e6c9e"
+    },
+    {
+      "source": "BBC World",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:58:37+00:00",
+      "summary_raw": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "id": "2e2915a1bedd"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+      "published_at": "2026-12-21T12:46:52+00:00",
+      "summary_raw": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies.",
+      "id": "0277f83ee79e"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "With warmer winters, NC ski resorts make more snow in less time",
+      "link": "https://www.wral.com/news/local/nc-ski-resorts-make-more-snow-to-protect-ski-tourism-industry-december-2026/",
+      "published_at": "2026-12-21T17:12:57+00:00",
+      "summary_raw": "Advances in snowmaking technology are helping protect the state's $244 million ski tourism industry as winters become warmer and less predictable.",
+      "id": "fb2505815647"
+    },
+    {
+      "source": "WRAL Weather",
+      "title": "Beyond Kitty Hawk: Where are the Wright brothers' historic aircraft now?",
+      "link": "https://www.wral.com/weather/wright-bros-dec-2026/",
+      "published_at": "2026-12-19T01:02:17+00:00",
+      "summary_raw": "From the Outer Banks to Washington, D.C., the Wright brothers' airplanes tell the story of aviation's beginnings. Here's where you can see the original aircraft, historic replicas and the places where two bicycle mechanics changed the world.",
+      "id": "6a7a30c9046c"
+    },
+    {
+      "source": "Wired",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "summary_raw": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "id": "913fe1d08b0b"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
+      "published_at": "2026-12-21T12:10:08+00:00",
+      "summary_raw": "How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.",
+      "id": "b3f4a218a9d3"
+    },
+    {
+      "source": "NPR National",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "id": "6fe1ac11f572"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49+00:00",
+      "summary_raw": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "id": "8d0c3ba90c10"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "published_at": "2026-12-21T12:23:15+00:00",
+      "summary_raw": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+      "id": "2b62bc2fec38"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Raleigh police officer hit by patrol car during traffic stop, driver charged with DWI",
+      "link": "https://www.wral.com/news/local/raleigh-police-officer-hit-patrol-car-traffic-stop-driver-dwi-december-2026/",
+      "published_at": "2026-12-21T16:29:30+00:00",
+      "summary_raw": "A man faces DWI and several other charges after a Raleigh police officer was hit during a traffic stop.",
+      "id": "2102fadb2758"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
+      "link": "https://www.wired.com/story/best-smart-chess-boards/",
+      "published_at": "2026-12-21T11:45:00+00:00",
+      "summary_raw": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
+      "id": "30165f71a3a3"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Turning Point USA event reveals division over the GOP's future",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
+      "published_at": "2026-12-21T12:10:05+00:00",
+      "summary_raw": "At the annual America Fest gathering of Turning Point USA, a division on views for the future of the Republican Party became apparent when Vice President JD Vance faced boos.",
+      "id": "7a1e3514154c"
+    },
+    {
+      "source": "NPR National",
+      "title": "How Trump administration visa policy has led to a new wave of family separations",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
+      "id": "9258f973194a"
+    },
+    {
+      "source": "BBC World",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T17:59:27+00:00",
+      "summary_raw": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "id": "507681ea7948"
+    },
+    {
+      "source": "Science Daily",
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+      "published_at": "2026-12-21T11:10:21+00:00",
+      "summary_raw": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
+      "id": "1d80030fa08c"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Driver killed after car hits tree on Barwell Road in Raleigh",
+      "link": "https://www.wral.com/news/local/driver-hits-tree-killed-barwell-road-raleigh-december-2026/",
+      "published_at": "2026-12-21T16:08:05+00:00",
+      "summary_raw": "A man was killed Sunday in a crash on Barwell Road in Raleigh.",
+      "id": "1ad46d2f51bd"
+    },
+    {
+      "source": "Wired",
+      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "link": "https://www.wired.com/story/winter-solstice/",
+      "published_at": "2026-12-21T11:30:00+00:00",
+      "summary_raw": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "id": "5aed5e09c01a"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "A new generation of conservatives face an uncertain future after Trump",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
+      "id": "281b66cd730f"
+    },
+    {
+      "source": "NPR National",
+      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+      "id": "883b0c28e60b"
+    },
+    {
+      "source": "BBC World",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T16:47:35+00:00",
+      "summary_raw": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "id": "c692f268e237"
+    },
+    {
+      "source": "Science Daily",
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "published_at": "2026-12-21T10:18:40+00:00",
+      "summary_raw": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+      "id": "018a55fb9fb1"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "NC man accused of headbutting, kicking officers during break-in investigation",
+      "link": "https://www.wral.com/news/local/grifton-man-accused-headbuttig-kicking-officers-break-in-december-2026/",
+      "published_at": "2026-12-21T13:40:39+00:00",
+      "summary_raw": "A Grifton man is facing charges after warrants say he assaulted two police officers during an investigation into a home break-in.",
+      "id": "fa5a88c5e227"
+    },
+    {
+      "source": "Wired",
+      "title": "Why People Hate Data Centers This Time Around",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "id": "d032ac3ee651"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "id": "6fe1ac11f572"
+    },
+    {
+      "source": "NPR National",
+      "title": "El Niño flooding raises a tough question: should communities move?",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "summary_raw": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
+      "id": "03dc769f5475"
+    },
+    {
+      "source": "BBC World",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:54:41+00:00",
+      "summary_raw": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "id": "226f52cfe644"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "published_at": "2026-12-21T08:45:11+00:00",
+      "summary_raw": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "id": "92a15eaca05a"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Car hits fence and food truck outside gas station near Old Stage Road in Wake County",
+      "link": "https://www.wral.com/news/local/car-rollover-hits-fence-food-truck-near-gas-station-old-stage-road-december-2026/",
+      "published_at": "2026-12-21T09:42:15+00:00",
+      "summary_raw": "Authorities are investigating a rollover crash that caused a vehicle to run into a fence and flip over near Old Stage Road in Wake County.",
+      "id": "26980149b6e0"
+    },
+    {
+      "source": "Wired",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "id": "9a1328cd14ea"
     },
     {
       "source": "NPR Politics",
@@ -44,43 +348,35 @@
     },
     {
       "source": "BBC World",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T22:19:15+00:00",
-      "summary_raw": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "id": "20c8155e748a"
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:23:05+00:00",
+      "summary_raw": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "id": "74bf479154d7"
     },
     {
       "source": "Science Daily",
-      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-      "published_at": "2026-12-19T04:11:40+00:00",
-      "summary_raw": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-      "id": "a04ae13b838e"
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "published_at": "2026-12-21T04:01:18+00:00",
+      "summary_raw": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+      "id": "77f6f16cf7b2"
     },
     {
       "source": "WRAL Local",
-      "title": "Wakefield senior to represent Carolina Panthers in NFL Flag Girls High School Showcase",
-      "link": "https://www.wral.com/news/local/wakefield-senior-represent-carolina-panthers-nfl-flags-girls-showcase-december-2026/",
-      "published_at": "2026-12-20T20:12:20+00:00",
-      "summary_raw": "Nikki Amend is one of 40 student athletes that will compete in the showcase, and is the only one representing North Carolina. She was Wakefield High's leading receiver this past season, helping lead her team to a 21-1 record and capture the first-ever NCHSAA 8A state title.",
-      "id": "1d6872fe4128"
-    },
-    {
-      "source": "WRAL Weather",
-      "title": "Beyond Kitty Hawk: Where are the Wright brothers' historic aircraft now?",
-      "link": "https://www.wral.com/weather/wright-bros-dec-2026/",
-      "published_at": "2026-12-19T01:02:17+00:00",
-      "summary_raw": "From the Outer Banks to Washington, D.C., the Wright brothers' airplanes tell the story of aviation's beginnings. Here's where you can see the original aircraft, historic replicas and the places where two bicycle mechanics changed the world.",
-      "id": "6a7a30c9046c"
+      "title": "More parking spaces at RDU could improve busy Christmas travel week",
+      "link": "https://www.wral.com/news/local/rdu-prepares-for-busy-christmas-travel-week-december-2026/",
+      "published_at": "2026-12-21T02:22:41+00:00",
+      "summary_raw": "Millions of Americans are expected to travel this holiday season as airports prepare for crowds and potentially disruptive weather.",
+      "id": "ec9cdbc93457"
     },
     {
       "source": "Wired",
-      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-      "published_at": "2026-12-20T12:00:00+00:00",
-      "summary_raw": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
-      "id": "8e2e01a668cf"
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "id": "00940f5b3bc2"
     },
     {
       "source": "NPR Politics",
@@ -100,35 +396,35 @@
     },
     {
       "source": "BBC World",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T17:57:08+00:00",
-      "summary_raw": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "id": "0226ebf553c3"
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T14:53:39+00:00",
+      "summary_raw": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "id": "75843422d30c"
     },
     {
       "source": "Science Daily",
-      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-      "published_at": "2026-12-19T02:35:19+00:00",
-      "summary_raw": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-      "id": "f6aa6395ef27"
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+      "published_at": "2026-12-21T01:24:24+00:00",
+      "summary_raw": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
+      "id": "69df7d966233"
     },
     {
       "source": "WRAL Local",
-      "title": "Death investigation underway in Raleigh",
-      "link": "https://www.wral.com/news/local/death-investigation-raleigh-december-2026/",
-      "published_at": "2026-12-20T16:56:56+00:00",
-      "summary_raw": "Raleigh police said they are working a death investigation in northeast Raleigh",
-      "id": "36ccd86cf878"
+      "title": "Durham teacher's food drive packs 5,073 bags to fight hunger during winter break",
+      "link": "https://www.wral.com/news/local/durham-teacher-fights-food-insecurity-over-winter-break-december-2026/",
+      "published_at": "2026-12-20T23:53:07+00:00",
+      "summary_raw": "Nearly one in five children face food insecurity in North Carolina, and winter break only highlights the issue.",
+      "id": "c4422815f20c"
     },
     {
       "source": "Wired",
-      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
-      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
-      "published_at": "2026-12-20T11:30:00+00:00",
-      "summary_raw": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
-      "id": "f6582ee29bbb"
+      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+      "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+      "id": "e20cf7fcaf91"
     },
     {
       "source": "NPR Politics",
@@ -140,43 +436,43 @@
     },
     {
       "source": "NPR National",
-      "title": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
-      "published_at": "2026-12-20T12:02:42+00:00",
-      "summary_raw": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about Somerville's event.",
-      "id": "9973a87daf3a"
+      "title": "Volunteers reenact George Washington's Delaware River crossing 250 years later",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6080239/volunteers-reenact-george-washingtons-delaware-river-crossing-250-years-later",
+      "published_at": "2026-12-20T12:02:46+00:00",
+      "summary_raw": "Dec. 25th is the 250th anniversary of General George Washington and his troops crossing the Delaware River, a turning point in the Revolutionary War and a foundational moment in the nation's history. Reporter Emily Neil spends time with the reenactors of the event.",
+      "id": "9f3ed1d99552"
     },
     {
       "source": "BBC World",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T17:12:28+00:00",
-      "summary_raw": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "id": "2426f5b1b12b"
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:26:08+00:00",
+      "summary_raw": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "id": "acdd58ed79cd"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists reveal the hidden cost of losing weight too quickly",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-      "published_at": "2026-12-18T13:09:37+00:00",
-      "summary_raw": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
-      "id": "b82add0f9a53"
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+      "published_at": "2026-12-20T14:22:17+00:00",
+      "summary_raw": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+      "id": "60a6087441d6"
     },
     {
       "source": "WRAL Local",
-      "title": "NC 540 closed near Morrisville Parkway",
-      "link": "https://www.wral.com/news/local/nc-540-closed-crash-december-2026/",
-      "published_at": "2026-12-20T13:21:28+00:00",
-      "summary_raw": "All lanes NC 540 West are closed after a crash Sunday morning. The closure begins at Morrisville Parkway, exit 64.",
-      "id": "976d8388c384"
+      "title": "Construction worker falls into 10-foot hole at Raleigh apartment complex",
+      "link": "https://www.wral.com/news/local/raleigh-police-investigate-construction-worker-falling-in-10-foot-hole-december-2026/",
+      "published_at": "2026-12-20T23:00:48+00:00",
+      "summary_raw": "A construction worker fell into a 10-foot hole on Sunday afternoon at an apartment complex in Raleigh, police said.",
+      "id": "bd517456f5f4"
     },
     {
       "source": "Wired",
-      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
-      "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
-      "published_at": "2026-12-20T11:15:00+00:00",
-      "summary_raw": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
-      "id": "293e1b77faaa"
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "id": "79e0d88d10e8"
     },
     {
       "source": "NPR Politics",
@@ -188,459 +484,163 @@
     },
     {
       "source": "NPR National",
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "published_at": "2026-12-20T08:27:10+00:00",
-      "summary_raw": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
-      "id": "6832942e3b76"
+      "title": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
+      "published_at": "2026-12-20T12:02:42+00:00",
+      "summary_raw": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about Somerville's event.",
+      "id": "9973a87daf3a"
     },
     {
       "source": "BBC World",
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T16:23:27+00:00",
-      "summary_raw": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "id": "570e42116cf2"
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:08:30+00:00",
+      "summary_raw": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "id": "5244d5727efe"
     },
     {
       "source": "Science Daily",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "published_at": "2026-12-18T12:53:19+00:00",
-      "summary_raw": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-      "id": "bb05b56bdcd6"
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "published_at": "2026-12-20T13:44:02+00:00",
+      "summary_raw": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
+      "id": "44adc869786b"
     },
     {
       "source": "WRAL Local",
-      "title": "Four people taken to hospital after hit-and-run crash on Wake Forest Road",
-      "link": "https://www.wral.com/news/local/four-people-hospitalized-hit-and-run-wake-forest-road-raleigh-december-2026/",
-      "published_at": "2026-12-20T11:41:40+00:00",
-      "summary_raw": "A car with a driver and three passengers were waiting at a red light at Wake Forest Road and New Hope Church Road when they were hit by a pickup truck from behind. All three were taken to the hospital, and the driver of the pickup ran from the scene.",
-      "id": "efbc1177ec00"
+      "title": "Wakefield senior to represent Carolina Panthers in NFL Flag Girls High School Showcase",
+      "link": "https://www.wral.com/news/local/wakefield-senior-represent-carolina-panthers-nfl-flags-girls-showcase-december-2026/",
+      "published_at": "2026-12-20T20:12:20+00:00",
+      "summary_raw": "Nikki Amend is one of 40 student athletes that will compete in the showcase, and is the only one representing North Carolina. She was Wakefield High's leading receiver this past season, helping lead her team to a 21-1 record and capture the first-ever NCHSAA 8A state title.",
+      "id": "1d6872fe4128"
     },
     {
       "source": "Wired",
-      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
-      "link": "https://www.wired.com/story/best-coffee-subscription/",
-      "published_at": "2026-12-20T11:06:00+00:00",
-      "summary_raw": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
-      "id": "2a14f1567f15"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "published_at": "2026-12-20T06:27:11+00:00",
-      "summary_raw": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-      "id": "ec3061e47405"
-    },
-    {
-      "source": "NPR National",
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-      "published_at": "2026-12-20T00:38:41+00:00",
-      "summary_raw": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-      "id": "305e5975f5f8"
+      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
+      "link": "https://www.wired.com/review/klipsch-flexus-core-300/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary_raw": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
+      "id": "23968337a7e0"
     },
     {
       "source": "BBC World",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T15:29:13+00:00",
-      "summary_raw": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "id": "420ad2ed80b4"
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:01:36+00:00",
+      "summary_raw": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "id": "2a51a7beb63f"
     },
     {
       "source": "Science Daily",
-      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-      "published_at": "2026-12-18T12:40:54+00:00",
-      "summary_raw": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
-      "id": "a29e16f099b6"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Raleigh police: One person shot in Food Lion parking lot",
-      "link": "https://www.wral.com/news/local/one-person-shot-injured-capital-boulevard-raleigh-dec-2026/",
-      "published_at": "2026-12-20T02:44:23+00:00",
-      "summary_raw": "Police are responding to a shooting at a Food Lion parking lot on Capital Boulevard. Avoid the area.",
-      "id": "f22cac7f8b9c"
+      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+      "published_at": "2026-12-20T13:24:00+00:00",
+      "summary_raw": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
+      "id": "0dcb5e0aaa5c"
     },
     {
       "source": "Wired",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "published_at": "2026-12-20T10:30:00+00:00",
-      "summary_raw": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "id": "ffb5cfb27c65"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-      "published_at": "2026-12-20T00:38:41+00:00",
-      "summary_raw": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-      "id": "305e5975f5f8"
-    },
-    {
-      "source": "NPR National",
-      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-      "published_at": "2026-12-19T22:31:42+00:00",
-      "summary_raw": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-      "id": "5bcfa7391895"
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "published_at": "2026-12-21T10:45:00+00:00",
+      "summary_raw": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "id": "60b2c5eecfb6"
     },
     {
       "source": "BBC World",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T13:11:23+00:00",
-      "summary_raw": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "id": "797402751d5c"
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:47:35+00:00",
+      "summary_raw": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "id": "038bcef238c8"
     },
     {
       "source": "Science Daily",
-      "title": "Ancient Romans may have loved this mysterious plant into extinction",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-      "published_at": "2026-12-18T12:08:57+00:00",
-      "summary_raw": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing. A giant fennel found in modern-day Turkey bears a remarkable resemblance to the lost plant. Could one of antiquity’s most valuable commodities have survived unnoticed for nearly 2,000 years?",
-      "id": "92ef0a24971d"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Police, deputies respond to two fake shooting reports across the Triangle",
-      "link": "https://www.wral.com/news/local/swatting-calls-prompt-large-police-response-granville-franklin-county-dec-2026/",
-      "published_at": "2026-12-20T01:19:38+00:00",
-      "summary_raw": "Law enforcement officers in Granville and Franklin counties responded to two false reports of shootings Saturday.",
-      "id": "b440aec6bf41"
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "published_at": "2026-12-20T12:30:54+00:00",
+      "summary_raw": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+      "id": "1c40985d0542"
     },
     {
       "source": "Wired",
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "published_at": "2026-12-19T13:00:00+00:00",
-      "summary_raw": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "id": "bf1d5341f040"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Tense moments at Turning Point USA's 'America Fest'",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
-      "published_at": "2026-12-19T22:27:15+00:00",
-      "summary_raw": "Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party.",
-      "id": "e835afd27fb6"
-    },
-    {
-      "source": "NPR National",
-      "title": "Will more Epstein files be released?",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6085475/will-more-epstein-files-be-released",
-      "published_at": "2026-12-19T22:27:20+00:00",
-      "summary_raw": "Lawmakers this week overrode President Trump's veto of a second Jeffrey Epstein transparency bill. Will the new law force the release of more files related to the convicted sex offender?",
-      "id": "736389c70b53"
+      "title": "How to Get the Best AT&T Trade-In Deal",
+      "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+      "published_at": "2026-12-21T10:30:00+00:00",
+      "summary_raw": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
+      "id": "427e48605ed0"
     },
     {
       "source": "BBC World",
-      "title": "Jordan executes three men over deadly church shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:32:25+00:00",
-      "summary_raw": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "id": "b6a1a91c9b97"
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:31:25+00:00",
+      "summary_raw": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "id": "fa219abeb211"
     },
     {
       "source": "Science Daily",
-      "title": "Engineers create revolutionary new sound technology that could transform music",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-      "published_at": "2026-12-18T11:53:27+00:00",
-      "summary_raw": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
-      "id": "ef52fd8e58c6"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
-      "link": "https://www.wral.com/news/local/super-saturday-shopping-streets-at-southpoint-dec-2026/",
-      "published_at": "2026-12-19T22:22:49+00:00",
-      "summary_raw": "Super Saturday, the Saturday before Christmas when shoppers rush to buy last-minute gifts, brought crowds to The Streets at Southpoint.",
-      "id": "4801d87fd224"
+      "title": "Two natural molecules could rival Ozempic with fewer side effects",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+      "published_at": "2026-12-20T12:06:44+00:00",
+      "summary_raw": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
+      "id": "0be2d80c30eb"
     },
     {
       "source": "Wired",
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "published_at": "2026-12-19T12:30:00+00:00",
-      "summary_raw": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-      "id": "8182da223032"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-      "published_at": "2026-12-19T21:00:36+00:00",
-      "summary_raw": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-      "id": "545d38e47f04"
-    },
-    {
-      "source": "NPR National",
-      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
-      "published_at": "2026-12-19T12:37:34+00:00",
-      "summary_raw": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
-      "id": "f366c74dba7c"
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "published_at": "2026-12-20T12:30:00+00:00",
+      "summary_raw": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "id": "7aa22f65fcf9"
     },
     {
       "source": "BBC World",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:14:22+00:00",
-      "summary_raw": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "id": "399b1a80030b"
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:15:31+00:00",
+      "summary_raw": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "id": "7bd77b19c474"
     },
     {
       "source": "Science Daily",
-      "title": "How prehistoric poop may have changed life on Earth forever",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-      "published_at": "2026-12-18T11:32:48+00:00",
-      "summary_raw": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
-      "id": "52e1dde8fb50"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Flock cameras help locate missing couple as Apex weighs alternative ALPR options",
-      "link": "https://www.wral.com/news/local/missing-couple-found-safe-using-alpr-december-2026/",
-      "published_at": "2026-12-19T19:20:59+00:00",
-      "summary_raw": "On Saturday, the Apex Police Department posted on their Facebook page that they used an ALPR camera to find a missing couple, ages 79 and 92, who suffer from dementia. The town continues the conversation of the use of the technology.",
-      "id": "766362959cba"
+      "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+      "published_at": "2026-12-20T03:56:33+00:00",
+      "summary_raw": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
+      "id": "1767c6278469"
     },
     {
       "source": "Wired",
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "published_at": "2026-12-19T12:00:00+00:00",
-      "summary_raw": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
-      "id": "c7f7ac6a89c3"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
-      "published_at": "2026-12-19T12:37:34+00:00",
-      "summary_raw": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
-      "id": "db1055ffc350"
-    },
-    {
-      "source": "NPR National",
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "summary_raw": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-      "id": "9d8bf11a5f7e"
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "summary_raw": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "id": "8e2e01a668cf"
     },
     {
       "source": "BBC World",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:37:08+00:00",
-      "summary_raw": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "id": "6b5de847032c"
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:43:28+00:00",
+      "summary_raw": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "id": "060e3caf64a4"
     },
     {
       "source": "Science Daily",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "published_at": "2026-12-18T10:47:39+00:00",
-      "summary_raw": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
-      "id": "6c0f5ffbbce0"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "The holiday travel rush is here: What to know through New Year's",
-      "link": "https://www.wral.com/news/local/holiday-travel-rush-here-what-to-know-december-2026/",
-      "published_at": "2026-12-19T17:18:42+00:00",
-      "summary_raw": "More than 1.5 million North Carolinians plan to travel between Dec. 23 and Jan. 3, 2027, according to AAA. With millions of people hitting the roads and heading to the airports, travelers are encouraged to plan ahead, allow extra time and be prepared for changing weather conditions.",
-      "id": "62bfc17f1de1"
+      "title": "Why do some people develop an irregular heartbeat 40 years too early?",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
+      "published_at": "2026-12-20T01:45:32+00:00",
+      "summary_raw": "Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.",
+      "id": "d8f8acaf024c"
     },
     {
       "source": "Wired",
-      "title": "Best AT&T Plan (2026): From Value to Elite",
-      "link": "https://www.wired.com/story/best-atandt-plan/",
-      "published_at": "2026-12-19T11:30:00+00:00",
-      "summary_raw": "We explain all the options and highlight the best AT&T plans for different folks.",
-      "id": "2b60bcf2a69a"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-      "published_at": "2026-12-19T12:37:24+00:00",
-      "summary_raw": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
-      "id": "6ab5237ba375"
-    },
-    {
-      "source": "NPR National",
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "published_at": "2026-12-18T23:47:40+00:00",
-      "summary_raw": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-      "id": "07d3f0b97438"
-    },
-    {
-      "source": "BBC World",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T05:26:43+00:00",
-      "summary_raw": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "id": "eb7587fffbce"
-    },
-    {
-      "source": "Science Daily",
-      "title": "A few days of high-fat eating could fuel inflammation for weeks",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-      "published_at": "2026-12-18T04:48:39+00:00",
-      "summary_raw": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
-      "id": "d5cb9f858ff0"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Man convicted of attempted murder in 2024 quinceañera shooting",
-      "link": "https://www.wral.com/news/local/man-convicted-attempted-murder-2024-quinceanera-shooting-december-2026/",
-      "published_at": "2026-12-19T16:33:14+00:00",
-      "summary_raw": "On Dec. 17, Alexanda Cannon, 30, was charged in a June 2024 drive-by shooting at the Selma Alumni Center at the Richard B. Harrison Complex, where a large group gathered for a joint quinceañera celebration.",
-      "id": "7993692b247b"
-    },
-    {
-      "source": "Wired",
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-      "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "summary_raw": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-      "id": "306a658bcdab"
-    },
-    {
-      "source": "BBC World",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T02:00:53+00:00",
-      "summary_raw": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "id": "257adf8b2121"
-    },
-    {
-      "source": "Science Daily",
-      "title": "This australian frog has a hidden color-shifting superpower",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-      "published_at": "2026-12-18T04:27:59+00:00",
-      "summary_raw": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
-      "id": "2e882446d967"
-    },
-    {
-      "source": "Wired",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "summary_raw": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "id": "4f80ed5325f9"
-    },
-    {
-      "source": "BBC World",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T01:15:27+00:00",
-      "summary_raw": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "id": "19b8e4bb85e9"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-      "published_at": "2026-12-18T02:54:17+00:00",
-      "summary_raw": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-      "id": "07ee247a4e10"
-    },
-    {
-      "source": "Wired",
-      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-      "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "summary_raw": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-      "id": "c10b2163168e"
-    },
-    {
-      "source": "BBC World",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T00:49:44+00:00",
-      "summary_raw": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "id": "c8ca8aaf54bd"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-      "published_at": "2026-12-18T00:41:36+00:00",
-      "summary_raw": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations.",
-      "id": "373974405aa2"
-    },
-    {
-      "source": "Wired",
-      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-      "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "summary_raw": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-      "id": "9f5feabb14ba"
-    },
-    {
-      "source": "BBC World",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T00:16:54+00:00",
-      "summary_raw": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "id": "d414eaaf858b"
-    },
-    {
-      "source": "Wired",
-      "title": "Vevor Coupon Codes & Discounts for January 2027",
-      "link": "https://www.wired.com/story/vevor-promo-code/",
-      "published_at": "2026-12-19T06:00:00+00:00",
-      "summary_raw": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-      "id": "8d36a26240fb"
-    },
-    {
-      "source": "BBC World",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T23:05:29+00:00",
-      "summary_raw": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "id": "df7e170006b3"
-    },
-    {
-      "source": "Wired",
-      "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-      "link": "https://www.wired.com/story/dazn-promo-code/",
-      "published_at": "2026-12-19T06:00:00+00:00",
-      "summary_raw": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-      "id": "86c6daa48dae"
-    },
-    {
-      "source": "BBC World",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T19:12:38+00:00",
-      "summary_raw": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "id": "2ac76b6bb79d"
-    },
-    {
-      "source": "Wired",
-      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-      "published_at": "2026-12-18T23:41:56+00:00",
-      "summary_raw": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-      "id": "aaf85acc5fc8"
-    },
-    {
-      "source": "BBC World",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T17:22:40+00:00",
-      "summary_raw": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "id": "c66b54abfd12"
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "published_at": "2026-12-20T11:30:00+00:00",
+      "summary_raw": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "id": "f6582ee29bbb"
     }
   ]
 }

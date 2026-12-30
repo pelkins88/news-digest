@@ -1,14 +1,14 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-29T18:41:19.536019+00:00",
+  "generated_at": "2026-12-30T01:12:27.022037+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Lenoir County Commissioners to discuss potential $2M grant for Airbus expansion",
-      "link": "https://www.wral.com/news/local/lenoir-county-commissioners-discuss-potential-2-million-grant-airbus-december-2026/",
-      "published_at": "2026-12-29T17:09:39+00:00",
-      "summary_raw": "Lenoir County Commissioners will meet on Jan. 4 to discuss an investment opportunity for a Kinston airplane manufacturing facility.",
-      "id": "124f74441719"
+      "title": "NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS",
+      "link": "https://www.wral.com/news/local/nfl-carolina-panthers-seattle-seahawks-cbs-fox-new-york-giants-dallas-cowboys-december-2026/",
+      "published_at": "2026-12-29T23:26:36+00:00",
+      "summary_raw": "In its place, FOX 50 will air the New York Giants-Dallas Cowboys game at 1 p.m. on Jan. 3.",
+      "id": "dbe11cb971c2"
     },
     {
       "source": "Wired",
@@ -17,6 +17,62 @@
       "published_at": "2026-12-29T12:00:00+00:00",
       "summary_raw": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
       "id": "90c58ee2c184"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+      "published_at": "2026-12-29T22:10:55+00:00",
+      "summary_raw": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
+      "id": "5e4475b35ad9"
+    },
+    {
+      "source": "NPR National",
+      "title": "Texas Landowners push back against the Trump administration's border wall plans",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+      "published_at": "2026-12-29T21:46:38+00:00",
+      "summary_raw": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+      "id": "1a386955373e"
+    },
+    {
+      "source": "ESPN",
+      "title": "From a Google search at Tulane to a Heisman finalist at Miami: Darian Mensah's manifestations",
+      "link": "https://www.espn.com/college-football/story/_/id/50903673/darian-mensah-miami-hurricanes-cfp",
+      "published_at": "2026-12-30T01:07:29+00:00",
+      "summary_raw": "The quarterback's rise has brought Miami within two wins of another national title game appearance.",
+      "id": "f9796b41c239"
+    },
+    {
+      "source": "BBC World",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T23:46:29+00:00",
+      "summary_raw": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "id": "a59c6db8f241"
+    },
+    {
+      "source": "Science Daily",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "published_at": "2026-12-29T23:18:10+00:00",
+      "summary_raw": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "id": "31d102868141"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Are academics and athletics still compatible during the multimillion-dollar NIL era?",
+      "link": "https://www.wral.com/news/local/academics-athletics-compatible-multimillion-dollar-nil-era-jeremiah-smith-darian-mensah-december-2026/",
+      "published_at": "2026-12-29T23:21:20+00:00",
+      "summary_raw": "UNC's director of athletics wants the national college sports conversation to focus more on student-athletes' successes in the classroom, but massive NIL deals for star players threaten to overshadow his message.",
+      "id": "321b5bd67966"
+    },
+    {
+      "source": "Wired",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "summary_raw": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "id": "c66d38bb007b"
     },
     {
       "source": "NPR Politics",
@@ -35,36 +91,44 @@
       "id": "13da62c4fdc2"
     },
     {
+      "source": "ESPN",
+      "title": "Notre Dame vs. time: How the Irish are dealing with the playoff layoff",
+      "link": "https://www.espn.com/college-football/story/_/id/50883569/notre-dame-playoff-layoff-iowa",
+      "published_at": "2026-12-30T01:07:29+00:00",
+      "summary_raw": "CFP quarterfinal teams that earned a bye are 1-7 in the 12-team era. Coaches who have dealt with the extended break offer advice.",
+      "id": "c3f57c2d2892"
+    },
+    {
       "source": "BBC World",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T18:33:55+00:00",
-      "summary_raw": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "id": "a59c6db8f241"
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T21:34:32+00:00",
+      "summary_raw": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "id": "3b432b3d3925"
     },
     {
       "source": "Science Daily",
-      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
-      "published_at": "2026-12-29T16:28:00+00:00",
-      "summary_raw": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
-      "id": "fdc7896ae18d"
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "published_at": "2026-12-29T23:07:29+00:00",
+      "summary_raw": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+      "id": "79f53fa444ad"
     },
     {
       "source": "WRAL Local",
-      "title": "Police respond to deadly crash in Coastal Credit Union parking lot near North Hills",
-      "link": "https://www.wral.com/news/local/deadly-crash-raleigh-coastal-credit-union-near-north-hills-december-2026/",
-      "published_at": "2026-12-29T16:44:12+00:00",
-      "summary_raw": "At least one person was killed in a crash that happened at the Coastal Credit Union branch on St. Albans Drive on Tuesday morning.",
-      "id": "e0cbe372fef2"
+      "title": "5 on your side: Misleading food labels",
+      "link": "https://www.wral.com/news/local/misleading-food-labels-december-2026/",
+      "published_at": "2026-12-29T22:39:10+00:00",
+      "summary_raw": "Food labels can be confusing, and distinguishing between “reduced sugar” and “no added sugar” may not be so straightforward.",
+      "id": "422d55e7bdf1"
     },
     {
       "source": "Wired",
-      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
-      "published_at": "2026-12-29T12:00:00+00:00",
-      "summary_raw": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-      "id": "c66d38bb007b"
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "published_at": "2026-12-29T11:30:00+00:00",
+      "summary_raw": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "id": "c568f622f1da"
     },
     {
       "source": "NPR Politics",
@@ -83,43 +147,51 @@
       "id": "3e21430c2cc3"
     },
     {
+      "source": "ESPN",
+      "title": "What's wrong with the Knicks? We answered seven questions on what could be next",
+      "link": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades",
+      "published_at": "2026-12-30T01:06:25+00:00",
+      "summary_raw": "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?",
+      "id": "a05a1ea99755"
+    },
+    {
       "source": "BBC World",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T17:54:00+00:00",
-      "summary_raw": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "id": "579dca8b8352"
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T20:40:58+00:00",
+      "summary_raw": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "id": "ff11a6f29160"
     },
     {
       "source": "Science Daily",
-      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-      "published_at": "2026-12-29T15:52:13+00:00",
-      "summary_raw": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
-      "id": "cc6381be69e7"
+      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+      "published_at": "2026-12-29T16:28:00+00:00",
+      "summary_raw": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+      "id": "fdc7896ae18d"
     },
     {
       "source": "WRAL Local",
-      "title": "Fayetteville police: Man charged with murder in September shooting on Amanda Circle",
-      "link": "https://www.wral.com/news/local/fayetteville-man-charged-murder-september-shooting-amanda-circle-december-2026/",
-      "published_at": "2026-12-29T16:19:03+00:00",
-      "summary_raw": "According to the Fayetteville Police Department, police officers arrested 48-year-old Walter Jones and charged him with murder.",
-      "id": "1af0e362e53c"
+      "title": "Second suspect arrested in Nasheym Webb murder investigation",
+      "link": "https://www.wral.com/news/local/second-suspect-arrested-in-nasheym-webb-murder-investigation-december-2026/",
+      "published_at": "2026-12-29T21:57:48+00:00",
+      "summary_raw": "Raleigh police have made a second arrest in connection with the fatal shooting of 22-year-old Nasheym Quintay Webb.",
+      "id": "a821fdccb5f4"
     },
     {
       "source": "Wired",
-      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
-      "published_at": "2026-12-29T11:30:00+00:00",
-      "summary_raw": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
-      "id": "c568f622f1da"
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+      "published_at": "2026-12-29T11:01:00+00:00",
+      "summary_raw": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+      "id": "6ea68b921729"
     },
     {
       "source": "NPR Politics",
-      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
       "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
       "published_at": "2026-12-29T11:20:54+00:00",
-      "summary_raw": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+      "summary_raw": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
       "id": "604172a0e09d"
     },
     {
@@ -131,36 +203,44 @@
       "id": "14cac0e4f742"
     },
     {
+      "source": "ESPN",
+      "title": "NHL Tonight: Your guide to all 11 games on Tuesday",
+      "link": "https://www.espn.com/nhl/story/_/id/50902066/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+      "published_at": "2026-12-30T01:06:10+00:00",
+      "summary_raw": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "id": "1aadf4b2da6f"
+    },
+    {
       "source": "BBC World",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T17:48:33+00:00",
-      "summary_raw": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-      "id": "837ba798bc6e"
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T19:26:38+00:00",
+      "summary_raw": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "id": "7b3ebf07c097"
     },
     {
       "source": "Science Daily",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "published_at": "2026-12-29T15:02:37+00:00",
-      "summary_raw": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
-      "id": "c4bed470bba4"
+      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "published_at": "2026-12-29T15:52:13+00:00",
+      "summary_raw": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
+      "id": "cc6381be69e7"
     },
     {
       "source": "WRAL Local",
-      "title": "Investigators searching for man after stolen vehicle set on fire in Cumberland County",
-      "link": "https://www.wral.com/news/local/investigators-searching-man-involved-burning-stolen-vehicle-cumberland-county-december-2026/",
-      "published_at": "2026-12-29T15:17:17+00:00",
-      "summary_raw": "The sheriff's office released photos of the man, who they said has information about a larceny and burning of a stolen motor vehicle on Dec. 14 near Elliot Farm Road and Elliot Bridge Road.",
-      "id": "3a54135b8008"
+      "title": "Economists say Americans will feel small impact from U.S. strikes on Cuba",
+      "link": "https://www.wral.com/news/local/economists-say-americans-feel-small-impact-us-strikes-cuba-december-2026/",
+      "published_at": "2026-12-29T20:57:09+00:00",
+      "summary_raw": "Economists say Americans will feel a small economic impact as a result of military action against Cuba. However, changes could be felt if there's escalation.",
+      "id": "076252296b87"
     },
     {
       "source": "Wired",
-      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
-      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
-      "published_at": "2026-12-29T11:01:00+00:00",
-      "summary_raw": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
-      "id": "6ea68b921729"
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "id": "9b2d0ae8a9c5"
     },
     {
       "source": "NPR Politics",
@@ -179,36 +259,44 @@
       "id": "748328dd1d1c"
     },
     {
+      "source": "ESPN",
+      "title": "Connelly’s CFP preview: Breaking down all four quarterfinals",
+      "link": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+      "published_at": "2026-12-30T01:05:00+00:00",
+      "summary_raw": "Two huge underdogs, two Heisman finalists, a soggy Rose Bowl. There's a lot to see with the final eight teams.",
+      "id": "a19ff8cb4f1f"
+    },
+    {
       "source": "BBC World",
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T16:44:33+00:00",
-      "summary_raw": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-      "id": "5ab87a7e4c8a"
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T17:54:00+00:00",
+      "summary_raw": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "id": "579dca8b8352"
     },
     {
       "source": "Science Daily",
-      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
-      "published_at": "2026-12-29T12:31:37+00:00",
-      "summary_raw": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
-      "id": "2f36694fd876"
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "published_at": "2026-12-29T15:02:37+00:00",
+      "summary_raw": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+      "id": "c4bed470bba4"
     },
     {
       "source": "WRAL Local",
-      "title": "Durham father charged after mother's arrest in infant abuse case",
-      "link": "https://www.wral.com/news/local/durham-father-charged-infant-abuse-december-2026/",
-      "published_at": "2026-12-29T14:09:31+00:00",
-      "summary_raw": "Elijah Speight, 20, is facing two counts of felony child abuse, causing serious injury.",
-      "id": "626839f227a9"
+      "title": "Ready to take down your Christmas tree? Here's how to recycle it",
+      "link": "https://www.wral.com/news/local/ready-to-take-down-christmas-tree-how-to-recycle-december-2026/",
+      "published_at": "2026-12-29T20:43:04+00:00",
+      "summary_raw": "Raleigh began curbside Christmas tree collection Tuesday, turning discarded trees into compost and mulch used in local parks and gardens. Here's where to recycle your tree across central North Carolina and why it matters for the environment.",
+      "id": "3b4971d3fdf6"
     },
     {
       "source": "Wired",
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "id": "9b2d0ae8a9c5"
+      "summary_raw": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "id": "521a1be99973"
     },
     {
       "source": "NPR Politics",
@@ -227,36 +315,44 @@
       "id": "b29b885b793e"
     },
     {
+      "source": "ESPN",
+      "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
+      "link": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+      "published_at": "2026-12-30T01:03:44+00:00",
+      "summary_raw": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors.",
+      "id": "d3fa0e56a206"
+    },
+    {
       "source": "BBC World",
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T15:02:48+00:00",
-      "summary_raw": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-      "id": "fbf982731b98"
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T17:48:33+00:00",
+      "summary_raw": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "id": "837ba798bc6e"
     },
     {
       "source": "Science Daily",
-      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-      "published_at": "2026-12-29T09:46:34+00:00",
-      "summary_raw": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
-      "id": "56613ef1b62d"
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "published_at": "2026-12-29T12:31:37+00:00",
+      "summary_raw": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+      "id": "2f36694fd876"
     },
     {
       "source": "WRAL Local",
-      "title": "Rocky Mount man accused of shooting at deputies arrested after standoff",
-      "link": "https://www.wral.com/news/local/rocky-mount-man-attempted-first-degree-murder-deputy-standoff-december-2026/",
-      "published_at": "2026-12-29T12:06:07+00:00",
-      "summary_raw": "A deputy said the man refused to stop when they tried to pull him over. Eventually, they said he assaulted a deputy, barricaded himself in his home and began shooting at deputies during a standoff.",
-      "id": "bb08659a92cc"
+      "title": "Raleigh's First Night replacing fireworks with laser light show",
+      "link": "https://www.wral.com/news/local/raleigh-first-night-replacing-fireworks-with-laser-light-show-december-2026/",
+      "published_at": "2026-12-29T20:18:10+00:00",
+      "summary_raw": "Due to construction, Raleigh's First Night New Year's Eve celebration will be using a laser light show instead of the traditional fireworks display.",
+      "id": "689c96159e2e"
     },
     {
       "source": "Wired",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "id": "521a1be99973"
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "link": "https://www.wired.com/review/att-wireless/",
+      "published_at": "2026-12-29T10:30:00+00:00",
+      "summary_raw": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+      "id": "8df5850752f8"
     },
     {
       "source": "NPR Politics",
@@ -275,36 +371,44 @@
       "id": "26575ccf6ac0"
     },
     {
+      "source": "ESPN",
+      "title": "The Warriors just went all-in for another title: Why they traded for AD and where they rank in the West",
+      "link": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
+      "published_at": "2026-12-30T01:03:44+00:00",
+      "summary_raw": "Are the Warriors much improved? Our experts weigh in.",
+      "id": "fac9983f72ea"
+    },
+    {
       "source": "BBC World",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T14:27:41+00:00",
-      "summary_raw": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "id": "c1e66b766a97"
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T16:44:33+00:00",
+      "summary_raw": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "id": "5ab87a7e4c8a"
     },
     {
       "source": "Science Daily",
-      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
-      "published_at": "2026-12-29T08:02:30+00:00",
-      "summary_raw": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.",
-      "id": "46487da0d21b"
+      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+      "published_at": "2026-12-29T09:46:34+00:00",
+      "summary_raw": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+      "id": "56613ef1b62d"
     },
     {
       "source": "WRAL Local",
-      "title": "Flight disruptions ripple across the Americas after US strikes on Cuba, severe weather",
-      "link": "https://www.wral.com/news/local/flight-disruptions-raleigh-us-cuba-strikes-severe-weather-december-2026/",
-      "published_at": "2026-12-29T11:10:41+00:00",
-      "summary_raw": "The effects of the flight restrictions extended beyond Cuba, with the FAA projecting hours-long delays for many other flights headed into the Caribbean over the Gulf of Mexico and nearby parts of the Atlantic Ocean.",
-      "id": "df945a63a1a8"
+      "title": "Cuba travel restrictions: How travelers can protect their vacation plans and their wallets",
+      "link": "https://www.wral.com/news/local/cuba-travel-restrictions-how-travelers-can-protect-vacation-plans-wallets-december-2026/",
+      "published_at": "2026-12-29T19:49:36+00:00",
+      "summary_raw": "Ongoing travel restrictions involving Cuba are creating uncertainty for travelers, with concerns that disruptions could extend beyond the island and impact other popular Caribbean destinations.",
+      "id": "acabd9e43e36"
     },
     {
       "source": "Wired",
-      "title": "AT&T Review: Reliable Service, No Frills",
-      "link": "https://www.wired.com/review/att-wireless/",
-      "published_at": "2026-12-29T10:30:00+00:00",
-      "summary_raw": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-      "id": "8df5850752f8"
+      "title": "The Worst Hacks of 2026",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "summary_raw": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "id": "75d915a9add4"
     },
     {
       "source": "NPR Politics",
@@ -323,36 +427,44 @@
       "id": "82077e1f1843"
     },
     {
+      "source": "ESPN",
+      "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
+      "link": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+      "published_at": "2026-12-30T00:40:40+00:00",
+      "summary_raw": "The Warriors have acquired Anthony Davis in a blockbuster deal that sends Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
+      "id": "9281f38fa3f3"
+    },
+    {
       "source": "BBC World",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T13:52:30+00:00",
-      "summary_raw": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "id": "3da7d0dfdb90"
+      "title": "How the rivalry between the US and Cuba began",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T15:02:48+00:00",
+      "summary_raw": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "id": "fbf982731b98"
     },
     {
       "source": "Science Daily",
-      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
-      "published_at": "2026-12-29T06:46:46+00:00",
-      "summary_raw": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
-      "id": "2058b7031920"
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "published_at": "2026-12-29T08:02:30+00:00",
+      "summary_raw": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.",
+      "id": "46487da0d21b"
     },
     {
       "source": "WRAL Local",
-      "title": "Man hospitalized after a shooting in Durham neighborhood",
-      "link": "https://www.wral.com/news/local/man-hospitalized-shooting-west-carver-street-durham-december-2026/",
-      "published_at": "2026-12-29T03:35:29+00:00",
-      "summary_raw": "According to the Durham Police Department, officers received reports of a shooting around 9:15 p.m. on West Carver Street. When they arrived, they found a man with a gunshot wound.",
-      "id": "558cc944b647"
+      "title": "Op-ed: UNC AD says don't underestimate the ‘student’ part of ‘student-athlete’",
+      "link": "https://www.wral.com/news/local/op-ed-steve-newmark-unc-athletics-director-academics-nil-protect-college-sports-december-2026/",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "summary_raw": "UNC Athletics director Steve Newmark writes that it's important to remember there remains an emphasis on balancing academics and athletics in college sports during the NIL era.",
+      "id": "bb993a6bb83f"
     },
     {
       "source": "Wired",
-      "title": "The Worst Hacks of 2026",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary_raw": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "id": "75d915a9add4"
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "published_at": "2026-12-28T20:11:43+00:00",
+      "summary_raw": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "id": "1cfe9e38bc26"
     },
     {
       "source": "NPR Politics",
@@ -371,36 +483,44 @@
       "id": "474bd3935a86"
     },
     {
+      "source": "ESPN",
+      "title": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
+      "link": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
+      "published_at": "2026-12-30T00:40:40+00:00",
+      "summary_raw": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to allegedly rigged poker games, according to a federal sentencing memo.",
+      "id": "0154cb85fa85"
+    },
+    {
       "source": "BBC World",
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T13:34:52+00:00",
-      "summary_raw": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "id": "edb2313736ea"
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T14:27:41+00:00",
+      "summary_raw": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "id": "c1e66b766a97"
     },
     {
       "source": "Science Daily",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "published_at": "2026-12-29T06:13:07+00:00",
-      "summary_raw": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
-      "id": "8d18d00aac7f"
+      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+      "published_at": "2026-12-29T06:46:46+00:00",
+      "summary_raw": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
+      "id": "2058b7031920"
     },
     {
       "source": "WRAL Local",
-      "title": "Man shot during robbery on Chattahoochee Street, police say",
-      "link": "https://www.wral.com/news/local/durham-man-shot-during-robbery-chattahoochee-street-december-2026/",
-      "published_at": "2026-12-29T03:24:11+00:00",
-      "summary_raw": "According to the Durham Police Department, the shooting happened around 8:46 p.m. in the 200 block of Chattahoochee Street. Police said a man took himself to a local hospital with a gunshot wound.",
-      "id": "a3fc96c7e82c"
+      "title": "Lenoir County Commissioners to discuss potential $2M grant for Airbus expansion",
+      "link": "https://www.wral.com/news/local/lenoir-county-commissioners-discuss-potential-2-million-grant-airbus-december-2026/",
+      "published_at": "2026-12-29T17:09:39+00:00",
+      "summary_raw": "Lenoir County Commissioners will meet on Jan. 4 to discuss an investment opportunity for a Kinston airplane manufacturing facility.",
+      "id": "124f74441719"
     },
     {
       "source": "Wired",
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "published_at": "2026-12-28T20:11:43+00:00",
-      "summary_raw": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "id": "1cfe9e38bc26"
+      "title": "Everything We Know About the US Attack on Cuba",
+      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "published_at": "2026-12-28T16:53:15+00:00",
+      "summary_raw": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "id": "99810024e22a"
     },
     {
       "source": "NPR Politics",
@@ -419,76 +539,36 @@
       "id": "0d71bc5cb06d"
     },
     {
-      "source": "BBC World",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:22:35+00:00",
-      "summary_raw": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "id": "bb20d4e88003"
-    },
-    {
-      "source": "Science Daily",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-      "published_at": "2026-12-28T17:07:57+00:00",
-      "summary_raw": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-      "id": "2b09a374e3b4"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Man killed, four people hospitalized in head-on Sampson County crash, troopers say",
-      "link": "https://www.wral.com/news/local/troopers-man-killed-four-people-hospitalized-head-on-sampson-county-crash-december-2026/",
-      "published_at": "2026-12-29T02:52:39+00:00",
-      "summary_raw": "A man is dead, and four other people are in the hospital Monday after troopers said the two were involved in a head-on crash in Sampson County.",
-      "id": "3a9ef7d0560e"
-    },
-    {
-      "source": "Wired",
-      "title": "Everything We Know About the US Attack on Cuba",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
-      "published_at": "2026-12-28T16:53:15+00:00",
-      "summary_raw": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "id": "99810024e22a"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Trump made his case for Cuba strikes in press conference",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
-      "published_at": "2026-12-28T22:23:02+00:00",
-      "summary_raw": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
-      "id": "aa48fc3b01de"
-    },
-    {
-      "source": "NPR National",
-      "title": "A police officer, ER nurse, and water production specialist on working the holidays",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
-      "published_at": "2026-12-27T13:09:50+00:00",
-      "summary_raw": "Illinois police officer Martin Webster, former Indiana emergency room nurse Sarah Gray, and Iowa water utility specialist Robert Wright speak about working the winter holidays.",
-      "id": "93c03f94f834"
+      "source": "ESPN",
+      "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+      "link": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+      "published_at": "2026-12-30T00:40:40+00:00",
+      "summary_raw": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+      "id": "ae9fc5a89713"
     },
     {
       "source": "BBC World",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:19:52+00:00",
-      "summary_raw": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "id": "9a9a5a15a23f"
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T13:52:30+00:00",
+      "summary_raw": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "id": "3da7d0dfdb90"
     },
     {
       "source": "Science Daily",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "published_at": "2026-12-28T16:53:48+00:00",
-      "summary_raw": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
-      "id": "610a3842738a"
+      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+      "published_at": "2026-12-29T06:13:07+00:00",
+      "summary_raw": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
+      "id": "8d18d00aac7f"
     },
     {
       "source": "WRAL Local",
-      "title": "Holiday travel headaches mount as winter storms, Cuban airspace restrictions ripple through RDU",
-      "link": "https://www.wral.com/news/local/holiday-travel-headaches-mount-winter-storms-cuban-airspace-restrictions-rdu-december-2026/",
-      "published_at": "2026-12-29T01:55:39+00:00",
-      "summary_raw": "International conflict and severe winter weather are complicating an already busy holiday travel season, leaving passengers navigating delays, cancellations and last-minute changes.",
-      "id": "30deb997eb12"
+      "title": "Man dead, woman charged after crash in Coastal Credit Union parking lot near North Hills",
+      "link": "https://www.wral.com/news/local/deadly-crash-raleigh-coastal-credit-union-near-north-hills-december-2026/",
+      "published_at": "2026-12-29T16:44:12+00:00",
+      "summary_raw": "Police said Margaret Farrell was charged with misdemeanor death by motor vehicle after going over an embankment in a Hyundai Santa Fe and landing on top of a Lexus RX330.",
+      "id": "e0cbe372fef2"
     },
     {
       "source": "Wired",
@@ -499,20 +579,28 @@
       "id": "5683597f7604"
     },
     {
+      "source": "ESPN",
+      "title": "USC to fight transfer of DE Wafle amid contract dispute, source says",
+      "link": "https://www.espn.com/college-football/story/_/id/50912914/source-usc-attempt-uphold-contract-de-wafle",
+      "published_at": "2026-12-30T00:40:40+00:00",
+      "summary_raw": "One day after representatives of USC freshman defensive end Luke Wafle informed the school of his intention to transfer, the school appears set to uphold the two-year contract Wafle is under.",
+      "id": "68bae85d8a48"
+    },
+    {
       "source": "BBC World",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T05:18:53+00:00",
-      "summary_raw": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "id": "7b3ebf07c097"
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T13:34:52+00:00",
+      "summary_raw": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "id": "5bac05d1a847"
     },
     {
       "source": "Science Daily",
-      "title": "A common mineral may hold the key to shutting down gut inflammation",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-      "published_at": "2026-12-28T15:23:23+00:00",
-      "summary_raw": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
-      "id": "4db2dae7ad7c"
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "published_at": "2026-12-28T17:07:57+00:00",
+      "summary_raw": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "id": "2b09a374e3b4"
     },
     {
       "source": "Wired",
@@ -523,20 +611,28 @@
       "id": "9f1ed0d270ab"
     },
     {
+      "source": "ESPN",
+      "title": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
+      "link": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+      "published_at": "2026-12-30T00:40:40+00:00",
+      "summary_raw": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
+      "id": "8b7205d0b84e"
+    },
+    {
       "source": "BBC World",
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T02:49:28+00:00",
-      "summary_raw": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "id": "193a896042a7"
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:22:35+00:00",
+      "summary_raw": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "id": "bb20d4e88003"
     },
     {
       "source": "Science Daily",
-      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-      "published_at": "2026-12-28T14:50:22+00:00",
-      "summary_raw": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
-      "id": "ae65ca36e93e"
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "published_at": "2026-12-28T16:53:48+00:00",
+      "summary_raw": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "id": "610a3842738a"
     },
     {
       "source": "Wired",
@@ -545,102 +641,6 @@
       "published_at": "2026-12-28T11:30:00+00:00",
       "summary_raw": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
       "id": "a76fc4165afb"
-    },
-    {
-      "source": "BBC World",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T01:41:10+00:00",
-      "summary_raw": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "id": "6f87f5bba5df"
-    },
-    {
-      "source": "Science Daily",
-      "title": "A common eye health supplement could supercharge cancer treatments",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "published_at": "2026-12-28T10:42:26+00:00",
-      "summary_raw": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-      "id": "5a4af2500231"
-    },
-    {
-      "source": "Wired",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "published_at": "2026-12-28T11:00:00+00:00",
-      "summary_raw": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "id": "c0ab1f277e75"
-    },
-    {
-      "source": "BBC World",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T01:01:47+00:00",
-      "summary_raw": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "id": "2b6c2c1b0404"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-      "published_at": "2026-12-28T09:53:23+00:00",
-      "summary_raw": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
-      "id": "ee7c27b3d6a3"
-    },
-    {
-      "source": "Wired",
-      "title": "Carbon Removal’s New Hero? Big Oil",
-      "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-      "published_at": "2026-12-28T11:00:00+00:00",
-      "summary_raw": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
-      "id": "50e40fc07c6a"
-    },
-    {
-      "source": "BBC World",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T00:02:30+00:00",
-      "summary_raw": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "id": "3d1193d4b1d3"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-      "published_at": "2026-12-28T01:38:02+00:00",
-      "summary_raw": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
-      "id": "f9f85d01fbce"
-    },
-    {
-      "source": "Wired",
-      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-      "link": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
-      "published_at": "2026-12-28T10:30:00+00:00",
-      "summary_raw": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
-      "id": "9ec0d99a166e"
-    },
-    {
-      "source": "BBC World",
-      "title": "How we got here: 7 moments that explain US-Cuba relations",
-      "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T19:52:02+00:00",
-      "summary_raw": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
-      "id": "78f00fe11d52"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "published_at": "2026-12-27T16:03:59+00:00",
-      "summary_raw": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "id": "d66b264cfd4e"
-    },
-    {
-      "source": "Wired",
-      "title": "The Best Cheap Phone Plans for Calling on a Budget",
-      "link": "https://www.wired.com/story/best-cheap-phone-plans/",
-      "published_at": "2026-12-28T10:15:00+00:00",
-      "summary_raw": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
-      "id": "c25a4096a3e4"
     }
   ]
 }

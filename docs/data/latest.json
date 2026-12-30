@@ -1,7 +1,247 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-30T01:12:27.022037+00:00",
+  "generated_at": "2026-12-30T18:21:14.983145+00:00",
   "items": [
+    {
+      "source": "WRAL Local",
+      "title": "Police respond to two locations after East Durham shooting",
+      "link": "https://www.wral.com/news/local/durham-police-response-holloway-street-december-2026/",
+      "published_at": "2026-12-30T16:56:47+00:00",
+      "summary_raw": "An apartment on North Guthrie Avenue and a house on Holloway Street near Antioch Baptist Church were taped off with multiple police cars at each location around 9:30 a.m.",
+      "id": "5faecb90f006"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "summary_raw": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "id": "c0b2a024b3fe"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "published_at": "2026-12-30T12:19:32+00:00",
+      "summary_raw": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "id": "f66126236124"
+    },
+    {
+      "source": "NPR National",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "published_at": "2026-12-30T17:31:40+00:00",
+      "summary_raw": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "id": "2d415d5c40a6"
+    },
+    {
+      "source": "BBC World",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T18:02:06+00:00",
+      "summary_raw": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "id": "cdf107eb5c24"
+    },
+    {
+      "source": "Science Daily",
+      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+      "published_at": "2026-12-30T16:10:10+00:00",
+      "summary_raw": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.",
+      "id": "8cc3d0c2edb7"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Triangle doctors concerned over rising number of flu and COVID hospitalizations",
+      "link": "https://www.wral.com/news/local/rising-number-respiratory-illness-december-2026/",
+      "published_at": "2026-12-30T10:56:21+00:00",
+      "summary_raw": "There have been 92 flu-related deaths recorded so far, including 72 people over the age of 65 and one child death reported on Dec. 16. These numbers are expected to continue to rise as the season continues.",
+      "id": "92bb7b93f545"
+    },
+    {
+      "source": "Wired",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "summary_raw": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "id": "2fee787d83db"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+      "published_at": "2026-12-30T12:02:54+00:00",
+      "summary_raw": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
+      "id": "0d9231b0d47c"
+    },
+    {
+      "source": "NPR National",
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "published_at": "2026-12-30T17:16:54+00:00",
+      "summary_raw": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+      "id": "7734c5bb84f8"
+    },
+    {
+      "source": "BBC World",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:50:01+00:00",
+      "summary_raw": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "id": "e637ca0b5cab"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "published_at": "2026-12-30T15:49:22+00:00",
+      "summary_raw": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "id": "ca3ad27f1995"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Rare black coyote spotted in Raleigh's North Hills neighborhood",
+      "link": "https://www.wral.com/news/local/black-coyote-sightings-in-the-triangle-december-2026/",
+      "published_at": "2026-12-30T02:42:23+00:00",
+      "summary_raw": "Homeowners across the Triangle say they are seeing coyotes more frequently, including a rare sighting of a black coyote in Raleigh’s North Hills neighborhood.",
+      "id": "1788de8ba602"
+    },
+    {
+      "source": "Wired",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "id": "4541ee58b707"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "published_at": "2026-12-30T10:45:00+00:00",
+      "summary_raw": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "id": "b5b52b40622d"
+    },
+    {
+      "source": "NPR National",
+      "title": "How the social safety net has shrunk under Trump",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+      "id": "35a09c6d6aad"
+    },
+    {
+      "source": "BBC World",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:46:28+00:00",
+      "summary_raw": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "id": "69ea318e015d"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "published_at": "2026-12-30T15:20:12+00:00",
+      "summary_raw": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+      "id": "8cbeb30fe2b4"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Mother demands change as Hillsborough police launch investigation into domestic violence call",
+      "link": "https://www.wral.com/news/local/mother-demands-change-as-hillsborough-police-launch-investigation-into-domestic-violence-call-december-2026/",
+      "published_at": "2026-12-30T02:26:46+00:00",
+      "summary_raw": "In an exclusive interview with WRAL, Daisha Gilchrist recounted the events leading up to the attack, her recovery and her push for stronger protections for domestic violence survivors across North Carolina.",
+      "id": "59f3ca69304a"
+    },
+    {
+      "source": "Wired",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "id": "6fb28bf6295b"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "How the social safety net has shrunk under Trump",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+      "id": "35a09c6d6aad"
+    },
+    {
+      "source": "NPR National",
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+      "id": "b56cdca60287"
+    },
+    {
+      "source": "BBC World",
+      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:35:51+00:00",
+      "summary_raw": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "id": "0c4f0fd858ad"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "published_at": "2026-12-30T14:13:57+00:00",
+      "summary_raw": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+      "id": "a43d9ad39ffc"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "North Carolina to receive nearly $2 million in Hyundai, Kia settlement",
+      "link": "https://www.wral.com/news/local/north-carolina-to-receive-nearly-two-million-in-hyundai-kia-settlement-december-2026/",
+      "published_at": "2026-12-30T02:01:35+00:00",
+      "summary_raw": "North Carolina is set to receive nearly $2 million as part of an $80 million settlement with Hyundai and Kia over allegations that the automakers sold millions of vehicles with defective engines that pose fire risks.",
+      "id": "73bf9bd3feb2"
+    },
+    {
+      "source": "Wired",
+      "title": "The Year That MAHA Crashed and Burned",
+      "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "id": "0ebe04595a1a"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+      "id": "b56cdca60287"
+    },
+    {
+      "source": "NPR National",
+      "title": "How to set achievable New Years' resolutions",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6085437/how-to-set-achievable-new-years-resolutions",
+      "published_at": "2026-12-30T09:42:55+00:00",
+      "summary_raw": "NPR's A Martinez speaks with Monique Major, an expert in personality psychology at Howard University, about creating successful New Years' resolutions.",
+      "id": "477c59cf195e"
+    },
+    {
+      "source": "BBC World",
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:22:24+00:00",
+      "summary_raw": "Local police released footage showing the vehicle inside the damaged store.",
+      "id": "469ee3fcc0e5"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "published_at": "2026-12-30T13:40:21+00:00",
+      "summary_raw": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+      "id": "a82d9704fae2"
+    },
     {
       "source": "WRAL Local",
       "title": "NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS",
@@ -9,6 +249,102 @@
       "published_at": "2026-12-29T23:26:36+00:00",
       "summary_raw": "In its place, FOX 50 will air the New York Giants-Dallas Cowboys game at 1 p.m. on Jan. 3.",
       "id": "dbe11cb971c2"
+    },
+    {
+      "source": "Wired",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "published_at": "2026-12-30T10:30:00+00:00",
+      "summary_raw": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "id": "65d4d3683269"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+      "published_at": "2026-12-30T09:43:15+00:00",
+      "summary_raw": "More than 1,000 small businesses have signed a letter to Democrats who will lead the next Congress to ask for relief from Trump administration tariffs.",
+      "id": "72bb41c92f46"
+    },
+    {
+      "source": "NPR National",
+      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+      "published_at": "2026-12-30T06:06:05+00:00",
+      "summary_raw": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
+      "id": "a042c42f8a51"
+    },
+    {
+      "source": "BBC World",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T16:27:31+00:00",
+      "summary_raw": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "id": "321eef6ce5c5"
+    },
+    {
+      "source": "Science Daily",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "published_at": "2026-12-30T12:56:44+00:00",
+      "summary_raw": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
+      "id": "21d20f83d783"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Are academics and athletics still compatible during the multimillion-dollar NIL era?",
+      "link": "https://www.wral.com/news/local/academics-athletics-compatible-multimillion-dollar-nil-era-jeremiah-smith-darian-mensah-december-2026/",
+      "published_at": "2026-12-29T23:21:20+00:00",
+      "summary_raw": "UNC's director of athletics wants the national college sports conversation to focus more on student-athletes' successes in the classroom, but massive NIL deals for star players threaten to overshadow his message.",
+      "id": "321b5bd67966"
+    },
+    {
+      "source": "Wired",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+      "id": "3f78f750a6d9"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "Colorado's lone GOP congressional win could offer insight for future campaigns",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
+      "published_at": "2026-12-30T09:42:00+00:00",
+      "summary_raw": "Colorado's delegation will have just one Republican member in the new Congress. Rep. Jeff Hurd's reelection win offers a potential road map for his party's future campaigns.",
+      "id": "a22fe53527f0"
+    },
+    {
+      "source": "NPR National",
+      "title": "Texas landowners push back against the Trump administration's border wall plans",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+      "published_at": "2026-12-29T21:46:38+00:00",
+      "summary_raw": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+      "id": "1a386955373e"
+    },
+    {
+      "source": "BBC World",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T16:12:12+00:00",
+      "summary_raw": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "id": "af09d2f5ce65"
+    },
+    {
+      "source": "Science Daily",
+      "title": "How low should your blood pressure go? Researchers make the case for going lower",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+      "published_at": "2026-12-30T11:38:12+00:00",
+      "summary_raw": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
+      "id": "f00be4f38e90"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "5 on your side: Misleading food labels",
+      "link": "https://www.wral.com/news/local/misleading-food-labels-december-2026/",
+      "published_at": "2026-12-29T22:39:10+00:00",
+      "summary_raw": "Food labels can be confusing, and distinguishing between “reduced sugar” and “no added sugar” may not be so straightforward.",
+      "id": "422d55e7bdf1"
     },
     {
       "source": "Wired",
@@ -28,27 +364,19 @@
     },
     {
       "source": "NPR National",
-      "title": "Texas Landowners push back against the Trump administration's border wall plans",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-      "published_at": "2026-12-29T21:46:38+00:00",
-      "summary_raw": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-      "id": "1a386955373e"
-    },
-    {
-      "source": "ESPN",
-      "title": "From a Google search at Tulane to a Heisman finalist at Miami: Darian Mensah's manifestations",
-      "link": "https://www.espn.com/college-football/story/_/id/50903673/darian-mensah-miami-hurricanes-cfp",
-      "published_at": "2026-12-30T01:07:29+00:00",
-      "summary_raw": "The quarterback's rise has brought Miami within two wins of another national title game appearance.",
-      "id": "f9796b41c239"
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+      "published_at": "2026-12-29T15:52:49+00:00",
+      "summary_raw": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+      "id": "13da62c4fdc2"
     },
     {
       "source": "BBC World",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T23:46:29+00:00",
-      "summary_raw": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "id": "a59c6db8f241"
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T15:35:16+00:00",
+      "summary_raw": "The latest attacks have drawn condemnation from countries around the world.",
+      "id": "06e588f1f6ad"
     },
     {
       "source": "Science Daily",
@@ -60,11 +388,11 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Are academics and athletics still compatible during the multimillion-dollar NIL era?",
-      "link": "https://www.wral.com/news/local/academics-athletics-compatible-multimillion-dollar-nil-era-jeremiah-smith-darian-mensah-december-2026/",
-      "published_at": "2026-12-29T23:21:20+00:00",
-      "summary_raw": "UNC's director of athletics wants the national college sports conversation to focus more on student-athletes' successes in the classroom, but massive NIL deals for star players threaten to overshadow his message.",
-      "id": "321b5bd67966"
+      "title": "Second suspect arrested in Nasheym Webb murder investigation",
+      "link": "https://www.wral.com/news/local/second-suspect-arrested-in-nasheym-webb-murder-investigation-december-2026/",
+      "published_at": "2026-12-29T21:57:48+00:00",
+      "summary_raw": "Raleigh police have made a second arrest in connection with the fatal shooting of 22-year-old Nasheym Quintay Webb.",
+      "id": "a821fdccb5f4"
     },
     {
       "source": "Wired",
@@ -84,27 +412,19 @@
     },
     {
       "source": "NPR National",
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-      "published_at": "2026-12-29T15:52:49+00:00",
-      "summary_raw": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-      "id": "13da62c4fdc2"
-    },
-    {
-      "source": "ESPN",
-      "title": "Notre Dame vs. time: How the Irish are dealing with the playoff layoff",
-      "link": "https://www.espn.com/college-football/story/_/id/50883569/notre-dame-playoff-layoff-iowa",
-      "published_at": "2026-12-30T01:07:29+00:00",
-      "summary_raw": "CFP quarterfinal teams that earned a bye are 1-7 in the 12-team era. Coaches who have dealt with the extended break offer advice.",
-      "id": "c3f57c2d2892"
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "summary_raw": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+      "id": "3e21430c2cc3"
     },
     {
       "source": "BBC World",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T21:34:32+00:00",
-      "summary_raw": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "id": "3b432b3d3925"
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T15:32:19+00:00",
+      "summary_raw": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "id": "e1c64cd42aaa"
     },
     {
       "source": "Science Daily",
@@ -116,11 +436,11 @@
     },
     {
       "source": "WRAL Local",
-      "title": "5 on your side: Misleading food labels",
-      "link": "https://www.wral.com/news/local/misleading-food-labels-december-2026/",
-      "published_at": "2026-12-29T22:39:10+00:00",
-      "summary_raw": "Food labels can be confusing, and distinguishing between “reduced sugar” and “no added sugar” may not be so straightforward.",
-      "id": "422d55e7bdf1"
+      "title": "Economists say Americans will feel small impact from U.S. strikes on Cuba",
+      "link": "https://www.wral.com/news/local/economists-say-americans-feel-small-impact-us-strikes-cuba-december-2026/",
+      "published_at": "2026-12-29T20:57:09+00:00",
+      "summary_raw": "Economists say Americans will feel a small economic impact as a result of military action against Cuba. However, changes could be felt if there's escalation.",
+      "id": "076252296b87"
     },
     {
       "source": "Wired",
@@ -140,27 +460,19 @@
     },
     {
       "source": "NPR National",
-      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary_raw": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-      "id": "3e21430c2cc3"
-    },
-    {
-      "source": "ESPN",
-      "title": "What's wrong with the Knicks? We answered seven questions on what could be next",
-      "link": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades",
-      "published_at": "2026-12-30T01:06:25+00:00",
-      "summary_raw": "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?",
-      "id": "a05a1ea99755"
+      "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+      "published_at": "2026-12-29T09:44:50+00:00",
+      "summary_raw": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
+      "id": "14cac0e4f742"
     },
     {
       "source": "BBC World",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T20:40:58+00:00",
-      "summary_raw": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "id": "ff11a6f29160"
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T13:02:34+00:00",
+      "summary_raw": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "id": "bfbf1d65c8e6"
     },
     {
       "source": "Science Daily",
@@ -172,11 +484,11 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Second suspect arrested in Nasheym Webb murder investigation",
-      "link": "https://www.wral.com/news/local/second-suspect-arrested-in-nasheym-webb-murder-investigation-december-2026/",
-      "published_at": "2026-12-29T21:57:48+00:00",
-      "summary_raw": "Raleigh police have made a second arrest in connection with the fatal shooting of 22-year-old Nasheym Quintay Webb.",
-      "id": "a821fdccb5f4"
+      "title": "Ready to take down your Christmas tree? Here's how to recycle it",
+      "link": "https://www.wral.com/news/local/ready-to-take-down-christmas-tree-how-to-recycle-december-2026/",
+      "published_at": "2026-12-29T20:43:04+00:00",
+      "summary_raw": "Raleigh began curbside Christmas tree collection Tuesday, turning discarded trees into compost and mulch used in local parks and gardens. Here's where to recycle your tree across central North Carolina and why it matters for the environment.",
+      "id": "3b4971d3fdf6"
     },
     {
       "source": "Wired",
@@ -187,36 +499,12 @@
       "id": "6ea68b921729"
     },
     {
-      "source": "NPR Politics",
-      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-      "published_at": "2026-12-29T11:20:54+00:00",
-      "summary_raw": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-      "id": "604172a0e09d"
-    },
-    {
-      "source": "NPR National",
-      "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-      "published_at": "2026-12-29T09:44:50+00:00",
-      "summary_raw": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
-      "id": "14cac0e4f742"
-    },
-    {
-      "source": "ESPN",
-      "title": "NHL Tonight: Your guide to all 11 games on Tuesday",
-      "link": "https://www.espn.com/nhl/story/_/id/50902066/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
-      "published_at": "2026-12-30T01:06:10+00:00",
-      "summary_raw": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "id": "1aadf4b2da6f"
-    },
-    {
       "source": "BBC World",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T19:26:38+00:00",
-      "summary_raw": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "id": "7b3ebf07c097"
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T12:51:21+00:00",
+      "summary_raw": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "id": "d511ebe05d1e"
     },
     {
       "source": "Science Daily",
@@ -227,52 +515,20 @@
       "id": "cc6381be69e7"
     },
     {
-      "source": "WRAL Local",
-      "title": "Economists say Americans will feel small impact from U.S. strikes on Cuba",
-      "link": "https://www.wral.com/news/local/economists-say-americans-feel-small-impact-us-strikes-cuba-december-2026/",
-      "published_at": "2026-12-29T20:57:09+00:00",
-      "summary_raw": "Economists say Americans will feel a small economic impact as a result of military action against Cuba. However, changes could be felt if there's escalation.",
-      "id": "076252296b87"
-    },
-    {
       "source": "Wired",
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "id": "9b2d0ae8a9c5"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary_raw": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-      "id": "3e21430c2cc3"
-    },
-    {
-      "source": "NPR National",
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
-      "published_at": "2026-12-29T06:16:19+00:00",
-      "summary_raw": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern California.",
-      "id": "748328dd1d1c"
-    },
-    {
-      "source": "ESPN",
-      "title": "Connelly’s CFP preview: Breaking down all four quarterfinals",
-      "link": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
-      "published_at": "2026-12-30T01:05:00+00:00",
-      "summary_raw": "Two huge underdogs, two Heisman finalists, a soggy Rose Bowl. There's a lot to see with the final eight teams.",
-      "id": "a19ff8cb4f1f"
+      "summary_raw": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "id": "521a1be99973"
     },
     {
       "source": "BBC World",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T17:54:00+00:00",
-      "summary_raw": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "id": "579dca8b8352"
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T12:01:59+00:00",
+      "summary_raw": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "id": "82c880c976be"
     },
     {
       "source": "Science Daily",
@@ -283,52 +539,20 @@
       "id": "c4bed470bba4"
     },
     {
-      "source": "WRAL Local",
-      "title": "Ready to take down your Christmas tree? Here's how to recycle it",
-      "link": "https://www.wral.com/news/local/ready-to-take-down-christmas-tree-how-to-recycle-december-2026/",
-      "published_at": "2026-12-29T20:43:04+00:00",
-      "summary_raw": "Raleigh began curbside Christmas tree collection Tuesday, turning discarded trees into compost and mulch used in local parks and gardens. Here's where to recycle your tree across central North Carolina and why it matters for the environment.",
-      "id": "3b4971d3fdf6"
-    },
-    {
       "source": "Wired",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "id": "521a1be99973"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary_raw": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "id": "cee4b7b1aebe"
-    },
-    {
-      "source": "NPR National",
-      "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
-      "published_at": "2026-12-28T22:18:05+00:00",
-      "summary_raw": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba.",
-      "id": "b29b885b793e"
-    },
-    {
-      "source": "ESPN",
-      "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
-      "link": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
-      "published_at": "2026-12-30T01:03:44+00:00",
-      "summary_raw": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors.",
-      "id": "d3fa0e56a206"
+      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "id": "9b2d0ae8a9c5"
     },
     {
       "source": "BBC World",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T17:48:33+00:00",
-      "summary_raw": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-      "id": "837ba798bc6e"
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:56:25+00:00",
+      "summary_raw": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "id": "4e2f42e1c2b7"
     },
     {
       "source": "Science Daily",
@@ -339,14 +563,6 @@
       "id": "2f36694fd876"
     },
     {
-      "source": "WRAL Local",
-      "title": "Raleigh's First Night replacing fireworks with laser light show",
-      "link": "https://www.wral.com/news/local/raleigh-first-night-replacing-fireworks-with-laser-light-show-december-2026/",
-      "published_at": "2026-12-29T20:18:10+00:00",
-      "summary_raw": "Due to construction, Raleigh's First Night New Year's Eve celebration will be using a laser light show instead of the traditional fireworks display.",
-      "id": "689c96159e2e"
-    },
-    {
       "source": "Wired",
       "title": "AT&T Review: Reliable Service, No Frills",
       "link": "https://www.wired.com/review/att-wireless/",
@@ -355,36 +571,12 @@
       "id": "8df5850752f8"
     },
     {
-      "source": "NPR Politics",
-      "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary_raw": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
-      "id": "29fbf45b9863"
-    },
-    {
-      "source": "NPR National",
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-      "published_at": "2026-12-28T19:34:09+00:00",
-      "summary_raw": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-      "id": "26575ccf6ac0"
-    },
-    {
-      "source": "ESPN",
-      "title": "The Warriors just went all-in for another title: Why they traded for AD and where they rank in the West",
-      "link": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-      "published_at": "2026-12-30T01:03:44+00:00",
-      "summary_raw": "Are the Warriors much improved? Our experts weigh in.",
-      "id": "fac9983f72ea"
-    },
-    {
       "source": "BBC World",
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T16:44:33+00:00",
-      "summary_raw": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-      "id": "5ab87a7e4c8a"
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:50:23+00:00",
+      "summary_raw": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+      "id": "72c372f1594d"
     },
     {
       "source": "Science Daily",
@@ -395,14 +587,6 @@
       "id": "56613ef1b62d"
     },
     {
-      "source": "WRAL Local",
-      "title": "Cuba travel restrictions: How travelers can protect their vacation plans and their wallets",
-      "link": "https://www.wral.com/news/local/cuba-travel-restrictions-how-travelers-can-protect-vacation-plans-wallets-december-2026/",
-      "published_at": "2026-12-29T19:49:36+00:00",
-      "summary_raw": "Ongoing travel restrictions involving Cuba are creating uncertainty for travelers, with concerns that disruptions could extend beyond the island and impact other popular Caribbean destinations.",
-      "id": "acabd9e43e36"
-    },
-    {
       "source": "Wired",
       "title": "The Worst Hacks of 2026",
       "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -411,36 +595,12 @@
       "id": "75d915a9add4"
     },
     {
-      "source": "NPR Politics",
-      "title": "4 million Americans lack a vote in Congress. Their delegates want change",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
-      "published_at": "2026-12-29T09:43:07+00:00",
-      "summary_raw": "There are four million Americans who lack voting representation in Congress. They live in Washington, D.C. and the overseas territories – and their combined population exceeds that of 20 states.",
-      "id": "c4a1e10f761a"
-    },
-    {
-      "source": "NPR National",
-      "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "summary_raw": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-      "id": "82077e1f1843"
-    },
-    {
-      "source": "ESPN",
-      "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
-      "link": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-      "published_at": "2026-12-30T00:40:40+00:00",
-      "summary_raw": "The Warriors have acquired Anthony Davis in a blockbuster deal that sends Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
-      "id": "9281f38fa3f3"
-    },
-    {
       "source": "BBC World",
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T15:02:48+00:00",
-      "summary_raw": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-      "id": "fbf982731b98"
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:43:44+00:00",
+      "summary_raw": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "id": "7b3ebf07c097"
     },
     {
       "source": "Science Daily",
@@ -451,14 +611,6 @@
       "id": "46487da0d21b"
     },
     {
-      "source": "WRAL Local",
-      "title": "Op-ed: UNC AD says don't underestimate the ‘student’ part of ‘student-athlete’",
-      "link": "https://www.wral.com/news/local/op-ed-steve-newmark-unc-athletics-director-academics-nil-protect-college-sports-december-2026/",
-      "published_at": "2026-12-29T19:00:00+00:00",
-      "summary_raw": "UNC Athletics director Steve Newmark writes that it's important to remember there remains an emphasis on balancing academics and athletics in college sports during the NIL era.",
-      "id": "bb993a6bb83f"
-    },
-    {
       "source": "Wired",
       "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
       "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
@@ -467,36 +619,12 @@
       "id": "1cfe9e38bc26"
     },
     {
-      "source": "NPR Politics",
-      "title": "Meet the first Hmong American elected to statewide office in the U.S.",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
-      "published_at": "2026-12-29T00:45:06+00:00",
-      "summary_raw": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
-      "id": "3a359fbc55ed"
-    },
-    {
-      "source": "NPR National",
-      "title": "As many set their New Year's resolution, why Jan. 1 is such a catalyst for change",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6085435/as-many-set-their-new-years-resolution-why-jan-1-is-such-a-catalyst-for-change",
-      "published_at": "2026-12-28T09:49:28+00:00",
-      "summary_raw": "NPR's Leila Fadel speaks with Katy Milkman, a behavioral scientist at University of Pennsylvania's Wharton School of Business, about the fresh-start effect.",
-      "id": "474bd3935a86"
-    },
-    {
-      "source": "ESPN",
-      "title": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
-      "link": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-      "published_at": "2026-12-30T00:40:40+00:00",
-      "summary_raw": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to allegedly rigged poker games, according to a federal sentencing memo.",
-      "id": "0154cb85fa85"
-    },
-    {
       "source": "BBC World",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T14:27:41+00:00",
-      "summary_raw": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "id": "c1e66b766a97"
+      "title": "Resident investigated after eight killed in German building collapse",
+      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:30:30+00:00",
+      "summary_raw": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+      "id": "93f75efd4cc6"
     },
     {
       "source": "Science Daily",
@@ -507,140 +635,12 @@
       "id": "2058b7031920"
     },
     {
-      "source": "WRAL Local",
-      "title": "Lenoir County Commissioners to discuss potential $2M grant for Airbus expansion",
-      "link": "https://www.wral.com/news/local/lenoir-county-commissioners-discuss-potential-2-million-grant-airbus-december-2026/",
-      "published_at": "2026-12-29T17:09:39+00:00",
-      "summary_raw": "Lenoir County Commissioners will meet on Jan. 4 to discuss an investment opportunity for a Kinston airplane manufacturing facility.",
-      "id": "124f74441719"
-    },
-    {
       "source": "Wired",
       "title": "Everything We Know About the US Attack on Cuba",
       "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
       "published_at": "2026-12-28T16:53:15+00:00",
       "summary_raw": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
       "id": "99810024e22a"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Cubans in Florida rejoice, see glimmer of hope in U.S. strike",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-      "published_at": "2026-12-28T23:12:47+00:00",
-      "summary_raw": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
-      "id": "d0cc51a5ca65"
-    },
-    {
-      "source": "NPR National",
-      "title": "How the national culture is being shaped by hip-hop podcasters",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
-      "published_at": "2026-12-27T22:01:19+00:00",
-      "summary_raw": "Hip hop podcasting is becoming a digital version of the old school barbershop, just as unfiltered and raw. NPR's Rodney Carmichael talks about how the nation's culture is being shaped by these storytellers.",
-      "id": "0d71bc5cb06d"
-    },
-    {
-      "source": "ESPN",
-      "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
-      "link": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
-      "published_at": "2026-12-30T00:40:40+00:00",
-      "summary_raw": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-      "id": "ae9fc5a89713"
-    },
-    {
-      "source": "BBC World",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T13:52:30+00:00",
-      "summary_raw": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "id": "3da7d0dfdb90"
-    },
-    {
-      "source": "Science Daily",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "published_at": "2026-12-29T06:13:07+00:00",
-      "summary_raw": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
-      "id": "8d18d00aac7f"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Man dead, woman charged after crash in Coastal Credit Union parking lot near North Hills",
-      "link": "https://www.wral.com/news/local/deadly-crash-raleigh-coastal-credit-union-near-north-hills-december-2026/",
-      "published_at": "2026-12-29T16:44:12+00:00",
-      "summary_raw": "Police said Margaret Farrell was charged with misdemeanor death by motor vehicle after going over an embankment in a Hyundai Santa Fe and landing on top of a Lexus RX330.",
-      "id": "e0cbe372fef2"
-    },
-    {
-      "source": "Wired",
-      "title": "The 6 Best Laptops for Battery Life",
-      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "summary_raw": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
-      "id": "5683597f7604"
-    },
-    {
-      "source": "ESPN",
-      "title": "USC to fight transfer of DE Wafle amid contract dispute, source says",
-      "link": "https://www.espn.com/college-football/story/_/id/50912914/source-usc-attempt-uphold-contract-de-wafle",
-      "published_at": "2026-12-30T00:40:40+00:00",
-      "summary_raw": "One day after representatives of USC freshman defensive end Luke Wafle informed the school of his intention to transfer, the school appears set to uphold the two-year contract Wafle is under.",
-      "id": "68bae85d8a48"
-    },
-    {
-      "source": "BBC World",
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T13:34:52+00:00",
-      "summary_raw": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "id": "5bac05d1a847"
-    },
-    {
-      "source": "Science Daily",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-      "published_at": "2026-12-28T17:07:57+00:00",
-      "summary_raw": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-      "id": "2b09a374e3b4"
-    },
-    {
-      "source": "Wired",
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "summary_raw": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "id": "9f1ed0d270ab"
-    },
-    {
-      "source": "ESPN",
-      "title": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
-      "link": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
-      "published_at": "2026-12-30T00:40:40+00:00",
-      "summary_raw": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
-      "id": "8b7205d0b84e"
-    },
-    {
-      "source": "BBC World",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:22:35+00:00",
-      "summary_raw": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "id": "bb20d4e88003"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "published_at": "2026-12-28T16:53:48+00:00",
-      "summary_raw": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
-      "id": "610a3842738a"
-    },
-    {
-      "source": "Wired",
-      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
-      "link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
-      "published_at": "2026-12-28T11:30:00+00:00",
-      "summary_raw": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
-      "id": "a76fc4165afb"
     }
   ]
 }

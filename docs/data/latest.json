@@ -1,22 +1,86 @@
 {
   "mode": "raw",
-  "generated_at": "2026-12-31T00:53:26.987090+00:00",
+  "generated_at": "2026-12-31T18:33:49.020417+00:00",
   "items": [
     {
       "source": "WRAL Local",
-      "title": "Ojeda calls for War Powers vote after U.S. strikes on Cuba",
-      "link": "https://www.wral.com/news/local/cuba-richard-ojeda-war-powers-resolution-durham-raleigh-protests/",
-      "published_at": "2026-12-30T23:32:36+00:00",
-      "summary_raw": "Incoming U.S. Rep.-elect Richard Ojeda, D-N.C., on Wednesday called for a War Powers Resolution vote \"on Day 1\" when Democrats take control of Congress next week after U.S. strikes on Cuba.",
-      "id": "25f72def9de9"
+      "title": "Plane lands safely at RDU after smoke and haze in cockpit",
+      "link": "https://www.wral.com/news/local/rdu-plane-emergency-landing-breeze-flight-tallahassee-december-2026/",
+      "published_at": "2026-12-31T15:41:41+00:00",
+      "summary_raw": "The pilot reported smoke in the cockpit of a Breeze flight from Tallahassee as it was preparing to land as scheduled at RDU. The airport said the plane landed safely, and flights are arriving and leaving the airfield normally.",
+      "id": "17cab64b0e5e"
+    },
+    {
+      "source": "WRAL Weather",
+      "title": "Severe drought mostly eliminated in NC; moderate drought drops to 7%",
+      "link": "https://www.wral.com/weather/severe-drought-eliminated-north-carolina-december-2026/",
+      "published_at": "2026-12-31T14:57:54+00:00",
+      "summary_raw": "Central North Carolina is no longer in a severe drought, according to the latest drought monitor.",
+      "id": "e9471fc96eda"
     },
     {
       "source": "Wired",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "published_at": "2026-12-30T11:30:00+00:00",
-      "summary_raw": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "id": "c0b2a024b3fe"
+      "title": "6 App Settings I Changed for a Better New Year",
+      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "summary_raw": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "id": "65c02e1b5565"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "published_at": "2026-12-31T17:31:03+00:00",
+      "summary_raw": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "id": "35fdb2702e99"
+    },
+    {
+      "source": "NPR National",
+      "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
+      "published_at": "2026-12-31T09:47:26+00:00",
+      "summary_raw": "The Ocmulgee Mounds in central Georgia is the state's first National Park.",
+      "id": "2a11d89fa06f"
+    },
+    {
+      "source": "BBC World",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T17:53:40+00:00",
+      "summary_raw": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "id": "2e42df31e61f"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "published_at": "2026-12-31T17:11:49+00:00",
+      "summary_raw": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women.",
+      "id": "e59a9fabb748"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Cary officer crashes after chasing stolen vehicle into Durham",
+      "link": "https://www.wral.com/news/local/cary-police-stolen-vehicle-chase-ends-crash-december-2026/",
+      "published_at": "2026-12-31T12:15:24+00:00",
+      "summary_raw": "Cary police said an officer crashed after ending a chase with a vehicle that was reported stolen. The officer was not hurt, and the vehicle was later found abandoned in Durham.",
+      "id": "ae588d5e2d1c"
+    },
+    {
+      "source": "WRAL Weather",
+      "title": "2026 in space: A return to the Moon, a new space telescope and a year of skywatching",
+      "link": "https://www.wral.com/weather/2026-in-space-dec-2026/",
+      "published_at": "2026-12-31T04:27:35+00:00",
+      "summary_raw": "Here's a look back at 2026 in space.",
+      "id": "0871c2ddf18d"
+    },
+    {
+      "source": "Wired",
+      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+      "published_at": "2026-12-31T11:30:00+00:00",
+      "summary_raw": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+      "id": "5fc5826bc408"
     },
     {
       "source": "NPR Politics",
@@ -35,44 +99,84 @@
       "id": "2bc0c5a45cfd"
     },
     {
-      "source": "ESPN",
-      "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
-      "link": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
-      "id": "93f4bea98233"
-    },
-    {
       "source": "BBC World",
-      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T00:51:48+00:00",
-      "summary_raw": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
-      "id": "dec6dac579ac"
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T17:09:13+00:00",
+      "summary_raw": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "id": "38f77ec5d416"
     },
     {
       "source": "Science Daily",
-      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-      "published_at": "2026-12-30T16:10:10+00:00",
-      "summary_raw": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.",
-      "id": "8cc3d0c2edb7"
+      "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+      "published_at": "2026-12-31T14:14:30+00:00",
+      "summary_raw": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
+      "id": "afd61bf6be4e"
     },
     {
       "source": "WRAL Local",
-      "title": "NC trooper chases are on the rise. Why more of them break the rules",
-      "link": "https://www.wral.com/news/local/chase-pursuit-state-highway-patrol-analysis-report-december-2026/",
-      "published_at": "2026-12-30T23:05:32+00:00",
-      "summary_raw": "In the wake of five law enforcement pursuits in the Triangle this month, North Carolina State Highway Patrol data shows that nearly one in 10 of its chases in 2025 violated agency policy.",
-      "id": "35bacd70caed"
+      "title": "Man shot while leaving Sheetz gas station in Durham",
+      "link": "https://www.wral.com/news/local/police-investigate-shooting-durham-sheetz-nc-751-december-2026/",
+      "published_at": "2026-12-31T09:21:04+00:00",
+      "summary_raw": "A man was shot early Thursday while leaving a Sheetz gas station in Durham, according to police.",
+      "id": "1ff944646e2c"
     },
     {
       "source": "Wired",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "published_at": "2026-12-30T11:30:00+00:00",
-      "summary_raw": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "id": "2fee787d83db"
+      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+      "link": "https://www.wired.com/story/best-air-purifiers/",
+      "published_at": "2026-12-31T11:30:00+00:00",
+      "summary_raw": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+      "id": "28bac9472871"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "With few federal or state rules on kratom, counties make their own",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+      "published_at": "2026-12-30T22:16:49+00:00",
+      "summary_raw": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+      "id": "2128ad3113e1"
+    },
+    {
+      "source": "NPR National",
+      "title": "There's more rain and snow for California as major winter storm peaks",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "published_at": "2026-12-30T19:57:31+00:00",
+      "summary_raw": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+      "id": "9010dae079dc"
+    },
+    {
+      "source": "BBC World",
+      "title": "Why has the US banned Chinese cars?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T15:16:36+00:00",
+      "summary_raw": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "id": "448d6dd625ee"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "published_at": "2026-12-31T10:27:35+00:00",
+      "summary_raw": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+      "id": "17b1e1f185cd"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Dozens march in downtown Raleigh to protest strikes on Cuba",
+      "link": "https://www.wral.com/news/local/dozens-march-in-downtown-raleigh-protest-strikes-cuba-december-2026/",
+      "published_at": "2026-12-31T02:56:23+00:00",
+      "summary_raw": "Dozens of people marched through the streets of downtown Raleigh Wednesday night to protest U.S. airstrikes on Cuba earlier this week.",
+      "id": "5d914e4f9b0b"
+    },
+    {
+      "source": "Wired",
+      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+      "link": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+      "published_at": "2026-12-31T11:15:00+00:00",
+      "summary_raw": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+      "id": "804a27b34a73"
     },
     {
       "source": "NPR Politics",
@@ -84,51 +188,43 @@
     },
     {
       "source": "NPR National",
-      "title": "California will ring in the New Year with heavy rain and snow",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-      "published_at": "2026-12-30T19:57:31+00:00",
-      "summary_raw": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-      "id": "9010dae079dc"
-    },
-    {
-      "source": "ESPN",
-      "title": "Lightning suspend Kucherov without pay until 'suitable trade' can be made",
-      "link": "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "The Lightning suspended MVP Nikita Kucherov without pay on Wednesday \"until a suitable trade can be arranged\" for the disgruntled winger, the team announced.",
-      "id": "16de6f1f1d27"
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "published_at": "2026-12-30T17:31:40+00:00",
+      "summary_raw": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "id": "2d415d5c40a6"
     },
     {
       "source": "BBC World",
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T23:17:53+00:00",
-      "summary_raw": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "id": "4d641677c6e0"
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T14:55:56+00:00",
+      "summary_raw": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "id": "8cbb86869de5"
     },
     {
       "source": "Science Daily",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "published_at": "2026-12-30T15:49:22+00:00",
-      "summary_raw": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "id": "ca3ad27f1995"
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "published_at": "2026-12-31T09:07:41+00:00",
+      "summary_raw": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+      "id": "695000c0a345"
     },
     {
       "source": "WRAL Local",
-      "title": "UNC guard gets an unforgettable Christmas gift from Tar Heels",
-      "link": "https://www.wral.com/news/local/north-carolina-evan-smith-scholarship-tar-heels-december-2026/",
-      "published_at": "2026-12-30T23:00:36+00:00",
-      "summary_raw": "North Carolina coach Michael Malone surprised senior guard Evan Smith with a full scholarship.",
-      "id": "31789ff4a8a0"
+      "title": "Wake County Sheriff's Office preparing for New Year's Eve festivities",
+      "link": "https://www.wral.com/news/local/wake-county-sheriffs-office-prepares-new-years-eve-celebrations-december-2026/",
+      "published_at": "2026-12-31T02:49:24+00:00",
+      "summary_raw": "Before New Year's Eve celebrations begin, the Wake County Sheriff's Office is preparing to keep an eye on roads and festivities.",
+      "id": "723fefc11ab2"
     },
     {
       "source": "Wired",
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "summary_raw": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "id": "4541ee58b707"
+      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+      "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "summary_raw": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+      "id": "c70c03c2c956"
     },
     {
       "source": "NPR Politics",
@@ -140,51 +236,43 @@
     },
     {
       "source": "NPR National",
-      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "published_at": "2026-12-30T17:31:40+00:00",
-      "summary_raw": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "id": "2d415d5c40a6"
-    },
-    {
-      "source": "ESPN",
-      "title": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
-      "link": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
-      "id": "64875a5a2227"
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "published_at": "2026-12-30T17:16:54+00:00",
+      "summary_raw": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+      "id": "7734c5bb84f8"
     },
     {
       "source": "BBC World",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T21:03:27+00:00",
-      "summary_raw": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "id": "8cbb86869de5"
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T14:48:18+00:00",
+      "summary_raw": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "id": "dec6dac579ac"
     },
     {
       "source": "Science Daily",
-      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-      "published_at": "2026-12-30T15:20:12+00:00",
-      "summary_raw": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
-      "id": "8cbeb30fe2b4"
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "published_at": "2026-12-31T04:05:50+00:00",
+      "summary_raw": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+      "id": "96b73c2568f6"
     },
     {
       "source": "WRAL Local",
-      "title": "Nearly 1K emergency room visits for children ingesting cannabis reported in 2026",
-      "link": "https://www.wral.com/news/local/emergency-room-visits-increase-children-ingesting-cannabis-2026/",
-      "published_at": "2026-12-30T22:55:17+00:00",
-      "summary_raw": "New data from the North Carolina Department of Health and Human Services suggests at least 967 emergency room visits were reported for children under the age of 18 who ingested cannabis.",
-      "id": "ffd8cb8a448e"
+      "title": "Clinton police searching for 16-year-old wanted in deadly vape shop shooting",
+      "link": "https://www.wral.com/news/local/clinton-police-searching-16-year-old-wanted-vape-shop-shooting-december-2026/",
+      "published_at": "2026-12-31T01:08:55+00:00",
+      "summary_raw": "Clinton police officers on Wednesday said they are searching for a 16-year-old involved in a deadly shooting over the weekend at a vape shop.",
+      "id": "24d77a02d8bd"
     },
     {
       "source": "Wired",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "id": "6fb28bf6295b"
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "summary_raw": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "id": "0546880783cf"
     },
     {
       "source": "NPR Politics",
@@ -196,27 +284,115 @@
     },
     {
       "source": "NPR National",
-      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-      "published_at": "2026-12-30T17:16:54+00:00",
-      "summary_raw": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-      "id": "7734c5bb84f8"
-    },
-    {
-      "source": "ESPN",
-      "title": "Ertz: Disappointed not to set Eagles record at home, but me, Sirianni all good",
-      "link": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "Tight end Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
-      "id": "103ec1b34263"
+      "title": "How the social safety net has shrunk under Trump",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+      "id": "35a09c6d6aad"
     },
     {
       "source": "BBC World",
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T19:59:03+00:00",
-      "summary_raw": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "id": "6e1d1f1dddfd"
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T12:33:17+00:00",
+      "summary_raw": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "id": "0057290ba305"
+    },
+    {
+      "source": "Science Daily",
+      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+      "published_at": "2026-12-30T16:10:10+00:00",
+      "summary_raw": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.",
+      "id": "8cc3d0c2edb7"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Ojeda calls for War Powers vote after U.S. strikes on Cuba",
+      "link": "https://www.wral.com/news/local/cuba-richard-ojeda-war-powers-resolution-durham-raleigh-protests/",
+      "published_at": "2026-12-30T23:32:36+00:00",
+      "summary_raw": "Incoming U.S. Rep.-elect Richard Ojeda, D-N.C., on Wednesday called for a War Powers Resolution vote \"on Day 1\" when Democrats take control of Congress next week after U.S. strikes on Cuba.",
+      "id": "25f72def9de9"
+    },
+    {
+      "source": "Wired",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "summary_raw": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "id": "fb3c3ad72b26"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "How the social safety net has shrunk under Trump",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+      "id": "35a09c6d6aad"
+    },
+    {
+      "source": "NPR National",
+      "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "D.C. officials sued to try to stop the unusual special meeting, which the commission says could last until Sunday morning. That's the day Democrats take over Congress and gain seats on the commission.",
+      "id": "b56cdca60287"
+    },
+    {
+      "source": "BBC World",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:08:35+00:00",
+      "summary_raw": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "id": "d9fb318c6922"
+    },
+    {
+      "source": "Science Daily",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "published_at": "2026-12-30T15:49:22+00:00",
+      "summary_raw": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "id": "ca3ad27f1995"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "NC trooper chases are on the rise. Why more of them break the rules",
+      "link": "https://www.wral.com/news/local/chase-pursuit-state-highway-patrol-analysis-report-december-2026/",
+      "published_at": "2026-12-30T23:05:32+00:00",
+      "summary_raw": "In the wake of five law enforcement pursuits in the Triangle this month, North Carolina State Highway Patrol data shows that nearly one in 10 of its chases in 2025 violated agency policy.",
+      "id": "35bacd70caed"
+    },
+    {
+      "source": "Wired",
+      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+      "link": "https://www.wired.com/gallery/best-travel-cameras/",
+      "published_at": "2026-12-31T10:15:00+00:00",
+      "summary_raw": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "id": "d5347710190c"
+    },
+    {
+      "source": "NPR Politics",
+      "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_raw": "D.C. officials sued to try to stop the unusual special meeting, which the commission says could last until Sunday morning. That's the day Democrats take over Congress and gain seats on the commission.",
+      "id": "b56cdca60287"
+    },
+    {
+      "source": "NPR National",
+      "title": "How to set achievable New Years' resolutions",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6085437/how-to-set-achievable-new-years-resolutions",
+      "published_at": "2026-12-30T09:42:55+00:00",
+      "summary_raw": "NPR's A Martinez speaks with Monique Major, an expert in personality psychology at Howard University, about creating successful New Years' resolutions.",
+      "id": "477c59cf195e"
+    },
+    {
+      "source": "BBC World",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:52:37+00:00",
+      "summary_raw": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "id": "a87d51edbb7b"
     },
     {
       "source": "Science Daily",
@@ -228,131 +404,19 @@
     },
     {
       "source": "WRAL Local",
-      "title": "Two key Panthers to play against Seattle after months on IR",
-      "link": "https://www.wral.com/news/local/ekwonu-horn-panthers-playing-seattle-months-on-ir-december-2026/",
-      "published_at": "2026-12-30T22:13:59+00:00",
-      "summary_raw": "During his Wednesday media availability, head coach Dave Canales said left tackle Ikem 'Ickey' Ekwonu will start at left guard Sunday when the Panthers take on the Seattle Seahawks at Bank of America Stadium in Charlotte.",
-      "id": "8030e5427983"
+      "title": "UNC guard gets an unforgettable Christmas gift from Tar Heels",
+      "link": "https://www.wral.com/news/local/north-carolina-evan-smith-scholarship-tar-heels-december-2026/",
+      "published_at": "2026-12-30T23:00:36+00:00",
+      "summary_raw": "North Carolina coach Michael Malone surprised senior guard Evan Smith with a full scholarship.",
+      "id": "31789ff4a8a0"
     },
     {
       "source": "Wired",
-      "title": "The Year That MAHA Crashed and Burned",
-      "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "summary_raw": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "id": "0ebe04595a1a"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "How the social safety net has shrunk under Trump",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-      "id": "35a09c6d6aad"
-    },
-    {
-      "source": "NPR National",
-      "title": "How the social safety net has shrunk under Trump",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "summary_raw": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-      "id": "35a09c6d6aad"
-    },
-    {
-      "source": "ESPN",
-      "title": "FBS receiving yards leader Legree plans to transfer after re-upping with Beavers",
-      "link": "https://www.espn.com/college-football/story/_/id/50921723/oregon-state-wr-jesse-legree-plans-enter-transfer-portal",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "Oregon State's Jesse Legree, who led FBS with 1,573 receiving yards and had 90 catches for 17 TDs, said he plans to enter the NCAA transfer portal.",
-      "id": "2bee52f6b4e9"
-    },
-    {
-      "source": "BBC World",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T19:17:46+00:00",
-      "summary_raw": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "id": "c34ae1d249f3"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "published_at": "2026-12-30T13:40:21+00:00",
-      "summary_raw": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-      "id": "a82d9704fae2"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "\"If you don't need it, leave it at home:\" Survivor of celebratory gunfire urges safe New Year",
-      "link": "https://www.wral.com/news/local/celebratory-gunfire-survivor-urges-safe-new-year-december-2026/",
-      "published_at": "2026-12-30T22:13:29+00:00",
-      "summary_raw": "Information about \"If you don't need it, leave it at home:\" Survivor of celebratory gunfire urges safe New Year",
-      "id": "e39b06e2a52f"
-    },
-    {
-      "source": "Wired",
-      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-      "published_at": "2026-12-30T10:30:00+00:00",
-      "summary_raw": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-      "id": "65d4d3683269"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "summary_raw": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
-      "id": "b56cdca60287"
-    },
-    {
-      "source": "NPR National",
-      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "summary_raw": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
-      "id": "b56cdca60287"
-    },
-    {
-      "source": "ESPN",
-      "title": "Harbaugh addresses Rodgers chatter, says Giants open to any QB available",
-      "link": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "The Giants are considering all options in their pursuit to add another QB, with Aaron Rodgers among them, sources told ESPN and NFL Network.",
-      "id": "057ba9d0c6e2"
-    },
-    {
-      "source": "BBC World",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T18:49:24+00:00",
-      "summary_raw": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "id": "0c4f0fd858ad"
-    },
-    {
-      "source": "Science Daily",
-      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-      "published_at": "2026-12-30T12:56:44+00:00",
-      "summary_raw": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
-      "id": "21d20f83d783"
-    },
-    {
-      "source": "WRAL Local",
-      "title": "Wake County animal shelter overcrowded ahead of New Year's, director calls for more adoptions",
-      "link": "https://www.wral.com/news/local/wake-county-animal-shelter-overcrowded-director-calls-for-adoptions-december-2026/",
-      "published_at": "2026-12-30T21:29:37+00:00",
-      "summary_raw": "The Wake County Animal Center hasn't euthanized animals to free up space since 2015. Shelter leadership says housing restrictions, financial hardships and holiday closures are making that record increasingly difficult to maintain.",
-      "id": "31dcbcd684bb"
-    },
-    {
-      "source": "Wired",
-      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-      "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "summary_raw": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-      "id": "3f78f750a6d9"
+      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+      "link": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+      "published_at": "2026-12-31T10:01:00+00:00",
+      "summary_raw": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+      "id": "57a2436c488e"
     },
     {
       "source": "NPR Politics",
@@ -364,51 +428,43 @@
     },
     {
       "source": "NPR National",
-      "title": "How to set achievable New Years' resolutions",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6085437/how-to-set-achievable-new-years-resolutions",
-      "published_at": "2026-12-30T09:42:55+00:00",
-      "summary_raw": "NPR's A Martinez speaks with Monique Major, an expert in personality psychology at Howard University, about creating successful New Years' resolutions.",
-      "id": "477c59cf195e"
-    },
-    {
-      "source": "ESPN",
-      "title": "Lions RB Gibbs (hip) on track to face Bears with NFC North title on line",
-      "link": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
-      "id": "622fecf9a58f"
+      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+      "published_at": "2026-12-30T06:06:05+00:00",
+      "summary_raw": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
+      "id": "a042c42f8a51"
     },
     {
       "source": "BBC World",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T18:02:06+00:00",
-      "summary_raw": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "id": "ffec7bf106d4"
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:26:02+00:00",
+      "summary_raw": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "id": "4e2f42e1c2b7"
     },
     {
       "source": "Science Daily",
-      "title": "How low should your blood pressure go? Researchers make the case for going lower",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
-      "published_at": "2026-12-30T11:38:12+00:00",
-      "summary_raw": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
-      "id": "f00be4f38e90"
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "published_at": "2026-12-30T13:40:21+00:00",
+      "summary_raw": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+      "id": "a82d9704fae2"
     },
     {
       "source": "WRAL Local",
-      "title": "Woman accused of shooting lawyers outside Raleigh courthouse able to stand trial, court finds",
-      "link": "https://www.wral.com/news/local/woman-shooting-lawyers-outside-raleigh-courthouse-to-stand-trial-december-2026/",
-      "published_at": "2026-12-30T21:11:32+00:00",
-      "summary_raw": "According to a letter from a forensic psychologist that was filed on Tuesday, Gwendolyn White will be able to proceed to trial after doctors performed a psychological evaluation.",
-      "id": "37f3cd9915fc"
+      "title": "Nearly 1K emergency room visits for children ingesting cannabis reported in 2026",
+      "link": "https://www.wral.com/news/local/emergency-room-visits-increase-children-ingesting-cannabis-2026/",
+      "published_at": "2026-12-30T22:55:17+00:00",
+      "summary_raw": "New data from the North Carolina Department of Health and Human Services suggests at least 967 emergency room visits were reported for children under the age of 18 who ingested cannabis.",
+      "id": "ffd8cb8a448e"
     },
     {
       "source": "Wired",
-      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
-      "published_at": "2026-12-29T12:00:00+00:00",
-      "summary_raw": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
-      "id": "90c58ee2c184"
+      "title": "The QR Code Backlash Is Back",
+      "link": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+      "published_at": "2026-12-31T10:00:00+00:00",
+      "summary_raw": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+      "id": "720b04d9e78d"
     },
     {
       "source": "NPR Politics",
@@ -420,27 +476,75 @@
     },
     {
       "source": "NPR National",
-      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-      "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-      "published_at": "2026-12-30T06:06:05+00:00",
-      "summary_raw": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
-      "id": "a042c42f8a51"
-    },
-    {
-      "source": "ESPN",
-      "title": "Pochettino: Man United still need signings despite easing relegation fears",
-      "link": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
-      "id": "d5bac3fdf784"
+      "title": "Texas landowners push back against the Trump administration's border wall plans",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+      "published_at": "2026-12-29T21:46:38+00:00",
+      "summary_raw": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+      "id": "1a386955373e"
     },
     {
       "source": "BBC World",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T17:50:01+00:00",
-      "summary_raw": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "id": "e637ca0b5cab"
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:11:44+00:00",
+      "summary_raw": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "id": "55293ef47e56"
+    },
+    {
+      "source": "Science Daily",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "published_at": "2026-12-30T12:56:44+00:00",
+      "summary_raw": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
+      "id": "21d20f83d783"
+    },
+    {
+      "source": "WRAL Local",
+      "title": "Two key Panthers to play against Seattle after months on IR",
+      "link": "https://www.wral.com/news/local/ekwonu-horn-panthers-playing-seattle-months-on-ir-december-2026/",
+      "published_at": "2026-12-30T22:13:59+00:00",
+      "summary_raw": "During his Wednesday media availability, head coach Dave Canales said left tackle Ikem 'Ickey' Ekwonu will start at left guard Sunday when the Panthers take on the Seattle Seahawks at Bank of America Stadium in Charlotte.",
+      "id": "8030e5427983"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "summary_raw": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "id": "c0b2a024b3fe"
+    },
+    {
+      "source": "BBC World",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T08:35:33+00:00",
+      "summary_raw": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "id": "55e5ca7a8158"
+    },
+    {
+      "source": "Science Daily",
+      "title": "How low should your blood pressure go? Researchers make the case for going lower",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+      "published_at": "2026-12-30T11:38:12+00:00",
+      "summary_raw": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
+      "id": "f00be4f38e90"
+    },
+    {
+      "source": "Wired",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "summary_raw": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "id": "2fee787d83db"
+    },
+    {
+      "source": "BBC World",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T07:20:23+00:00",
+      "summary_raw": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "id": "fddd38598f26"
     },
     {
       "source": "Science Daily",
@@ -451,52 +555,20 @@
       "id": "31d102868141"
     },
     {
-      "source": "WRAL Local",
-      "title": "Woman arrested after Wednesday morning shooting injures man in Durham",
-      "link": "https://www.wral.com/news/local/durham-police-response-holloway-street-december-2026/",
-      "published_at": "2026-12-30T16:56:47+00:00",
-      "summary_raw": "Durham police arrested a 27-year-old woman in connection with a Wednesday morning shooting on North Guthrie Avenue that left a man with non-life-threatening injuries.",
-      "id": "5faecb90f006"
-    },
-    {
       "source": "Wired",
-      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
-      "published_at": "2026-12-29T12:00:00+00:00",
-      "summary_raw": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-      "id": "c66d38bb007b"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
-      "published_at": "2026-12-29T22:10:55+00:00",
-      "summary_raw": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
-      "id": "5e4475b35ad9"
-    },
-    {
-      "source": "NPR National",
-      "title": "Texas landowners push back against the Trump administration's border wall plans",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-      "published_at": "2026-12-29T21:46:38+00:00",
-      "summary_raw": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-      "id": "1a386955373e"
-    },
-    {
-      "source": "ESPN",
-      "title": "🍼 Ronda Rousey announces she's pregnant with her third child",
-      "link": "https://www.espn.com/mma/story/_/id/50920787/ronda-rousey-travis-browne-pregnancy-son",
-      "published_at": "2026-12-31T00:47:37+00:00",
-      "summary_raw": "Rousey and her husband, Travis Browne, already have two daughters together.",
-      "id": "666031db6a28"
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "id": "4541ee58b707"
     },
     {
       "source": "BBC World",
-      "title": "Car leaves path of destruction in Colorado craft store crash",
-      "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T17:22:24+00:00",
-      "summary_raw": "Local police released footage showing the vehicle inside the damaged store.",
-      "id": "469ee3fcc0e5"
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T06:48:52+00:00",
+      "summary_raw": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "id": "e97b4ae7b3e9"
     },
     {
       "source": "Science Daily",
@@ -507,52 +579,20 @@
       "id": "79f53fa444ad"
     },
     {
-      "source": "WRAL Local",
-      "title": "Triangle doctors concerned over rising number of flu and COVID hospitalizations",
-      "link": "https://www.wral.com/news/local/rising-number-respiratory-illness-december-2026/",
-      "published_at": "2026-12-30T10:56:21+00:00",
-      "summary_raw": "There have been 92 flu-related deaths recorded so far, including 72 people over the age of 65 and one child death reported on Dec. 16. These numbers are expected to continue to rise as the season continues.",
-      "id": "92bb7b93f545"
-    },
-    {
       "source": "Wired",
-      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
-      "published_at": "2026-12-29T11:30:00+00:00",
-      "summary_raw": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
-      "id": "c568f622f1da"
-    },
-    {
-      "source": "NPR Politics",
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-      "published_at": "2026-12-29T15:52:49+00:00",
-      "summary_raw": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-      "id": "13da62c4fdc2"
-    },
-    {
-      "source": "NPR National",
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-      "published_at": "2026-12-29T15:52:49+00:00",
-      "summary_raw": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-      "id": "13da62c4fdc2"
-    },
-    {
-      "source": "ESPN",
-      "title": "Follow live: Miami, Utah face off in College Football Playoff Quarterfinals",
-      "link": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
-      "published_at": "2026-12-31T00:45:52+00:00",
-      "summary_raw": "null",
-      "id": "664b5573b527"
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "id": "6fb28bf6295b"
     },
     {
       "source": "BBC World",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T16:27:31+00:00",
-      "summary_raw": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "id": "321eef6ce5c5"
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T01:52:39+00:00",
+      "summary_raw": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "id": "220533c843a4"
     },
     {
       "source": "Science Daily",
@@ -563,68 +603,20 @@
       "id": "fdc7896ae18d"
     },
     {
-      "source": "WRAL Local",
-      "title": "Rare black coyote spotted in Raleigh's North Hills neighborhood",
-      "link": "https://www.wral.com/news/local/black-coyote-sightings-in-the-triangle-december-2026/",
-      "published_at": "2026-12-30T02:42:23+00:00",
-      "summary_raw": "Homeowners across the Triangle say they are seeing coyotes more frequently, including a rare sighting of a black coyote in Raleigh’s North Hills neighborhood.",
-      "id": "1788de8ba602"
-    },
-    {
       "source": "Wired",
-      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
-      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
-      "published_at": "2026-12-29T11:01:00+00:00",
-      "summary_raw": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
-      "id": "6ea68b921729"
-    },
-    {
-      "source": "ESPN",
-      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
-      "link": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
-      "published_at": "2026-12-31T00:36:46+00:00",
-      "summary_raw": "Manchester United's 2026 has been full of ups and downs, but their second straight Premier League win suggests the bumps in the road might be flattening out.",
-      "id": "0ba0cf20a741"
-    },
-    {
-      "source": "BBC World",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T16:12:12+00:00",
-      "summary_raw": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "id": "af09d2f5ce65"
-    },
-    {
-      "source": "Science Daily",
-      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-      "published_at": "2026-12-29T15:52:13+00:00",
-      "summary_raw": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
-      "id": "cc6381be69e7"
-    },
-    {
-      "source": "Wired",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "id": "521a1be99973"
-    },
-    {
-      "source": "ESPN",
-      "title": "Liverpool's forgotten man Chiesa shows what they've been missing",
-      "link": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-      "published_at": "2026-12-31T00:36:46+00:00",
-      "summary_raw": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-      "id": "4d5f5cf2a8e0"
+      "title": "The Year That MAHA Crashed and Burned",
+      "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "summary_raw": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "id": "0ebe04595a1a"
     },
     {
       "source": "BBC World",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T15:35:16+00:00",
+      "published_at": "2026-12-31T01:16:09+00:00",
       "summary_raw": "The latest attacks have drawn condemnation from countries around the world.",
-      "id": "06e588f1f6ad"
+      "id": "79bfeea5a225"
     },
     {
       "source": "Science Daily",
@@ -636,11 +628,19 @@
     },
     {
       "source": "Wired",
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "id": "9b2d0ae8a9c5"
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "published_at": "2026-12-30T10:30:00+00:00",
+      "summary_raw": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "id": "65d4d3683269"
+    },
+    {
+      "source": "BBC World",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T23:17:53+00:00",
+      "summary_raw": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "id": "4d641677c6e0"
     }
   ]
 }
